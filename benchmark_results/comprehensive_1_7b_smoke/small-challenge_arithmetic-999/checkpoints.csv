@@ -1,0 +1,415 @@
+problem_id,algorithm,generation,generation_complete,final,execution_order,llm_seed,expected,parsed,correct,answer,calls,input_tokens,output_tokens,cached_input_tokens,seconds
+arithmetic-999-01,scouts_d_3,1,True,False,1,484805173,5624,5724,False,"We are asked to calculate $(88 - 12) \times 74$ exactly.
+
+### Step 1: Perform the subtraction
+$$
+88 - 12 = 76
+$$
+
+### Step 2: Multiply the result by 74
+$$
+76 \times 74
+$$
+
+### Step 3: Perform the multiplication
+We can break this down for clarity:
+$$
+76 \times 74 = (70 + 6) \times (70 + 4)
+$$
+Using the distributive property:
+$$
+= 70 \times 70 + 70 \times 4 + 6 \times 70 + 6 \times 4
+$$
+$$
+= 4900 + 280 + 420 + 24 = 5724
+$$
+
+### Final Answer:
+$$
+\boxed{5724}
+$$
+
+FINAL: 5724",4,859,630,9,2.7212000880099367
+arithmetic-999-01,scouts_d_3,2,False,True,1,484805173,5624,5724,False,"We are asked to calculate $(88 - 12) \times 74$ exactly.
+
+### Step 1: Perform the subtraction
+$$
+88 - 12 = 76
+$$
+
+### Step 2: Multiply the result by 74
+$$
+76 \times 74
+$$
+
+### Step 3: Perform the multiplication
+We can break this down for clarity:
+$$
+76 \times 74 = (70 + 6) \times (70 + 4)
+$$
+Using the distributive property:
+$$
+= 70 \times 70 + 70 \times 4 + 6 \times 70 + 6 \times 4
+$$
+$$
+= 4900 + 280 + 420 + 24 = 5724
+$$
+
+### Final Answer:
+$$
+\boxed{5724}
+$$
+
+FINAL: 5724",7,1468,1024,145,4.3616963240201585
+arithmetic-999-01,self_consistency,1,True,False,2,484805173,5624,5624,True,"First, calculate the subtraction:
+
+$$
+88 - 12 = 76
+$$
+
+Next, multiply by 74:
+
+$$
+76 \times 74
+$$
+
+Break it down:
+
+$$
+76 \times 70 = 5320 \\
+76 \times 4 = 304 \\
+\text{Total} = 5320 + 304 = 5624
+$$
+
+FINAL: 5624",1,59,106,0,0.5089219520159531
+arithmetic-999-01,self_consistency,2,True,False,2,484805173,5624,5624,True,"First, calculate the subtraction:
+
+$$
+88 - 12 = 76
+$$
+
+Next, multiply by 74:
+
+$$
+76 \times 74
+$$
+
+Break it down:
+
+$$
+76 \times 70 = 5320 \\
+76 \times 4 = 304 \\
+\text{Total} = 5320 + 304 = 5624
+$$
+
+FINAL: 5624",2,118,114,58,0.5555378500139341
+arithmetic-999-01,self_consistency,3,True,False,2,484805173,5624,6448,False,Final: 6448,3,177,122,116,0.5928391630004626
+arithmetic-999-01,self_consistency,4,True,False,2,484805173,5624,6448,False,Final: 6448,4,236,130,174,0.6288078250072431
+arithmetic-999-01,self_consistency,5,True,False,2,484805173,5624,6448,False,Final: 6448,5,295,138,232,0.663704538019374
+arithmetic-999-01,self_consistency,6,True,False,2,484805173,5624,6448,False,Final: 6448,6,354,146,290,0.699809120997088
+arithmetic-999-01,self_consistency,7,True,False,2,484805173,5624,6448,False,Final: 6448,7,413,154,348,0.7336767259985209
+arithmetic-999-01,self_consistency,8,True,False,2,484805173,5624,6448,False,Final: 6448,8,472,201,406,0.907360236014938
+arithmetic-999-01,self_consistency,9,True,False,2,484805173,5624,6448,False,Final: 6448,9,531,209,464,0.9417050650226884
+arithmetic-999-01,self_consistency,10,True,False,2,484805173,5624,6448,False,Final: 6448,10,590,217,522,0.9756622500135563
+arithmetic-999-01,self_consistency,11,True,False,2,484805173,5624,6448,False,Final: 6448,11,649,225,580,1.0092867530183867
+arithmetic-999-01,self_consistency,12,True,False,2,484805173,5624,6448,False,Final: 6448,12,708,233,638,1.043220759020187
+arithmetic-999-01,self_consistency,13,True,False,2,484805173,5624,6448,False,Final: 6448,13,767,241,696,1.077405826014001
+arithmetic-999-01,self_consistency,14,True,False,2,484805173,5624,6448,False,Final: 6448,14,826,249,754,1.110501685005147
+arithmetic-999-01,self_consistency,15,True,False,2,484805173,5624,6448,False,Final: 6448,15,885,257,812,1.144453141023405
+arithmetic-999-01,self_consistency,16,True,True,2,484805173,5624,6448,False,Final: 6448,16,944,265,870,1.178672528010793
+arithmetic-999-01,direct,1,True,True,3,484805173,5624,5624,True,"First, calculate the subtraction:
+
+$$
+88 - 12 = 76
+$$
+
+Next, multiply by 74:
+
+$$
+76 \times 74
+$$
+
+Break it down:
+
+$$
+76 \times 70 = 5320 \\
+76 \times 4 = 304 \\
+\text{Total} = 5320 + 304 = 5624
+$$
+
+FINAL: 5624",1,59,106,0,0.49328049400355667
+arithmetic-999-01,beam_search,1,True,False,4,484805173,5624,5624,True,"First, calculate the subtraction:
+
+$$
+88 - 12 = 76
+$$
+
+Next, multiply by 74:
+
+$$
+76 \times 74
+$$
+
+Break it down:
+
+$$
+76 \times 70 = 5320 \\
+76 \times 4 = 304 \\
+\text{Total} = 5320 + 304 = 5624
+$$
+
+FINAL: 5624",2,304,139,3,0.6896483279997483
+arithmetic-999-01,beam_search,2,True,False,4,484805173,5624,5624,True,"First, calculate the subtraction:
+
+$$
+88 - 12 = 76
+$$
+
+Next, multiply by 74:
+
+$$
+76 \times 74
+$$
+
+Break it down:
+
+$$
+76 \times 70 = 5320 \\
+76 \times 4 = 304 \\
+\text{Total} = 5320 + 304 = 5624
+$$
+
+FINAL: 5624",6,1278,571,15,2.5943440510018263
+arithmetic-999-01,beam_search,3,False,True,4,484805173,5624,5624,True,"First, calculate the subtraction:
+
+$$
+88 - 12 = 76
+$$
+
+Next, multiply by 74:
+
+$$
+76 \times 74
+$$
+
+Break it down:
+
+$$
+76 \times 70 = 5320 \\
+76 \times 4 = 304 \\
+\text{Total} = 5320 + 304 = 5624
+$$
+
+FINAL: 5624",11,2441,1024,689,4.5593533939972986
+arithmetic-999-01,scouts_d_2,1,True,False,5,484805173,5624,5624,True,"We are given the expression:  
+$$
+(88 - 12) \times 74
+$$
+
+### Step 1: Perform the subtraction inside the parentheses
+$$
+88 - 12 = 76
+$$
+
+### Step 2: Multiply the result by 74
+$$
+76 \times 74
+$$
+
+We can compute this directly:
+$$
+76 \times 74 = (70 + 6) \times (70 + 4) = 70 \times 70 + 70 \times 4 + 6 \times 70 + 6 \times 4
+$$
+$$
+= 4900 + 280 + 420 + 24 = 4900 + 280 = 5180; 5180 + 420 = 5600; 5600 + 24 = 5624
+$$
+
+### Step 3: Verify the calculation
+We can also compute:
+$$
+76 \times 74 = 5624
+$$
+
+### Final Answer:
+$$
+\boxed{5624}
+$$
+
+FINAL: 5624",3,740,535,6,2.3335702549957205
+arithmetic-999-01,scouts_d_2,2,False,True,5,484805173,5624,5624,True,"We are given the expression:  
+$$
+(88 - 12) \times 74
+$$
+
+### Step 1: Perform the subtraction inside the parentheses
+$$
+88 - 12 = 76
+$$
+
+### Step 2: Multiply the result by 74
+$$
+76 \times 74
+$$
+
+We can compute this directly:
+$$
+76 \times 74 = (70 + 6) \times (70 + 4) = 70 \times 70 + 70 \times 4 + 6 \times 70 + 6 \times 4
+$$
+$$
+= 4900 + 280 + 420 + 24 = 4900 + 280 = 5180; 5180 + 420 = 5600; 5600 + 24 = 5624
+$$
+
+### Step 3: Verify the calculation
+We can also compute:
+$$
+76 \times 74 = 5624
+$$
+
+### Final Answer:
+$$
+\boxed{5624}
+$$
+
+FINAL: 5624",6,1435,1024,15,4.356155336019583
+arithmetic-999-01,native_thinking,1,True,True,6,484805173,5624,5624,True,FINAL: 5624,1,53,465,0,1.8895910510036629
+arithmetic-999-01,scouts_d,1,True,False,7,484805173,5624,5624,True,"First, calculate the subtraction:
+
+$$
+88 - 12 = 76
+$$
+
+Next, multiply by 74:
+
+$$
+76 \times 74
+$$
+
+Break it down:
+
+$$
+76 \times 70 = 5320 \\
+76 \times 4 = 304 \\
+\text{Total} = 5320 + 304 = 5624
+$$
+
+FINAL: 5624",2,304,139,3,0.7194079809996765
+arithmetic-999-01,scouts_d,2,False,True,7,484805173,5624,5624,True,"First, calculate the subtraction:
+
+$$
+88 - 12 = 76
+$$
+
+Next, multiply by 74:
+
+$$
+76 \times 74
+$$
+
+Break it down:
+
+$$
+76 \times 70 = 5320 \\
+76 \times 4 = 304 \\
+\text{Total} = 5320 + 304 = 5624
+$$
+
+FINAL: 5624",11,2549,1024,582,4.604286565008806
+arithmetic-999-01,sequential,1,True,False,8,484805173,5624,5624,True,"First, calculate the subtraction:
+
+$$
+88 - 12 = 76
+$$
+
+Next, multiply by 74:
+
+$$
+76 \times 74
+$$
+
+Break it down:
+
+$$
+76 \times 70 = 5320 \\
+76 \times 4 = 304 \\
+\text{Total} = 5320 + 304 = 5624
+$$
+
+FINAL: 5624",1,59,106,0,0.5147460800071713
+arithmetic-999-01,sequential,2,True,False,8,484805173,5624,5624,True,FINAL: 5624,2,240,114,3,0.5781770650064573
+arithmetic-999-01,sequential,3,True,False,8,484805173,5624,5624,True,FINAL: 5624,3,323,122,40,0.6416933510045055
+arithmetic-999-01,sequential,4,True,False,8,484805173,5624,5624,True,FINAL: 5624,4,406,130,122,0.6771030279924162
+arithmetic-999-01,sequential,5,True,False,8,484805173,5624,5624,True,FINAL: 5624,5,489,138,204,0.7111685750132892
+arithmetic-999-01,sequential,6,True,False,8,484805173,5624,5624,True,FINAL: 5624,6,572,146,286,0.7455709440109786
+arithmetic-999-01,sequential,7,True,False,8,484805173,5624,5624,True,FINAL: 5624,7,655,154,368,0.7802512859925628
+arithmetic-999-01,sequential,8,True,False,8,484805173,5624,5624,True,FINAL: 5624,8,738,162,450,0.8150568779965397
+arithmetic-999-01,sequential,9,True,False,8,484805173,5624,5624,True,FINAL: 5624,9,821,170,532,0.8505303169949912
+arithmetic-999-01,sequential,10,True,False,8,484805173,5624,5624,True,FINAL: 5624,10,904,178,614,0.8851689579896629
+arithmetic-999-01,sequential,11,True,False,8,484805173,5624,5624,True,FINAL: 5624,11,987,186,696,0.919673058000626
+arithmetic-999-01,sequential,12,True,False,8,484805173,5624,5624,True,FINAL: 5624,12,1070,194,778,0.9549378039955627
+arithmetic-999-01,sequential,13,True,False,8,484805173,5624,5624,True,FINAL: 5624,13,1153,202,860,0.9884919869946316
+arithmetic-999-01,sequential,14,True,False,8,484805173,5624,5624,True,FINAL: 5624,14,1236,210,942,1.0219508180161938
+arithmetic-999-01,sequential,15,True,False,8,484805173,5624,5624,True,FINAL: 5624,15,1319,218,1024,1.0555846019997261
+arithmetic-999-01,sequential,16,True,True,8,484805173,5624,5624,True,FINAL: 5624,16,1402,226,1106,1.088823472004151
+arithmetic-999-01,evolutionary,1,True,False,9,484805173,5624,5624,True,"First, calculate the subtraction:
+
+$$
+88 - 12 = 76
+$$
+
+Next, multiply by 74:
+
+$$
+76 \times 74
+$$
+
+Break it down:
+
+$$
+76 \times 70 = 5320 \\
+76 \times 4 = 304 \\
+\text{Total} = 5320 + 304 = 5624
+$$
+
+FINAL: 5624",6,716,262,325,1.2648874610022176
+arithmetic-999-01,evolutionary,2,True,False,9,484805173,5624,5624,True,"First, calculate the subtraction:
+
+$$
+88 - 12 = 76
+$$
+
+Next, multiply by 74:
+
+$$
+76 \times 74
+$$
+
+Break it down:
+
+$$
+76 \times 70 = 5320 \\
+76 \times 4 = 304 \\
+\text{Total} = 5320 + 304 = 5624
+$$
+
+FINAL: 5624",11,1534,448,750,2.1452056700072717
+arithmetic-999-01,evolutionary,3,True,True,9,484805173,5624,5624,True,"First, calculate the subtraction:
+
+$$
+88 - 12 = 76
+$$
+
+Next, multiply by 74:
+
+$$
+76 \times 74
+$$
+
+Break it down:
+
+$$
+76 \times 70 = 5320 \\
+76 \times 4 = 304 \\
+\text{Total} = 5320 + 304 = 5624
+$$
+
+FINAL: 5624",16,2313,586,1438,2.8422769499884453

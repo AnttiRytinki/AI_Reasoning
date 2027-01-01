@@ -1,0 +1,549 @@
+problem_id,algorithm,generation,phase,action,scope,direction,score,judge_valid,check,detail,current_score,best_score,answer,calls,output_tokens,position,origin_position,step_sizes,distance,dimensions,dimensions_raw,formulation,validation,feasible,objective_value,constraint_values,point_evaluations,expected,parsed,correct
+logic-999-01,scouts_d_3,1,formal,formulate_attempt,formal,,,,,Attempt 1,,,,1,352,,,,,,,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_position"",
+    ""Ben_position"",
+    ""Cora_position"",
+    ""Dan_position""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Cora_position"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Cora_immediately_before_Ben"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Cora_before_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Positions_are_distinct"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_position_after_Cora"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_position_before_Dan"",
+      ""coefficients"": [0, 0, 1, 1],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Ben_position"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [0]
+  }
+}",,,,,0,3,,False
+logic-999-01,scouts_d_3,1,formal,formalization_rejected,formal,,,,,Coefficient count must match variable count,,,,1,352,,,,,,,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_position"",
+    ""Ben_position"",
+    ""Cora_position"",
+    ""Dan_position""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Cora_position"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Cora_immediately_before_Ben"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Cora_before_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Positions_are_distinct"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_position_after_Cora"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_position_before_Dan"",
+      ""coefficients"": [0, 0, 1, 1],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Ben_position"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [0]
+  }
+}",,,,,0,3,,False
+logic-999-01,scouts_d_3,1,formal,formulate_attempt,formal,,,,,Attempt 2,,,,2,667,,,,,,,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Cora_pos"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Cora_before_Dan"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Cora_immediately_before_Ben"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Positions_are_distinct"",
+      ""coefficients"": [1, 1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Ben_not_at_1"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Ben_pos"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [0, 0, 0, 0]
+  }
+}",,,,,0,3,,False
+logic-999-01,scouts_d_3,1,formal,formalization_rejected,formal,,,,,Nonnegative variables cannot satisfy a negative resource bound,,,,2,667,,,,,,,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Cora_pos"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Cora_before_Dan"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Cora_immediately_before_Ben"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Positions_are_distinct"",
+      ""coefficients"": [1, 1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Ben_not_at_1"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Ben_pos"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [0, 0, 0, 0]
+  }
+}",,,,,0,3,,False
+logic-999-01,scouts_d_3,1,formal,formal_fallback,formal,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,2,667,,,,,,,,,,,,0,3,,False
+logic-999-01,scouts_d_3,1,space,discover,coordinate,,,,,"Numeric dimensions require two bounds: {""name"": ""position"", ""meaning"": ""The exact position of Ben"", ""kind"": ""continuous"", ""values"": [""1"", ""2"", ""3"", ""4""], ""initial"": ""3"", ""weight"": 1}",,,,3,860,"{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}",,"{""verification depth"": 0.5, ""solver choice"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver choice"", ""meaning"": ""Which specific solver method to use"", ""kind"": ""ordinal"", ""values"": [""backtracking"", ""constraint satisfaction"", ""recursive search""], ""initial"": ""backtracking"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver choice"",
+      ""meaning"": ""Which specific solver method to use"",
+      ""kind"": ""ordinal"",
+      ""values"": [""backtracking"", ""constraint satisfaction"", ""recursive search""],
+      ""initial"": ""backtracking"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""position"",
+      ""meaning"": ""The exact position of Ben"",
+      ""kind"": ""continuous"",
+      ""values"": [""1"", ""2"", ""3"", ""4""],
+      ""initial"": ""3"",
+      ""weight"": 1
+    }
+  ]
+}",,,,,,,3,,False
+logic-999-01,scouts_d_3,1,initial,unscored,coordinate,,,,,,,,"We are given the following facts:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a unique position from 1 to 4 (left to right).
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+We are to determine **which numbered position does Ben occupy?**
+
+---
+
+### Step-by-step reasoning:
+
+From fact 4:  
+**Cora occupies position 2.**
+
+From fact 3:  
+**Cora is immediately before Ben**, so Ben must be in position 3.
+
+So far, we have:
+- Position 2: Cora
+- Position 3: Ben
+
+From fact 5:  
+**Cora is somewhere before Dan**.",4,1024,"{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}",,"{""verification depth"": 0.5, ""solver choice"": 0.5}",,,,,,,,,,3,,False
+logic-999-01,scouts_d_2,1,space,discover,coordinate,,,,,"Numeric dimensions require two bounds: {""name"": ""position"", ""meaning"": ""The actual position of Ben"", ""kind"": ""continuous"", ""values"": [""1"", ""2"", ""3"", ""4""], ""initial"": ""2"", ""weight"": 3}",,,,1,195,"{""verification depth"": ""medium"", ""controllability"": ""medium""}",,"{""verification depth"": 0.5, ""controllability"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""controllability"", ""meaning"": ""How much we can influence the solution through the given constraints"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""controllability"",
+      ""meaning"": ""How much we can influence the solution through the given constraints"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""position"",
+      ""meaning"": ""The actual position of Ben"",
+      ""kind"": ""continuous"",
+      ""values"": [""1"", ""2"", ""3"", ""4""],
+      ""initial"": ""2"",
+      ""weight"": 3
+    }
+  ]
+}",,,,,,,3,,False
+logic-999-01,scouts_d_2,1,initial,evaluate,coordinate,,100,True,"The solution is correct. The reasoning logically follows the given constraints: Cora is in position 2, Ben is in position 3, and Dan is in position 4. All constraints are satisfied.",,,100,"We are given the following facts:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4, numbered left to right.
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+We are to determine **which numbered position does Ben occupy?**
+
+---
+
+### Step-by-step reasoning:
+
+- From fact 4: **Cora is in position 2**.
+- From fact 3: **Cora is immediately before Ben**, so **Ben is in position 3**.
+- From fact 5: **Cora is before Dan**, so **Dan must be in position 4** (since Cora is in position 2 and Dan must be after her).
+
+Now we have:
+
+- Position 1: Ada (only person left)
+- Position 2: Cora
+- Position 3: Ben
+- Position 4: Dan
+
+This satisfies all the constraints:
+
+- Cora is immediately before Ben → Position 2 and 3 ✅
+- Cora is in position 2 ✅
+- Cora is before Dan → Cora in 2, Dan in 4 ✅
+
+---
+
+### Final Answer:
+
+FINAL: **3**",3,525,"{""verification depth"": ""medium"", ""controllability"": ""medium""}",,"{""verification depth"": 0.5, ""controllability"": 0.5}",,,,,,,,,,3,3,True
+logic-999-01,scouts_d_2,2,local,evaluate,coordinate,verification depth: medium -> high,100,True,"The solution is correct. The reasoning logically follows the given constraints: Cora is in position 2, Ben is immediately after her (position 3), and Dan is after Cora (position 4). Ada is left with position 1. All constraints are satisfied.",,100,100,"We are given the following facts:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a unique position from 1 to 4 (left to right).
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+We are to determine **which numbered position does Ben occupy?**
+
+---
+
+### Step-by-step reasoning:
+
+From fact 4:  
+**Cora occupies position 2.**
+
+From fact 3:  
+**Cora is immediately before Ben**, so Ben must be in position 3.
+
+So far, we have:
+- Position 2: Cora
+- Position 3: Ben
+
+From fact 5:  
+**Cora is somewhere before Dan**.  
+Since Cora is in position 2, Dan must be in position 4 (the only position after 2).
+
+So far, we have:
+- Position 2: Cora
+- Position 3: Ben
+- Position 4: Dan
+
+That leaves position 1 for the remaining person: **Ada**.
+
+So the full arrangement is:
+- Position 1: Ada
+- Position 2: Cora
+- Position 3: Ben
+- Position 4: Dan
+
+---
+
+### Final Answer:
+
+**Ben occupies position 3.**
+
+---
+
+FINAL: 3",5,882,"{""verification depth"": ""high"", ""controllability"": ""medium""}","{""verification depth"": ""medium"", ""controllability"": ""medium""}","{""verification depth"": 0.5, ""controllability"": 0.5}",0.25,,,,,,,,,3,3,True
+logic-999-01,scouts_d_2,2,local,unscored,coordinate,verification depth: medium -> low,,,,,100,100,"We are given the following facts:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+We are to determine **which numbered position does Ben occupy**?
+
+---
+
+### Step-by-step reasoning:
+
+From fact 4:  
+**Cora occupies position 2**.
+
+From fact 3:  
+**Cora is immediately before Ben**, so **Ben must be in position 3**.
+
+From fact 5:  
+**Cora is somewhere before Dan**.",6,1024,"{""verification depth"": ""low"", ""controllability"": ""medium""}","{""verification depth"": ""medium"", ""controllability"": ""medium""}","{""verification depth"": 0.5, ""controllability"": 0.5}",0.25,,,,,,,,,3,,False
+logic-999-01,scouts_d,1,initial,evaluate,0,,100,True,"The solution correctly applies all constraints: Cora is in position 2, Ben is immediately after her (position 3), Dan is after Cora (position 4), and Ada is in position 1. All constraints are satisfied. The final answer is correct.",,,100,"We are given the following constraints:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+Let’s use these constraints to determine the position of Ben.
+
+---
+
+### Step 1: Fix the known position
+
+- Cora is in **position 2**.
+
+---
+
+### Step 2: Cora is immediately before Ben
+
+So Ben must be in the position **immediately after** Cora, i.e., position 3.
+
+So far, we have:
+
+- Position 2: Cora  
+- Position 3: Ben
+
+---
+
+### Step 3: Cora is before Dan
+
+Since Cora is in position 2, Dan must be in a position **after** 2.
+
+So Dan can be in position 3 or 4.
+
+But position 3 is already taken by Ben. So Dan must be in **position 4**.
+
+---
+
+### Step 4: Determine the positions
+
+We now have:
+
+- Position 1: Ada (unknown)  
+- Position 2: Cora  
+- Position 3: Ben  
+- Position 4: Dan
+
+So the only person left is **Ada**, and she must be in position 1.
+
+---
+
+### Final Position of Ben
+
+Ben is in **position 3**.
+
+---
+
+### Final Answer:
+
+```
+FINAL: 3
+```",2,387,,,,,,,,,,,,,3,,False
+logic-999-01,scouts_d,2,local,evaluate,0,continue,100,True,"The solution is correct. The reasoning is logically sound: Cora is in position 2, Ben must be in position 3 (immediately after Cora), and Dan must be in position 4 (since he must come after Cora and position 3 is taken by Ben). Ada is left in position 1. The final answer is correct.",,100,100,"Let's re-express the reasoning in a clear, step-by-step manner, and confirm the final answer.
+
+---
+
+### Given:
+- There are 4 people: Ada, Ben, Cora, Dan.
+- Positions 1 to 4, left to right.
+- Cora is **immediately before** Ben.
+- Cora is in **position 2**.
+- Cora is **somewhere before** Dan.
+
+---
+
+### Step 1: Fix Cora's position
+- Cora is in **position 2**.
+
+---
+
+### Step 2: Cora is immediately before Ben
+- Therefore, Ben must be in **position 3**.
+
+---
+
+### Step 3: Cora is before Dan
+- Cora is in position 2, so Dan must be in a position **after** 2.
+- Possible positions for Dan: 3 or 4.
+- Position 3 is already taken by Ben, so Dan must be in **position 4**.
+
+---
+
+### Step 4: Fill in the remaining positions
+- Position 1: Remaining person is **Ada**.
+- Position 2: Cora
+- Position 3: Ben
+- Position 4: Dan
+
+---
+
+### Final Answer:
+Ben is in **position 3**.
+
+---
+
+**FINAL: 3**",4,747,,,,,,,,,,,,,3,3,True
+logic-999-01,scouts_d,2,local,evaluate,0,reverse,0,False,"{
+  ""check"": ""The solution is correct.",,100,100,"### Proposed Solution:
+
+We are given the following constraints:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+---
+
+### Step 1: Fix the known position
+
+- Cora is in **position 2**.
+
+---
+
+### Step 2: Cora is immediately before Ben
+
+- Therefore, Ben must be in **position 3**.
+
+---
+
+### Step 3: Cora is before Dan
+
+- Since Cora is in position 2, Dan must be in a position **after** 2.
+- The only available positions are 3 and 4.
+- Position 3 is already taken by Ben, so Dan must be in **position 4**.
+
+---
+
+### Step 4: Determine the remaining position
+
+- Position 1 is the only remaining position.
+- The only person not yet placed is **Ada**.
+
+---
+
+### Final Positions:
+
+- Position 1: Ada  
+- Position 2: Cora  
+- Position 3: Ben  
+- Position 4: Dan
+
+---
+
+### Final Answer:
+
+```
+FINAL: 3
+```",6,1024,,,,,,,,,,,,,3,,False

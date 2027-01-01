@@ -1,0 +1,283 @@
+problem_id,algorithm,generation,generation_complete,final,execution_order,llm_seed,expected,parsed,correct,answer,calls,input_tokens,output_tokens,cached_input_tokens,seconds
+p0001,direct,1,True,True,1,2019811977,3,33,False,FINAL: 33,1,57,6,0,0.13393184500000643
+p0001,sequential,1,True,False,2,2019811977,3,33,False,FINAL: 33,1,57,6,0,0.13663217999965127
+p0001,sequential,2,True,False,2,2019811977,3,33,False,FINAL: 33,2,136,12,3,0.18869164899979296
+p0001,sequential,3,True,True,2,2019811977,3,33,False,FINAL: 33,3,215,18,81,0.21598000099993442
+p0001,evolutionary,1,True,False,3,2019811977,3,33,False,FINAL: 33,6,369,114,245,0.5835770670000784
+p0001,evolutionary,2,True,False,3,2019811977,3,33,False,FINAL: 33,11,703,222,499,1.0181003060001785
+p0001,evolutionary,3,True,True,3,2019811977,3,33,False,FINAL: 33,16,1037,330,828,1.4435523030001605
+p0002,direct,1,True,True,1,1177256140,1197,1227,False,Final: 1227,1,59,8,0,0.14393190700002378
+p0002,evolutionary,1,True,False,2,1177256140,1197,1227,False,Final: 1227,6,387,120,230,0.6366549879999184
+p0002,evolutionary,2,True,False,2,1177256140,1197,1227,False,Final: 1227,11,739,232,498,1.1164570000000822
+p0002,evolutionary,3,True,True,2,1177256140,1197,1227,False,Final: 1227,16,1091,344,785,1.5815792980001788
+p0002,sequential,1,True,False,3,1177256140,1197,1227,False,Final: 1227,1,59,8,0,0.1436289170001146
+p0002,sequential,2,True,False,3,1177256140,1197,1227,False,FINAL: 1227,2,142,16,3,0.20706703099995138
+p0002,sequential,3,True,True,3,1177256140,1197,1227,False,FINAL: 1227,3,225,24,40,0.25858325799981685
+p0003,sequential,1,True,False,1,1036003306,13064,13064,True,"First, calculate the sum inside the parentheses:
+
+$$
+88 + 96 = 184
+$$
+
+Now multiply by 71:
+
+$$
+184 \times 71
+$$
+
+Break it down:
+
+$$
+184 \times 70 = 12,880 \\
+184 \times 1 = 184
+$$
+
+Add the results:
+
+$$
+12,880 + 184 = 13,064
+$$
+
+FINAL: 13064",1,59,120,0,0.5522343659999933
+p0003,sequential,2,True,False,1,1036003306,13064,13064,True,FINAL: 13064,2,254,129,3,0.6185300360002657
+p0003,sequential,3,True,True,1,1036003306,13064,13064,True,FINAL: 13064,3,338,138,40,0.6860840700001063
+p0003,evolutionary,1,True,False,2,1036003306,13064,13064,True,"First, calculate the sum inside the parentheses:
+
+$$
+88 + 96 = 184
+$$
+
+Now multiply by 71:
+
+$$
+184 \times 71
+$$
+
+Break it down:
+
+$$
+184 \times 70 = 12,880 \\
+184 \times 1 = 184
+$$
+
+Add the results:
+
+$$
+12,880 + 184 = 13,064
+$$
+
+FINAL: 13064",6,665,398,275,1.6888950300003671
+p0003,evolutionary,2,True,False,2,1036003306,13064,13064,True,"First, calculate the sum inside the parentheses:
+
+$$
+88 + 96 = 184
+$$
+
+Now multiply by 71:
+
+$$
+184 \times 71
+$$
+
+Break it down:
+
+$$
+184 \times 70 = 12,880 \\
+184 \times 1 = 184
+$$
+
+Add the results:
+
+$$
+12,880 + 184 = 13,064
+$$
+
+FINAL: 13064",11,1295,564,631,2.4598769330000323
+p0003,evolutionary,3,True,True,2,1036003306,13064,13064,True,"First, calculate the sum inside the parentheses:
+
+$$
+88 + 96 = 184
+$$
+
+Now multiply by 71:
+
+$$
+184 \times 71
+$$
+
+Break it down:
+
+$$
+184 \times 70 = 12,880 \\
+184 \times 1 = 184
+$$
+
+Add the results:
+
+$$
+12,880 + 184 = 13,064
+$$
+
+FINAL: 13064",16,1981,786,1212,3.362038015000053
+p0003,direct,1,True,True,3,1036003306,13064,13064,True,"First, calculate the sum inside the parentheses:
+
+$$
+88 + 96 = 184
+$$
+
+Now multiply by 71:
+
+$$
+184 \times 71
+$$
+
+Break it down:
+
+$$
+184 \times 70 = 12,880 \\
+184 \times 1 = 184
+$$
+
+Add the results:
+
+$$
+12,880 + 184 = 13,064
+$$
+
+FINAL: 13064",1,59,120,0,0.5846978099998523
+p0004,evolutionary,1,True,False,1,1855149785,798,984,False,Final: 984,6,379,118,194,0.621914064000066
+p0004,evolutionary,2,True,False,1,1855149785,798,984,False,Final: 984,11,723,229,429,1.0977845360002902
+p0004,evolutionary,3,True,True,1,1855149785,798,984,False,Final: 984,16,1066,339,767,1.5599832970001444
+p0004,sequential,1,True,False,2,1855149785,798,984,False,Final: 984,1,58,7,0,0.13934842600019692
+p0004,sequential,2,True,False,2,1855149785,798,984,False,Final: 984,2,139,14,3,0.19639688600000227
+p0004,sequential,3,True,True,2,1855149785,798,984,False,Final: 984,3,220,21,83,0.22738260599999194
+p0004,direct,1,True,True,3,1855149785,798,984,False,Final: 984,1,58,7,0,0.1350549769999816
+p0005,direct,1,True,True,1,1596454516,1302,1020,False,Final: 1020,1,59,8,0,0.13962013799982742
+p0005,sequential,1,True,False,2,1596454516,1302,1020,False,Final: 1020,1,59,8,0,0.14096601099981854
+p0005,sequential,2,True,False,2,1596454516,1302,1020,False,Final: 1020,2,142,16,3,0.19997448499998427
+p0005,sequential,3,True,True,2,1596454516,1302,1020,False,FINAL: 1020,3,225,24,85,0.23377333200005523
+p0005,evolutionary,1,True,False,3,1596454516,1302,1020,False,Final: 1020,6,386,119,198,0.6260377230000813
+p0005,evolutionary,2,True,False,3,1596454516,1302,1020,False,Final: 1020,11,737,230,405,1.1406066630001988
+p0005,evolutionary,3,True,True,3,1596454516,1302,1020,False,Final: 1020,16,1089,342,725,1.6127978760000587
+p0006,sequential,1,True,False,1,1980865225,4278,4338,False,"First, calculate the difference:  
+73 - 27 = 46
+
+Then multiply by 93:  
+46 * 93 = 4338
+
+FINAL: 4338",1,59,47,0,0.2838989050001146
+p0006,sequential,2,True,False,1,1980865225,4278,4338,False,FINAL: 4338,2,181,55,3,0.350599246999991
+p0006,sequential,3,True,True,1,1980865225,4278,4338,False,FINAL: 4338,3,264,63,40,0.4026983650001057
+p0006,direct,1,True,True,2,1980865225,4278,4338,False,"First, calculate the difference:  
+73 - 27 = 46
+
+Then multiply by 93:  
+46 * 93 = 4338
+
+FINAL: 4338",1,59,47,0,0.29205859299963777
+p0006,evolutionary,1,True,False,3,1980865225,4278,4338,False,"First, calculate the difference:  
+73 - 27 = 46
+
+Then multiply by 93:  
+46 * 93 = 4338
+
+FINAL: 4338",6,518,251,235,1.1168040279999332
+p0006,evolutionary,2,True,False,3,1980865225,4278,4338,False,"First, calculate the difference:  
+73 - 27 = 46
+
+Then multiply by 93:  
+46 * 93 = 4338
+
+FINAL: 4338",11,1044,459,497,1.994877514000109
+p0006,evolutionary,3,True,True,3,1980865225,4278,4338,False,"First, calculate the difference:  
+73 - 27 = 46
+
+Then multiply by 93:  
+46 * 93 = 4338
+
+FINAL: 4338",16,1513,610,889,2.6149641329993756
+p0007,direct,1,True,True,1,1383595628,-4513,-3983,False,FINAL: -3983,1,58,8,0,0.14430726299997332
+p0007,sequential,1,True,False,2,1383595628,-4513,-3983,False,FINAL: -3983,1,58,8,0,0.146230469999864
+p0007,sequential,2,True,False,2,1383595628,-4513,-3983,False,FINAL: -3983,2,140,16,3,0.20543215399993642
+p0007,sequential,3,True,True,2,1383595628,-4513,-3983,False,FINAL: -3983,3,222,24,84,0.24192887699973653
+p0007,evolutionary,1,True,False,3,1383595628,-4513,-3983,False,FINAL: -3983,6,381,120,197,0.633246065000094
+p0007,evolutionary,2,True,False,3,1383595628,-4513,-3983,False,FINAL: -3983,11,728,232,461,1.0881933379996553
+p0007,evolutionary,3,True,True,3,1383595628,-4513,-3983,False,FINAL: -3983,16,1075,344,776,1.5481204850002541
+p0008,evolutionary,1,True,False,1,1985120024,-2134,-1988,False,Final: -1988,6,381,120,253,0.6045178150006905
+p0008,evolutionary,2,True,False,1,1985120024,-2134,-1988,False,Final: -1988,11,728,232,517,1.0645789099999092
+p0008,evolutionary,3,True,True,1,1985120024,-2134,-1988,False,Final: -1988,16,1075,344,798,1.5381074140004785
+p0008,sequential,1,True,False,2,1985120024,-2134,-1988,False,Final: -1988,1,58,8,0,0.14878105299976596
+p0008,sequential,2,True,False,2,1985120024,-2134,-1988,False,Final: -1988,2,140,16,3,0.21012430999962817
+p0008,sequential,3,True,True,2,1985120024,-2134,-1988,False,FINAL: -1988,3,222,24,84,0.2459129329999996
+p0008,direct,1,True,True,3,1985120024,-2134,-1988,False,Final: -1988,1,58,8,0,0.14086192500053585
+p0009,evolutionary,1,True,False,1,1811142560,1644,1644,True,"45 * 37 = 1665  
+1665 - 21 = 1644  
+
+FINAL: 1644",6,465,204,309,0.9093594649993975
+p0009,evolutionary,2,True,False,1,1811142560,1644,1644,True,"45 * 37 = 1665  
+1665 - 21 = 1644  
+
+FINAL: 1644",11,933,368,596,1.6049492299998747
+p0009,evolutionary,3,True,True,1,1811142560,1644,1644,True,"45 * 37 = 1665  
+1665 - 21 = 1644  
+
+FINAL: 1644",16,1401,532,1059,2.2762589639996804
+p0009,sequential,1,True,False,2,1811142560,1644,1644,True,"45 * 37 = 1665  
+1665 - 21 = 1644  
+
+FINAL: 1644",1,58,36,0,0.2511692360003508
+p0009,sequential,2,True,False,2,1811142560,1644,1644,True,"The solution is correct. The calculation $ 45 \times 37 = 1665 $ and $ 1665 - 21 = 1644 $ is accurate.
+
+FINAL: 1644",2,168,88,3,0.4785025460005272
+p0009,sequential,3,True,True,2,1811142560,1644,1644,True,FINAL: 1644,3,294,96,39,0.5369723720004913
+p0009,direct,1,True,True,3,1811142560,1644,1644,True,"45 * 37 = 1665  
+1665 - 21 = 1644  
+
+FINAL: 1644",1,58,36,0,0.25915859199994884
+p0010,evolutionary,1,True,False,1,774513281,2160,2160,True,"Calculate (99 + 45) * 15 exactly.
+
+First, add 99 and 45:  
+99 + 45 = 144
+
+Then multiply by 15:  
+144 * 15 = 2160
+
+FINAL: 2160",6,448,181,224,0.8648350379999101
+p0010,evolutionary,2,True,False,1,774513281,2160,2160,True,"Calculate (99 + 45) * 15 exactly.
+
+First, add 99 and 45:  
+99 + 45 = 144
+
+Then multiply by 15:  
+144 * 15 = 2160
+
+FINAL: 2160",11,922,293,491,1.3902684680006132
+p0010,evolutionary,3,True,True,1,774513281,2160,2160,True,"Calculate (99 + 45) * 15 exactly.
+
+First, add 99 and 45:  
+99 + 45 = 144
+
+Then multiply by 15:  
+144 * 15 = 2160
+
+FINAL: 2160",16,1447,456,927,2.0520230300007825
+p0010,direct,1,True,True,2,774513281,2160,2160,True,"Calculate (99 + 45) * 15 exactly.
+
+First, add 99 and 45:  
+99 + 45 = 144
+
+Then multiply by 15:  
+144 * 15 = 2160
+
+FINAL: 2160",1,59,69,0,0.37410415800059127
+p0010,sequential,1,True,False,3,774513281,2160,2160,True,"Calculate (99 + 45) * 15 exactly.
+
+First, add 99 and 45:  
+99 + 45 = 144
+
+Then multiply by 15:  
+144 * 15 = 2160
+
+FINAL: 2160",1,59,69,0,0.3652875630004928
+p0010,sequential,2,True,False,3,774513281,2160,2160,True,FINAL: 2160,2,203,77,3,0.4238858690005145
+p0010,sequential,3,True,True,3,774513281,2160,2160,True,FINAL: 2160,3,286,85,40,0.4844388240007902

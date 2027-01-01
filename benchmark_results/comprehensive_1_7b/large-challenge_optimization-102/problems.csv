@@ -1,0 +1,61 @@
+id,question,expected,family,difficulty,metadata,llm_seed,algorithm_order
+optimization-102-01,"A workshop produces items x, y in nonnegative whole-number quantities. Use x, y as the decision variable names.
+- Each unit of x uses 3 units of material and 3 hours of work, and has profit 24.
+- Each unit of y uses 4 units of material and 3 hours of work, and has profit 18.
+There are at most 18 units of material and 16 hours of work available.
+What is the maximum total profit attainable? Give the item quantities in your explanation and the integer objective value on the final line.",120,optimization,standard,"{""bounds"": [5, 4], ""constraints"": [{""coefficients"": [3, 4], ""relation"": ""<="", ""rhs"": 18}, {""coefficients"": [3, 3], ""relation"": ""<="", ""rhs"": 16}], ""grid_points"": 30, ""objective"": [24, 18], ""optimal_assignments"": [[5, 0]], ""sense"": ""maximize"", ""variables"": [""x"", ""y""]}",1551104199,direct scouts_d_3 self_consistency sequential native_thinking evolutionary scouts_d scouts_d_2 beam_search
+optimization-102-02,"A workshop produces items x, y in nonnegative whole-number quantities. Use x, y as the decision variable names.
+- Each unit of x uses 2 units of material and 5 hours of work, and has cost 9.
+- Each unit of y uses 3 units of material and 5 hours of work, and has cost 7.
+There are at most 15 units of material and 20 hours of work available.
+At least 2 whole units in total must be produced.
+What is the minimum total cost attainable? Give the item quantities in your explanation and the integer objective value on the final line.",14,optimization,standard,"{""bounds"": [4, 4], ""constraints"": [{""coefficients"": [2, 3], ""relation"": ""<="", ""rhs"": 15}, {""coefficients"": [5, 5], ""relation"": ""<="", ""rhs"": 20}, {""coefficients"": [1, 1], ""relation"": "">="", ""rhs"": 2}], ""grid_points"": 25, ""objective"": [9, 7], ""optimal_assignments"": [[0, 2]], ""sense"": ""minimize"", ""variables"": [""x"", ""y""]}",1167126824,scouts_d_3 beam_search scouts_d native_thinking direct sequential evolutionary scouts_d_2 self_consistency
+optimization-102-03,"A workshop produces items x, y in nonnegative whole-number quantities. Use x, y as the decision variable names.
+- Each unit of x uses 3 units of material and 3 hours of work, and has profit 18.
+- Each unit of y uses 5 units of material and 3 hours of work, and has profit 25.
+There are at most 19 units of material and 21 hours of work available.
+What is the maximum total profit attainable? Give the item quantities in your explanation and the integer objective value on the final line.",108,optimization,standard,"{""bounds"": [6, 3], ""constraints"": [{""coefficients"": [3, 5], ""relation"": ""<="", ""rhs"": 19}, {""coefficients"": [3, 3], ""relation"": ""<="", ""rhs"": 21}], ""grid_points"": 28, ""objective"": [18, 25], ""optimal_assignments"": [[6, 0]], ""sense"": ""maximize"", ""variables"": [""x"", ""y""]}",653535550,beam_search native_thinking self_consistency scouts_d_3 sequential scouts_d_2 direct scouts_d evolutionary
+optimization-102-04,"A workshop produces items x, y in nonnegative whole-number quantities. Use x, y as the decision variable names.
+- Each unit of x uses 5 units of material and 3 hours of work, and has cost 27.
+- Each unit of y uses 2 units of material and 2 hours of work, and has cost 11.
+There are at most 17 units of material and 18 hours of work available.
+At least 4 whole units in total must be produced.
+What is the minimum total cost attainable? Give the item quantities in your explanation and the integer objective value on the final line.",44,optimization,standard,"{""bounds"": [3, 8], ""constraints"": [{""coefficients"": [5, 2], ""relation"": ""<="", ""rhs"": 17}, {""coefficients"": [3, 2], ""relation"": ""<="", ""rhs"": 18}, {""coefficients"": [1, 1], ""relation"": "">="", ""rhs"": 4}], ""grid_points"": 36, ""objective"": [27, 11], ""optimal_assignments"": [[0, 4]], ""sense"": ""minimize"", ""variables"": [""x"", ""y""]}",1138803606,sequential evolutionary beam_search scouts_d_2 native_thinking self_consistency scouts_d scouts_d_3 direct
+optimization-102-05,"A workshop produces items x, y in nonnegative whole-number quantities. Use x, y as the decision variable names.
+- Each unit of x uses 5 units of material and 5 hours of work, and has profit 16.
+- Each unit of y uses 5 units of material and 3 hours of work, and has profit 11.
+There are at most 24 units of material and 14 hours of work available.
+What is the maximum total profit attainable? Give the item quantities in your explanation and the integer objective value on the final line.",49,optimization,standard,"{""bounds"": [2, 4], ""constraints"": [{""coefficients"": [5, 5], ""relation"": ""<="", ""rhs"": 24}, {""coefficients"": [5, 3], ""relation"": ""<="", ""rhs"": 14}], ""grid_points"": 15, ""objective"": [16, 11], ""optimal_assignments"": [[1, 3]], ""sense"": ""maximize"", ""variables"": [""x"", ""y""]}",1342484485,sequential scouts_d_2 scouts_d evolutionary self_consistency native_thinking direct scouts_d_3 beam_search
+optimization-102-06,"A workshop produces items x, y, z in nonnegative whole-number quantities. Use x, y, z as the decision variable names.
+- Each unit of x uses 2 units of material and 5 hours of work, and has cost 13.
+- Each unit of y uses 3 units of material and 3 hours of work, and has cost 15.
+- Each unit of z uses 4 units of material and 5 hours of work, and has cost 25.
+There are at most 22 units of material and 24 hours of work available.
+At least 4 whole units in total must be produced.
+What is the minimum total cost attainable? Give the item quantities in your explanation and the integer objective value on the final line.",52,optimization,hard,"{""bounds"": [4, 7, 4], ""constraints"": [{""coefficients"": [2, 3, 4], ""relation"": ""<="", ""rhs"": 22}, {""coefficients"": [5, 3, 5], ""relation"": ""<="", ""rhs"": 24}, {""coefficients"": [1, 1, 1], ""relation"": "">="", ""rhs"": 4}], ""grid_points"": 200, ""objective"": [13, 15, 25], ""optimal_assignments"": [[4, 0, 0]], ""sense"": ""minimize"", ""variables"": [""x"", ""y"", ""z""]}",2122098722,native_thinking direct scouts_d_2 scouts_d sequential self_consistency beam_search evolutionary scouts_d_3
+optimization-102-07,"A workshop produces items x, y, z in nonnegative whole-number quantities. Use x, y, z as the decision variable names.
+- Each unit of x uses 5 units of material and 5 hours of work, and has profit 22.
+- Each unit of y uses 5 units of material and 3 hours of work, and has profit 24.
+- Each unit of z uses 3 units of material and 3 hours of work, and has profit 10.
+There are at most 21 units of material and 21 hours of work available.
+What is the maximum total profit attainable? Give the item quantities in your explanation and the integer objective value on the final line.",96,optimization,hard,"{""bounds"": [4, 4, 7], ""constraints"": [{""coefficients"": [5, 5, 3], ""relation"": ""<="", ""rhs"": 21}, {""coefficients"": [5, 3, 3], ""relation"": ""<="", ""rhs"": 21}], ""grid_points"": 200, ""objective"": [22, 24, 10], ""optimal_assignments"": [[0, 4, 0]], ""sense"": ""maximize"", ""variables"": [""x"", ""y"", ""z""]}",1440196651,sequential self_consistency direct scouts_d_3 beam_search evolutionary native_thinking scouts_d_2 scouts_d
+optimization-102-08,"A workshop produces items x, y, z in nonnegative whole-number quantities. Use x, y, z as the decision variable names.
+- Each unit of x uses 4 units of material and 2 hours of work, and has cost 21.
+- Each unit of y uses 2 units of material and 5 hours of work, and has cost 17.
+- Each unit of z uses 5 units of material and 3 hours of work, and has cost 28.
+There are at most 16 units of material and 13 hours of work available.
+At least 3 whole units in total must be produced.
+What is the minimum total cost attainable? Give the item quantities in your explanation and the integer objective value on the final line.",55,optimization,hard,"{""bounds"": [4, 2, 3], ""constraints"": [{""coefficients"": [4, 2, 5], ""relation"": ""<="", ""rhs"": 16}, {""coefficients"": [2, 5, 3], ""relation"": ""<="", ""rhs"": 13}, {""coefficients"": [1, 1, 1], ""relation"": "">="", ""rhs"": 3}], ""grid_points"": 60, ""objective"": [21, 17, 28], ""optimal_assignments"": [[1, 2, 0]], ""sense"": ""minimize"", ""variables"": [""x"", ""y"", ""z""]}",1184231536,native_thinking scouts_d_2 direct sequential scouts_d evolutionary self_consistency scouts_d_3 beam_search
+optimization-102-09,"A workshop produces items x, y, z in nonnegative whole-number quantities. Use x, y, z as the decision variable names.
+- Each unit of x uses 5 units of material and 4 hours of work, and has profit 12.
+- Each unit of y uses 3 units of material and 5 hours of work, and has profit 21.
+- Each unit of z uses 3 units of material and 3 hours of work, and has profit 18.
+There are at most 22 units of material and 14 hours of work available.
+What is the maximum total profit attainable? Give the item quantities in your explanation and the integer objective value on the final line.",75,optimization,hard,"{""bounds"": [3, 2, 4], ""constraints"": [{""coefficients"": [5, 3, 3], ""relation"": ""<="", ""rhs"": 22}, {""coefficients"": [4, 5, 3], ""relation"": ""<="", ""rhs"": 14}], ""grid_points"": 60, ""objective"": [12, 21, 18], ""optimal_assignments"": [[0, 1, 3]], ""sense"": ""maximize"", ""variables"": [""x"", ""y"", ""z""]}",1648688144,scouts_d_2 sequential evolutionary native_thinking scouts_d_3 self_consistency direct beam_search scouts_d
+optimization-102-10,"A workshop produces items x, y, z in nonnegative whole-number quantities. Use x, y, z as the decision variable names.
+- Each unit of x uses 3 units of material and 3 hours of work, and has cost 13.
+- Each unit of y uses 3 units of material and 2 hours of work, and has cost 9.
+- Each unit of z uses 5 units of material and 2 hours of work, and has cost 8.
+There are at most 15 units of material and 18 hours of work available.
+At least 2 whole units in total must be produced.
+What is the minimum total cost attainable? Give the item quantities in your explanation and the integer objective value on the final line.",16,optimization,hard,"{""bounds"": [5, 5, 3], ""constraints"": [{""coefficients"": [3, 3, 5], ""relation"": ""<="", ""rhs"": 15}, {""coefficients"": [3, 2, 2], ""relation"": ""<="", ""rhs"": 18}, {""coefficients"": [1, 1, 1], ""relation"": "">="", ""rhs"": 2}], ""grid_points"": 144, ""objective"": [13, 9, 8], ""optimal_assignments"": [[0, 0, 2]], ""sense"": ""minimize"", ""variables"": [""x"", ""y"", ""z""]}",1938193684,native_thinking beam_search evolutionary scouts_d_2 scouts_d_3 self_consistency scouts_d direct sequential

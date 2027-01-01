@@ -1,0 +1,11 @@
+model,problem_id,discovery_status,proposed_dimensions,accepted_dimensions,space_size,evaluated_positions,coverage,cache_hits,moves,step_reductions,ridge_crossings,restarts,discovery_detail,strict_correct,audit_correct,calls,output_tokens,seconds
+qwen3:1.7b,p0001,discover,3,2,6,6,1.0,3,0,0,0,0,"could not convert string to float: 'exact': {""name"": ""precision"", ""meaning"": ""The level of precision required for the final result"", ""kind"": ""continuous"", ""values"": [""exact"", ""rounded""], ""initial"": ""exact"", ""weight"": 3}",True,True,13,1263,5.584873173997039
+qwen3:1.7b,p0002,discover,3,2,9,9,1.0,10,0,0,0,2,"could not convert string to float: 'exact': {""name"": ""precision"", ""meaning"": ""How exact the result is expected to be"", ""kind"": ""continuous"", ""values"": [""exact"", ""rounded""], ""initial"": ""exact"", ""weight"": 1}",True,True,19,2780,11.699117587995715
+qwen3:1.7b,p0003,discover,3,3,27,13,0.48148148148148145,9,0,0,1,0,,False,False,28,4096,17.443899195990525
+qwen3:1.7b,p0004,discover,3,3,18,14,0.7777777777777778,6,0,0,0,2,,False,False,30,4096,17.352471248974325
+qwen3:1.7b,p0005,discover,3,3,27,18,0.6666666666666666,8,0,0,0,2,,True,True,38,4096,17.38926039499347
+qwen3:1.7b,p0006,discover,3,3,18,16,0.8888888888888888,7,0,0,0,2,,True,True,34,4096,17.5253153659869
+qwen3:1.7b,p0007,discover,3,3,27,16,0.5925925925925926,6,0,0,0,2,,True,True,34,4096,18.52562833900447
+qwen3:1.7b,p0008,discover,3,3,18,13,0.7222222222222222,6,0,0,0,1,,True,True,28,4096,16.826359144004527
+qwen3:1.7b,p0009,discover,3,3,12,12,1.0,6,0,0,0,1,,True,True,25,3538,14.790829697012668
+qwen3:1.7b,p0010,discover,3,2,9,9,1.0,10,0,0,0,2,"could not convert string to float: 'exact': {""name"": ""precision"", ""meaning"": ""How exact the result is expected to be"", ""kind"": ""continuous"", ""values"": [""exact"", ""rounded""], ""initial"": ""exact"", ""weight"": 3}",True,True,19,2099,8.985636357974727

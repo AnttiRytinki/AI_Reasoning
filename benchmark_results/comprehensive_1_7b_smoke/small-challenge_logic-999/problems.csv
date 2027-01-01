@@ -1,0 +1,6 @@
+id,question,expected,family,difficulty,metadata,llm_seed,algorithm_order
+logic-999-01,"There are 4 people, Ada, Ben, Cora, Dan, in a line. Each person occupies a different position from 1 to 4, numbered from left to right.
+- Cora is immediately before Ben.
+- Cora occupies position 2.
+- Cora is somewhere before Dan.
+Exactly which numbered position does Ben occupy?",3,logic,standard,"{""clues"": [[""gap"", ""Cora"", ""Ben"", 1], [""position"", ""Cora"", """", 2], [""before"", ""Cora"", ""Dan"", 0]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""solutions"": 1, ""target"": ""Ben""}",484805173,scouts_d_3 self_consistency direct beam_search scouts_d_2 native_thinking scouts_d sequential evolutionary

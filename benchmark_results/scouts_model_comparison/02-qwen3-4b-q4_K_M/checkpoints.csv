@@ -1,0 +1,6388 @@
+problem_id,algorithm,generation,generation_complete,final,execution_order,llm_seed,expected,parsed,correct,answer,calls,input_tokens,output_tokens,cached_input_tokens,seconds
+p0001,evolutionary,1,True,False,1,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",6,675,262,340,2.3556198370060883
+p0001,evolutionary,2,True,False,1,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",11,1345,497,791,4.427081850008108
+p0001,evolutionary,3,True,False,1,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",16,2015,732,1456,6.397270535991993
+p0001,evolutionary,4,True,False,1,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",21,2664,936,2012,8.146224314987194
+p0001,evolutionary,5,True,False,1,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",26,3334,1171,2677,10.110319549014093
+p0001,evolutionary,6,True,False,1,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",31,4004,1406,3342,12.071129663992906
+p0001,evolutionary,7,True,False,1,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",36,4674,1641,4007,14.0439931259898
+p0001,evolutionary,8,True,False,1,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",41,5344,1876,4672,16.007879462005803
+p0001,evolutionary,9,True,False,1,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",46,6014,2111,5337,17.97645325999474
+p0001,evolutionary,10,False,True,1,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",48,6175,2178,5496,18.522765592002543
+p0001,direct,1,True,True,2,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",1,57,31,0,0.36935194800025783
+p0001,scouts_d,1,True,False,3,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",2,225,93,3,0.9366616760089528
+p0001,scouts_d,2,True,False,3,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",18,2995,1122,807,10.166927350015612
+p0001,scouts_d,3,True,False,3,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",42,7269,2860,1598,25.434066090994747
+p0001,scouts_d,4,False,True,3,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",48,8314,3247,2125,28.833268531016074
+p0001,sequential,1,True,False,4,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",1,57,31,0,0.37352149400976487
+p0001,sequential,2,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",2,161,67,3,0.6943681199918501
+p0001,sequential,3,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",3,270,103,38,1.0185586389852688
+p0001,sequential,4,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",4,379,139,146,1.3078692790004425
+p0001,sequential,5,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",5,488,175,254,1.5866906830051448
+p0001,sequential,6,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",6,597,211,362,1.8634419970039744
+p0001,sequential,7,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",7,706,247,470,2.1426159639959224
+p0001,sequential,8,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",8,815,283,578,2.424731781007722
+p0001,sequential,9,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",9,924,319,686,2.7073421429959126
+p0001,sequential,10,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",10,1033,355,794,2.9910711359989364
+p0001,sequential,11,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",11,1142,391,902,3.268590496998513
+p0001,sequential,12,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",12,1251,427,1010,3.5557675139862113
+p0001,sequential,13,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",13,1360,463,1118,3.840594727982534
+p0001,sequential,14,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",14,1469,499,1226,4.128914936009096
+p0001,sequential,15,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",15,1578,535,1334,4.413149214000441
+p0001,sequential,16,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",16,1687,571,1442,4.694899406982586
+p0001,sequential,17,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",17,1796,607,1550,4.970616778999101
+p0001,sequential,18,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",18,1905,643,1658,5.251796775002731
+p0001,sequential,19,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",19,2014,679,1766,5.531250654981704
+p0001,sequential,20,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",20,2123,715,1874,5.8110921180050354
+p0001,sequential,21,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",21,2232,751,1982,6.093027011986123
+p0001,sequential,22,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",22,2341,787,2090,6.379067996982485
+p0001,sequential,23,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",23,2450,823,2198,6.661898639984429
+p0001,sequential,24,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",24,2559,859,2306,6.94621900698985
+p0001,sequential,25,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",25,2668,895,2414,7.231807887001196
+p0001,sequential,26,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",26,2777,931,2522,7.517362596991006
+p0001,sequential,27,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",27,2886,967,2630,7.799311000009766
+p0001,sequential,28,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",28,2995,1003,2738,8.081997711007716
+p0001,sequential,29,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",29,3104,1039,2846,8.357337467983598
+p0001,sequential,30,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",30,3213,1075,2954,8.635893717000727
+p0001,sequential,31,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",31,3322,1111,3062,8.912478396989172
+p0001,sequential,32,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",32,3431,1147,3170,9.194446779991267
+p0001,sequential,33,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",33,3540,1183,3278,9.483165440993616
+p0001,sequential,34,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",34,3649,1219,3386,9.769075752992649
+p0001,sequential,35,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",35,3758,1255,3494,10.0515046310029
+p0001,sequential,36,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",36,3867,1291,3602,10.333232790988404
+p0001,sequential,37,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",37,3976,1327,3710,10.611037591996137
+p0001,sequential,38,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",38,4085,1363,3818,10.895139995991485
+p0001,sequential,39,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",39,4194,1399,3926,11.176057097996818
+p0001,sequential,40,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",40,4303,1435,4034,11.456359823991079
+p0001,sequential,41,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",41,4412,1471,4142,11.731332455994561
+p0001,sequential,42,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",42,4521,1507,4250,12.009261177998269
+p0001,sequential,43,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",43,4630,1543,4358,12.288339121005265
+p0001,sequential,44,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",44,4739,1579,4466,12.575650666985894
+p0001,sequential,45,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",45,4848,1615,4574,12.863370946986834
+p0001,sequential,46,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",46,4957,1651,4682,13.151772202982102
+p0001,sequential,47,True,False,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",47,5066,1687,4790,13.430443991004722
+p0001,sequential,48,True,True,4,329194353,137,137,True,"**Improved Solution:**
+
+38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",48,5175,1723,4898,13.711221581004793
+p0001,scouts_local,1,True,False,5,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",2,225,93,3,0.9239500729891006
+p0001,scouts_local,2,True,False,5,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",18,2995,1122,807,9.974895759980427
+p0001,scouts_local,3,True,True,5,329194353,137,137,True,"38 * 6 = 228  
+228 - 91 = 137  
+
+FINAL: 137",34,5834,2296,1521,20.079701796988957
+p0002,scouts_d,1,True,False,1,937555357,9570,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",2,328,222,3,1.945476579014212
+p0002,scouts_d,2,True,False,1,937555357,9570,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",18,4361,1910,2195,16.380624365003314
+p0002,scouts_d,3,False,True,1,937555357,9570,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",39,9713,4096,4898,35.166605256003095
+p0002,sequential,1,True,False,2,937555357,9570,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",1,59,131,0,1.1485495409870055
+p0002,sequential,2,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",2,264,263,3,2.253722638997715
+p0002,sequential,3,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",3,470,398,41,3.384465390990954
+p0002,sequential,4,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",4,679,533,91,4.504786166973645
+p0002,sequential,5,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",5,888,668,299,5.569537969975499
+p0002,sequential,6,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",6,1097,803,507,6.651120848982828
+p0002,sequential,7,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",7,1306,938,715,7.722422464983538
+p0002,sequential,8,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",8,1515,1073,923,8.789668149984209
+p0002,sequential,9,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",9,1724,1208,1131,9.871580558974529
+p0002,sequential,10,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",10,1933,1343,1339,10.942681648972211
+p0002,sequential,11,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",11,2142,1478,1547,12.011120660987217
+p0002,sequential,12,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",12,2351,1613,1755,13.08079945499776
+p0002,sequential,13,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",13,2560,1748,1963,14.167702298989752
+p0002,sequential,14,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",14,2769,1883,2171,15.236275238974486
+p0002,sequential,15,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",15,2978,2018,2379,16.303635765973013
+p0002,sequential,16,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",16,3187,2153,2587,17.37941322498955
+p0002,sequential,17,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",17,3396,2288,2795,18.460793488979107
+p0002,sequential,18,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",18,3605,2423,3003,19.52703276099055
+p0002,sequential,19,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",19,3814,2558,3211,20.603094099991722
+p0002,sequential,20,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",20,4023,2693,3419,21.682971964997705
+p0002,sequential,21,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",21,4232,2828,3627,22.755374134983867
+p0002,sequential,22,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",22,4441,2963,3835,23.83263207197888
+p0002,sequential,23,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",23,4650,3098,4043,24.91335062199505
+p0002,sequential,24,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",24,4859,3233,4251,25.981033350981306
+p0002,sequential,25,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",25,5068,3368,4459,27.05486185097834
+p0002,sequential,26,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",26,5277,3503,4667,28.12921430397546
+p0002,sequential,27,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",27,5486,3638,4875,29.20455772598507
+p0002,sequential,28,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",28,5695,3773,5083,30.289927115984028
+p0002,sequential,29,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",29,5904,3908,5291,31.363258615980158
+p0002,sequential,30,True,False,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$
+
+Break it down:  
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$  
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",30,6113,4043,5499,32.4417608549993
+p0002,sequential,31,True,True,2,937555357,9570,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:  
+$$ 110 \times 87 $$",31,6322,4096,5707,32.872063075978076
+p0002,scouts_local,1,True,False,3,937555357,9570,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",2,328,222,3,1.9891351890109945
+p0002,scouts_local,2,True,False,3,937555357,9570,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",18,4361,1910,2195,16.785434990015347
+p0002,scouts_local,3,True,True,3,937555357,9570,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",34,8346,3490,4449,30.63807274500141
+p0002,evolutionary,1,True,False,4,937555357,9570,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",6,956,622,299,5.3662315550027415
+p0002,evolutionary,2,True,False,4,937555357,9570,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",11,2031,1190,797,10.207288937002886
+p0002,evolutionary,3,True,False,4,937555357,9570,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",16,3038,1587,1496,13.628028781007743
+p0002,evolutionary,4,True,False,4,937555357,9570,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",21,4062,2101,2198,18.020785830012755
+p0002,evolutionary,5,True,False,4,937555357,9570,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",26,5134,2598,3265,22.160160366009222
+p0002,evolutionary,6,True,False,4,937555357,9570,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",31,6146,3082,4128,26.262623752991203
+p0002,evolutionary,7,True,False,4,937555357,9570,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",36,7259,3657,5086,31.09552852201159
+p0002,evolutionary,8,True,False,4,937555357,9570,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",41,8272,4083,5836,34.71283415501239
+p0002,evolutionary,9,False,True,4,937555357,9570,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",42,8477,4096,6040,34.85174464201555
+p0002,direct,1,True,True,5,937555357,9570,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 61 + 49 = 110 $$
+
+Next, multiply the result by 87:
+$$ 110 \times 87 $$
+
+Break it down:
+$$ 110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7) $$
+$$ = 8800 + 770 = 9570 $$
+
+**FINAL: 9570**",1,59,131,0,1.1538330059847794
+p0003,sequential,1,True,False,1,710490152,8970,3900,False,"3900
+
+FINAL: 3900",1,59,13,0,0.23816643198370002
+p0003,sequential,2,True,False,1,710490152,8970,8970,True,"Problem:  
+Calculate (60 + 78) * 65 exactly.
+
+Previous solution:  
+3900
+
+Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+Final: 8970",2,147,96,3,0.9145876109832898
+p0003,sequential,3,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+Final: 8970",3,305,152,40,1.4047461089794524
+p0003,sequential,4,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+Final: 8970",4,436,208,77,1.8926017939811572
+p0003,sequential,5,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+Final: 8970",5,567,264,207,2.3349740910052788
+p0003,sequential,6,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",6,698,320,337,2.764811956003541
+p0003,sequential,7,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",7,829,376,422,3.226532723987475
+p0003,sequential,8,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",8,960,432,552,3.6633335759979673
+p0003,sequential,9,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",9,1091,488,682,4.111480199993821
+p0003,sequential,10,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",10,1222,544,812,4.552601774979848
+p0003,sequential,11,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",11,1353,600,942,4.988965392985847
+p0003,sequential,12,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",12,1484,656,1072,5.431030976003967
+p0003,sequential,13,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",13,1615,712,1202,5.87130547198467
+p0003,sequential,14,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",14,1746,768,1332,6.322010609990684
+p0003,sequential,15,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",15,1877,824,1462,6.7538451029977296
+p0003,sequential,16,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",16,2008,880,1592,7.205308598000556
+p0003,sequential,17,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",17,2139,936,1722,7.648577493004268
+p0003,sequential,18,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",18,2270,992,1852,8.074719419004396
+p0003,sequential,19,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",19,2401,1048,1982,8.505521140992641
+p0003,sequential,20,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",20,2532,1104,2112,8.944666883995524
+p0003,sequential,21,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",21,2663,1160,2242,9.374206022999715
+p0003,sequential,22,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",22,2794,1216,2372,9.806077735003782
+p0003,sequential,23,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",23,2925,1272,2502,10.252312957978575
+p0003,sequential,24,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",24,3056,1328,2632,10.700548130000243
+p0003,sequential,25,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",25,3187,1384,2762,11.124054168991279
+p0003,sequential,26,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",26,3318,1440,2892,11.557179712981451
+p0003,sequential,27,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",27,3449,1496,3022,11.992814490979072
+p0003,sequential,28,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",28,3580,1552,3152,12.43116001499584
+p0003,sequential,29,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",29,3711,1608,3282,12.859347079996951
+p0003,sequential,30,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",30,3842,1664,3412,13.301810473989462
+p0003,sequential,31,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",31,3973,1720,3542,13.746534901001723
+p0003,sequential,32,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",32,4104,1776,3672,14.183531590999337
+p0003,sequential,33,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",33,4235,1832,3802,14.610038718994474
+p0003,sequential,34,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",34,4366,1888,3932,15.04032316300436
+p0003,sequential,35,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",35,4497,1944,4062,15.48007955000503
+p0003,sequential,36,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",36,4628,2000,4192,15.919052488985471
+p0003,sequential,37,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",37,4759,2056,4322,16.359646513999905
+p0003,sequential,38,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",38,4890,2112,4452,16.80109998799162
+p0003,sequential,39,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",39,5021,2168,4582,17.238582321995636
+p0003,sequential,40,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",40,5152,2224,4712,17.669392039999366
+p0003,sequential,41,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",41,5283,2280,4842,18.09998269699281
+p0003,sequential,42,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",42,5414,2336,4972,18.531280650000554
+p0003,sequential,43,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",43,5545,2392,5102,18.971572670998285
+p0003,sequential,44,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",44,5676,2448,5232,19.4124796979886
+p0003,sequential,45,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",45,5807,2504,5362,19.850172412989195
+p0003,sequential,46,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",46,5938,2560,5492,20.280823879002128
+p0003,sequential,47,True,False,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",47,6069,2616,5622,20.7179843490012
+p0003,sequential,48,True,True,1,710490152,8970,8970,True,"Improved solution:  
+First, calculate the sum inside the parentheses:  
+60 + 78 = 138  
+
+Then multiply by 65:  
+138 * 65 = 8970  
+
+FINAL: 8970",48,6200,2672,5752,21.140481303998968
+p0003,evolutionary,1,True,False,2,710490152,8970,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Next, multiply the result by 65:
+
+$$
+138 \times 65 = 8970
+$$
+
+**FINAL: 8970**",6,687,316,239,2.812967782985652
+p0003,evolutionary,2,True,False,2,710490152,8970,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Next, multiply the result by 65:
+
+$$
+138 \times 65 = 8970
+$$
+
+**FINAL: 8970**",11,1448,602,626,5.315230273001362
+p0003,evolutionary,3,True,False,2,710490152,8970,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Next, multiply the result by 65:
+
+$$
+138 \times 65 = 8970
+$$
+
+**FINAL: 8970**",16,2214,906,1300,7.897831814974779
+p0003,evolutionary,4,True,False,2,710490152,8970,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Next, multiply the result by 65:
+
+$$
+138 \times 65 = 8970
+$$
+
+**FINAL: 8970**",21,2980,1243,1971,10.742613840993727
+p0003,evolutionary,5,True,False,2,710490152,8970,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Next, multiply the result by 65:
+
+$$
+138 \times 65 = 8970
+$$
+
+**FINAL: 8970**",26,3746,1547,2645,13.316940580989467
+p0003,evolutionary,6,True,False,2,710490152,8970,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Next, multiply the result by 65:
+
+$$
+138 \times 65 = 8970
+$$
+
+**FINAL: 8970**",31,4511,1830,3314,15.70800611897721
+p0003,evolutionary,7,True,False,2,710490152,8970,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Next, multiply the result by 65:
+
+$$
+138 \times 65 = 8970
+$$
+
+**FINAL: 8970**",36,5277,2134,4075,18.262010669976007
+p0003,evolutionary,8,True,False,2,710490152,8970,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Next, multiply the result by 65:
+
+$$
+138 \times 65 = 8970
+$$
+
+**FINAL: 8970**",41,6043,2438,4749,20.84742421199917
+p0003,evolutionary,9,True,False,2,710490152,8970,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Next, multiply the result by 65:
+
+$$
+138 \times 65 = 8970
+$$
+
+**FINAL: 8970**",46,6809,2722,5423,23.274118454981362
+p0003,evolutionary,10,False,True,2,710490152,8970,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Next, multiply the result by 65:
+
+$$
+138 \times 65 = 8970
+$$
+
+**FINAL: 8970**",48,7010,2844,5622,24.25193813900114
+p0003,scouts_d,1,True,False,3,710490152,8970,3900,False,"3900
+
+FINAL: 3900",2,211,87,3,0.8824820890149567
+p0003,scouts_d,2,True,False,3,710490152,8970,,False,"**Step 1:** Add 60 and 78.  
+$ 60 + 78 = 138 $
+
+**Step 2:** Multiply the result by 65.  
+$ 138 \times 65 $
+
+**Step 3:** Break down the multiplication:  
+$ 138 \times 65 = 138 \times (60 + 5) = (138 \times 60) + (138 \times 5) $
+
+**Step 4:** Calculate each part:  
+$ 138 \times 60 = 8280 $  
+$ 138 \times 5 = 690 $
+
+**Step 5:** Add the results:  
+$ 8280 + 690 = 8970 $
+
+**Final:** 8970",4,657,393,66,3.458326969004702
+p0003,scouts_d,3,True,False,3,710490152,8970,,False,"**Step 1:** Add 60 and 78.  
+$ 60 + 78 = 138 $
+
+**Step 2:** Multiply the result by 65.  
+$ 138 \times 65 $
+
+**Step 3:** Break down the multiplication:  
+$ 138 \times 65 = 138 \times (60 + 5) = (138 \times 60) + (138 \times 5) $
+
+**Step 4:** Calculate each part:  
+$ 138 \times 60 = 8280 $  
+$ 138 \times 5 = 690 $
+
+**Step 5:** Add the results:  
+$ 8280 + 690 = 8970 $
+
+**Final:** 8970",20,5665,2749,2823,23.762753259012243
+p0003,scouts_d,4,False,True,3,710490152,8970,,False,"**Step 1:** Add 60 and 78.  
+$ 60 + 78 = 138 $
+
+**Step 2:** Multiply the result by 65.  
+$ 138 \times 65 $
+
+**Step 3:** Break down the multiplication:  
+$ 138 \times 65 = 138 \times (60 + 5) = (138 \times 60) + (138 \times 5) $
+
+**Step 4:** Calculate each part:  
+$ 138 \times 60 = 8280 $  
+$ 138 \times 5 = 690 $
+
+**Step 5:** Add the results:  
+$ 8280 + 690 = 8970 $
+
+**Final:** 8970",29,8484,4096,4654,35.28912481700536
+p0003,scouts_local,1,True,False,4,710490152,8970,3900,False,"3900
+
+FINAL: 3900",2,211,87,3,0.8941009870031849
+p0003,scouts_local,2,True,False,4,710490152,8970,,False,"**Step 1:** Add 60 and 78.  
+$ 60 + 78 = 138 $
+
+**Step 2:** Multiply the result by 65.  
+$ 138 \times 65 $
+
+**Step 3:** Break down the multiplication:  
+$ 138 \times 65 = 138 \times (60 + 5) = (138 \times 60) + (138 \times 5) $
+
+**Step 4:** Calculate each part:  
+$ 138 \times 60 = 8280 $  
+$ 138 \times 5 = 690 $
+
+**Step 5:** Add the results:  
+$ 8280 + 690 = 8970 $
+
+**Final:** 8970",4,657,393,66,3.482053660991369
+p0003,scouts_local,3,True,False,4,710490152,8970,,False,"**Step 1:** Add 60 and 78.  
+$ 60 + 78 = 138 $
+
+**Step 2:** Multiply the result by 65.  
+$ 138 \times 65 $
+
+**Step 3:** Break down the multiplication:  
+$ 138 \times 65 = 138 \times (60 + 5) = (138 \times 60) + (138 \times 5) $
+
+**Step 4:** Calculate each part:  
+$ 138 \times 60 = 8280 $  
+$ 138 \times 5 = 690 $
+
+**Step 5:** Add the results:  
+$ 8280 + 690 = 8970 $
+
+**Final:** 8970",20,5665,2749,2823,23.835388390987646
+p0003,scouts_local,4,False,True,4,710490152,8970,,False,"**Step 1:** Add 60 and 78.  
+$ 60 + 78 = 138 $
+
+**Step 2:** Multiply the result by 65.  
+$ 138 \times 65 $
+
+**Step 3:** Break down the multiplication:  
+$ 138 \times 65 = 138 \times (60 + 5) = (138 \times 60) + (138 \times 5) $
+
+**Step 4:** Calculate each part:  
+$ 138 \times 60 = 8280 $  
+$ 138 \times 5 = 690 $
+
+**Step 5:** Add the results:  
+$ 8280 + 690 = 8970 $
+
+**Final:** 8970",29,8484,4096,4654,35.20300212097936
+p0003,direct,1,True,True,5,710490152,8970,3900,False,"3900
+
+FINAL: 3900",1,59,13,0,0.237548383011017
+p0004,scouts_d,1,True,False,1,1259508728,-4208,,False,"To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",2,294,195,3,1.7068612510047387
+p0004,scouts_d,2,True,False,1,1259508728,-4208,,False,"To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",18,4571,2425,1067,20.711443398002302
+p0004,scouts_d,3,False,True,1,1259508728,-4208,,False,"To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",32,8039,4096,2330,34.866015988984145
+p0004,scouts_local,1,True,False,2,1259508728,-4208,,False,"To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",2,294,195,3,1.7143408810079563
+p0004,scouts_local,2,True,False,2,1259508728,-4208,,False,"To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",18,4571,2425,1067,20.44984314701287
+p0004,scouts_local,3,False,True,2,1259508728,-4208,,False,"To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",32,8039,4096,2330,34.747300446004374
+p0004,direct,1,True,True,3,1259508728,-4208,,False,"To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",1,58,99,0,0.8912398710090201
+p0004,sequential,1,True,False,4,1259508728,-4208,,False,"To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",1,58,99,0,0.8877779759932309
+p0004,sequential,2,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",2,230,203,3,1.747244566999143
+p0004,sequential,3,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",3,407,307,39,2.614917308004806
+p0004,sequential,4,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",4,584,411,215,3.427643105998868
+p0004,sequential,5,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",5,761,515,391,4.242447624012129
+p0004,sequential,6,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",6,938,619,567,5.056688026001211
+p0004,sequential,7,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",7,1115,723,743,5.872830217005685
+p0004,sequential,8,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",8,1292,827,919,6.691024836007273
+p0004,sequential,9,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",9,1469,931,1095,7.507525288994657
+p0004,sequential,10,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",10,1646,1035,1271,8.326879289001226
+p0004,sequential,11,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",11,1823,1139,1447,9.142440352006815
+p0004,sequential,12,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",12,2000,1243,1623,9.955233208020218
+p0004,sequential,13,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",13,2177,1347,1799,10.762628180993488
+p0004,sequential,14,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",14,2354,1451,1975,11.576554066996323
+p0004,sequential,15,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",15,2531,1555,2151,12.394881036016159
+p0004,sequential,16,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",16,2708,1659,2327,13.211385166010587
+p0004,sequential,17,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",17,2885,1763,2503,14.028268599009607
+p0004,sequential,18,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",18,3062,1867,2679,14.846483814995736
+p0004,sequential,19,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",19,3239,1971,2855,15.665568549011368
+p0004,sequential,20,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",20,3416,2075,3031,16.477434133004863
+p0004,sequential,21,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",21,3593,2179,3207,17.295648858009372
+p0004,sequential,22,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",22,3770,2283,3383,18.117381837015273
+p0004,sequential,23,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",23,3947,2387,3559,18.935940754017793
+p0004,sequential,24,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",24,4124,2491,3735,19.757281238009455
+p0004,sequential,25,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",25,4301,2595,3911,20.593052051000996
+p0004,sequential,26,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",26,4478,2699,4087,21.412929290003376
+p0004,sequential,27,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",27,4655,2803,4263,22.227584299020236
+p0004,sequential,28,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",28,4832,2907,4439,23.04092134401435
+p0004,sequential,29,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",29,5009,3011,4615,23.86021154600894
+p0004,sequential,30,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",30,5186,3115,4791,24.67662004000158
+p0004,sequential,31,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",31,5363,3219,4967,25.49769533899962
+p0004,sequential,32,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",32,5540,3323,5143,26.314921040000627
+p0004,sequential,33,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",33,5717,3427,5319,27.14057322201552
+p0004,sequential,34,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",34,5894,3531,5495,27.961177795019466
+p0004,sequential,35,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",35,6071,3635,5671,28.78136029400048
+p0004,sequential,36,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",36,6248,3739,5847,29.599700974009465
+p0004,sequential,37,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",37,6425,3843,6023,30.419188465020852
+p0004,sequential,38,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",38,6602,3947,6199,31.243417421996128
+p0004,sequential,39,True,False,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",39,6779,4051,6375,32.07049531600205
+p0004,sequential,40,True,True,4,1259508728,-4208,,False,"**Improved Solution:**
+
+To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:",40,6956,4096,6551,32.42718662301195
+p0004,evolutionary,1,True,False,5,1259508728,-4208,,False,"To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",6,878,511,313,4.419255510001676
+p0004,evolutionary,2,True,False,5,1259508728,-4208,,False,"To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",11,1820,1001,814,8.606069594010478
+p0004,evolutionary,3,True,False,5,1259508728,-4208,,False,"To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",16,2761,1489,1664,12.738659875001758
+p0004,evolutionary,4,True,False,5,1259508728,-4208,,False,"To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",21,3702,1976,2600,16.835330770991277
+p0004,evolutionary,5,True,False,5,1259508728,-4208,,False,"To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",26,4644,2466,3450,20.95367780601373
+p0004,evolutionary,6,True,False,5,1259508728,-4208,,False,"To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",31,5588,2956,4242,25.102550298004644
+p0004,evolutionary,7,True,False,5,1259508728,-4208,,False,"To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",36,6529,3444,5092,29.220124168001348
+p0004,evolutionary,8,True,False,5,1259508728,-4208,,False,"To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",41,7471,3932,5943,33.33650778798619
+p0004,evolutionary,9,False,True,5,1259508728,-4208,,False,"To calculate $ 67 - 57 \times 75 $ exactly, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First, calculate the multiplication:  
+   $ 57 \times 75 = 4275 $
+
+2. Then, subtract that result from 67:  
+   $ 67 - 4275 = -4208 $
+
+**FINAL: -4208**",43,7701,4096,6171,34.70679842500249
+p0005,direct,1,True,True,1,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",1,59,71,0,0.689301197999157
+p0005,evolutionary,1,True,False,2,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",6,805,380,272,3.397862141020596
+p0005,evolutionary,2,True,False,2,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",11,1644,704,681,6.24438573102816
+p0005,evolutionary,3,True,False,2,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",16,2486,1023,1386,9.0053222530114
+p0005,evolutionary,4,True,False,2,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",21,3316,1341,2073,11.703288084012456
+p0005,evolutionary,5,True,False,2,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",26,4146,1648,2760,14.307591799006332
+p0005,evolutionary,6,True,False,2,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",31,4988,1967,3463,17.009473271027673
+p0005,evolutionary,7,True,False,2,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",36,5830,2286,4300,19.68530272800126
+p0005,evolutionary,8,True,False,2,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",41,6672,2605,5137,22.344786534027662
+p0005,evolutionary,9,True,False,2,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",46,7515,2923,5845,25.018901698000263
+p0005,evolutionary,10,False,True,2,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",48,7720,3082,6048,26.303279456013115
+p0005,scouts_local,1,True,False,3,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",2,269,126,3,1.192544972000178
+p0005,scouts_local,2,True,False,3,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",18,3695,1564,1535,13.465098113985732
+p0005,scouts_local,3,True,True,3,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",34,7150,3062,2801,26.257612056011567
+p0005,scouts_d,1,True,False,4,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",2,269,126,3,1.186031583987642
+p0005,scouts_d,2,True,False,4,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",18,3695,1564,1535,13.58640769298654
+p0005,scouts_d,3,True,False,4,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",42,8985,3985,3189,34.47158175500226
+p0005,scouts_d,4,False,True,4,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",44,9373,4096,3403,35.45148409198737
+p0005,sequential,1,True,False,5,806431949,882,882,True,"To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",1,59,71,0,0.6857795130054001
+p0005,sequential,2,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",2,205,147,3,1.3224698539997917
+p0005,sequential,3,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",3,356,223,40,1.9572169960010797
+p0005,sequential,4,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",4,507,299,190,2.5402607819996774
+p0005,sequential,5,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",5,658,375,340,3.125368217995856
+p0005,sequential,6,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",6,809,451,490,3.720987584005343
+p0005,sequential,7,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",7,960,527,640,4.310941786010517
+p0005,sequential,8,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",8,1111,603,790,4.896891189011512
+p0005,sequential,9,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",9,1262,679,940,5.482901451992802
+p0005,sequential,10,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",10,1413,755,1090,6.068418401002418
+p0005,sequential,11,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",11,1564,831,1240,6.669685931003187
+p0005,sequential,12,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",12,1715,907,1390,7.265846861002501
+p0005,sequential,13,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",13,1866,983,1540,7.850614763010526
+p0005,sequential,14,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",14,2017,1059,1690,8.436052489996655
+p0005,sequential,15,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",15,2168,1135,1840,9.021726929990109
+p0005,sequential,16,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",16,2319,1211,1990,9.62248181400355
+p0005,sequential,17,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",17,2470,1287,2140,10.21794017701177
+p0005,sequential,18,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",18,2621,1363,2290,10.806180540996138
+p0005,sequential,19,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",19,2772,1439,2440,11.397278262011241
+p0005,sequential,20,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",20,2923,1515,2590,11.985919339000247
+p0005,sequential,21,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",21,3074,1591,2740,12.589226226991741
+p0005,sequential,22,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",22,3225,1667,2890,13.189248392998707
+p0005,sequential,23,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",23,3376,1743,3040,13.778417185007129
+p0005,sequential,24,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",24,3527,1819,3190,14.368061891000252
+p0005,sequential,25,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",25,3678,1895,3340,14.955296494008508
+p0005,sequential,26,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",26,3829,1971,3490,15.557732732995646
+p0005,sequential,27,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",27,3980,2047,3640,16.155610168003477
+p0005,sequential,28,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",28,4131,2123,3790,16.743613547994755
+p0005,sequential,29,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",29,4282,2199,3940,17.332992511015618
+p0005,sequential,30,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",30,4433,2275,4090,17.92663419499877
+p0005,sequential,31,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",31,4584,2351,4240,18.530823350010905
+p0005,sequential,32,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",32,4735,2427,4390,19.13265996199334
+p0005,sequential,33,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",33,4886,2503,4540,19.723892701993464
+p0005,sequential,34,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",34,5037,2579,4690,20.314817209000466
+p0005,sequential,35,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",35,5188,2655,4840,20.90316486201482
+p0005,sequential,36,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",36,5339,2731,4990,21.506139033997897
+p0005,sequential,37,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",37,5490,2807,5140,22.107990426011384
+p0005,sequential,38,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",38,5641,2883,5290,22.69634488801239
+p0005,sequential,39,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",39,5792,2959,5440,23.287578616989776
+p0005,sequential,40,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",40,5943,3035,5590,23.87846891299705
+p0005,sequential,41,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",41,6094,3111,5740,24.48312422100571
+p0005,sequential,42,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",42,6245,3187,5890,25.08898443999351
+p0005,sequential,43,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",43,6396,3263,6040,25.679441612010123
+p0005,sequential,44,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",44,6547,3339,6190,26.270297347015003
+p0005,sequential,45,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",45,6698,3415,6340,26.85986284899991
+p0005,sequential,46,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",46,6849,3491,6490,27.46478218899574
+p0005,sequential,47,True,False,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",47,7000,3567,6640,28.075966219010297
+p0005,sequential,48,True,True,5,806431949,882,882,True,"**Improved Solution:**
+
+To calculate $(81 - 72) \times 98$ exactly:
+
+First, compute the subtraction:
+$$
+81 - 72 = 9
+$$
+
+Next, multiply the result by 98:
+$$
+9 \times 98 = 882
+$$
+
+FINAL: 882",48,7151,3643,6790,28.664859134005383
+p0006,scouts_local,1,True,False,1,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",2,255,106,3,1.0441886599874124
+p0006,scouts_local,2,True,False,1,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",18,3380,1270,1191,11.24154082799214
+p0006,scouts_local,3,True,True,1,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",34,6456,2411,2942,21.087993903987808
+p0006,sequential,1,True,False,2,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",1,58,60,0,0.6060825239983387
+p0006,sequential,2,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",2,191,121,3,1.1296961490006652
+p0006,sequential,3,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",3,325,184,40,1.6616223329911008
+p0006,sequential,4,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",4,461,247,89,2.1907234889804386
+p0006,sequential,5,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",5,597,310,224,2.682675799995195
+p0006,sequential,6,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",6,733,373,359,3.180733319983119
+p0006,sequential,7,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",7,869,436,494,3.6820782699796837
+p0006,sequential,8,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",8,1005,499,629,4.171446925989585
+p0006,sequential,9,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",9,1141,562,764,4.659341577993473
+p0006,sequential,10,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",10,1277,625,899,5.14808520799852
+p0006,sequential,11,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",11,1413,688,1034,5.636935468995944
+p0006,sequential,12,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",12,1549,751,1169,6.1340016379836015
+p0006,sequential,13,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",13,1685,814,1304,6.635574959975202
+p0006,sequential,14,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",14,1821,877,1439,7.127973864990054
+p0006,sequential,15,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",15,1957,940,1574,7.613781305990415
+p0006,sequential,16,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",16,2093,1003,1709,8.10168131699902
+p0006,sequential,17,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",17,2229,1066,1844,8.588392466976075
+p0006,sequential,18,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",18,2365,1129,1979,9.08639349497389
+p0006,sequential,19,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",19,2501,1192,2114,9.588058506982634
+p0006,sequential,20,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",20,2637,1255,2249,10.078663913998753
+p0006,sequential,21,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",21,2773,1318,2384,10.565221351978835
+p0006,sequential,22,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",22,2909,1381,2519,11.053768538986333
+p0006,sequential,23,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",23,3045,1444,2654,11.539922312978888
+p0006,sequential,24,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",24,3181,1507,2789,12.031283755990444
+p0006,sequential,25,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",25,3317,1570,2924,12.530651185981696
+p0006,sequential,26,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",26,3453,1633,3059,13.02017196197994
+p0006,sequential,27,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",27,3589,1696,3194,13.507056122994982
+p0006,sequential,28,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",28,3725,1759,3329,13.995814340974903
+p0006,sequential,29,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",29,3861,1822,3464,14.48178808297962
+p0006,sequential,30,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",30,3997,1885,3599,14.968242208997253
+p0006,sequential,31,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",31,4133,1948,3734,15.469876519986428
+p0006,sequential,32,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",32,4269,2011,3869,15.96161212597508
+p0006,sequential,33,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",33,4405,2074,4004,16.442597249988467
+p0006,sequential,34,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",34,4541,2137,4139,16.92558315297356
+p0006,sequential,35,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",35,4677,2200,4274,17.41071535597439
+p0006,sequential,36,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",36,4813,2263,4409,17.897198710998055
+p0006,sequential,37,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",37,4949,2326,4544,18.39383314398583
+p0006,sequential,38,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",38,5085,2389,4679,18.887096954975277
+p0006,sequential,39,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",39,5221,2452,4814,19.371174146974226
+p0006,sequential,40,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",40,5357,2515,4949,19.85289249700145
+p0006,sequential,41,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",41,5493,2578,5084,20.33621530298842
+p0006,sequential,42,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",42,5629,2641,5219,20.81795846298337
+p0006,sequential,43,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",43,5765,2704,5354,21.315203910984565
+p0006,sequential,44,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",44,5901,2767,5489,21.810514099983266
+p0006,sequential,45,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",45,6037,2830,5624,22.295279648998985
+p0006,sequential,46,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",46,6173,2893,5759,22.776634954992915
+p0006,sequential,47,True,False,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",47,6309,2956,5894,23.25952503597364
+p0006,sequential,48,True,True,2,755862680,684,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:  
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",48,6445,3019,6029,23.74109493297874
+p0006,scouts_d,1,True,False,3,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",2,255,106,3,1.0310904140060302
+p0006,scouts_d,2,True,False,3,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",18,3380,1270,1191,11.055082926992327
+p0006,scouts_d,3,True,False,3,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",42,8121,3133,3544,26.809884714981308
+p0006,scouts_d,4,False,True,3,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",48,9258,3540,4394,30.23675518698292
+p0006,direct,1,True,True,4,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",1,58,60,0,0.5756830309983343
+p0006,evolutionary,1,True,False,5,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",6,765,323,384,2.7963935190055054
+p0006,evolutionary,2,True,False,5,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",11,1518,568,759,4.929105085000629
+p0006,evolutionary,3,True,False,5,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",16,2301,841,1537,7.196304204000626
+p0006,evolutionary,4,True,False,5,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",21,3056,1088,2160,9.285295039007906
+p0006,evolutionary,5,True,False,5,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",26,3809,1336,2783,11.382848094013752
+p0006,evolutionary,6,True,False,5,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",31,4564,1583,3406,13.440854240005137
+p0006,evolutionary,7,True,False,5,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",36,5349,1853,4186,15.659778942004777
+p0006,evolutionary,8,True,False,5,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",41,6132,2124,4839,17.931375495012617
+p0006,evolutionary,9,True,False,5,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",46,6887,2371,5462,19.996001670020632
+p0006,evolutionary,10,False,True,5,755862680,684,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 52 + 24 = 76 $$
+
+Next, multiply the result by 9:
+$$ 76 \times 9 = 684 $$
+
+**FINAL: 684**",48,7078,2494,5651,20.96059379001963
+p0007,evolutionary,1,True,False,1,120144152,1407,342,False,"342  
+FINAL: 342",6,624,222,328,1.985824859002605
+p0007,evolutionary,2,True,False,1,120144152,1407,1407,True,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 17 + 50 = 67 $$
+
+Next, multiply the result by 21:
+$$ 67 \times 21 = 1407 $$
+
+FINAL: 1407",11,1372,579,658,4.976538460003212
+p0007,evolutionary,3,True,False,1,120144152,1407,1407,True,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 17 + 50 = 67 $$
+
+Next, multiply the result by 21:
+$$ 67 \times 21 = 1407 $$
+
+FINAL: 1407",16,2121,829,1129,7.142504136019852
+p0007,evolutionary,4,True,False,1,120144152,1407,1407,True,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 17 + 50 = 67 $$
+
+Next, multiply the result by 21:
+$$ 67 \times 21 = 1407 $$
+
+FINAL: 1407",21,2879,1132,1656,9.700745153997559
+p0007,evolutionary,5,True,False,1,120144152,1407,1407,True,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 17 + 50 = 67 $$
+
+Next, multiply the result by 21:
+$$ 67 \times 21 = 1407 $$
+
+FINAL: 1407",26,3628,1379,2186,11.846262981009204
+p0007,evolutionary,6,True,False,1,120144152,1407,1407,True,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 17 + 50 = 67 $$
+
+Next, multiply the result by 21:
+$$ 67 \times 21 = 1407 $$
+
+FINAL: 1407",31,4377,1629,2844,13.970936168014305
+p0007,evolutionary,7,True,False,1,120144152,1407,1407,True,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 17 + 50 = 67 $$
+
+Next, multiply the result by 21:
+$$ 67 \times 21 = 1407 $$
+
+FINAL: 1407",36,5126,1879,3588,16.09314091000124
+p0007,evolutionary,8,True,False,1,120144152,1407,1407,True,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 17 + 50 = 67 $$
+
+Next, multiply the result by 21:
+$$ 67 \times 21 = 1407 $$
+
+FINAL: 1407",41,5874,2134,4121,18.301255480007967
+p0007,evolutionary,9,True,False,1,120144152,1407,1407,True,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 17 + 50 = 67 $$
+
+Next, multiply the result by 21:
+$$ 67 \times 21 = 1407 $$
+
+FINAL: 1407",46,6620,2387,4734,20.464416239003185
+p0007,evolutionary,10,False,True,1,120144152,1407,1407,True,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 17 + 50 = 67 $$
+
+Next, multiply the result by 21:
+$$ 67 \times 21 = 1407 $$
+
+FINAL: 1407",48,6816,2482,4928,21.241299501998583
+p0007,direct,1,True,True,2,120144152,1407,342,False,"342  
+FINAL: 342",1,59,11,0,0.21802055000443943
+p0007,scouts_d,1,True,False,3,120144152,1407,342,False,"342  
+FINAL: 342",2,209,73,3,0.7670341269986238
+p0007,scouts_d,2,True,False,3,120144152,1407,,False,"**Proposed Solution:**
+
+First, calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+Next, multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final:** 1407",4,527,195,66,1.8593357859936077
+p0007,scouts_d,3,True,False,3,120144152,1407,,False,"**Proposed Solution:**
+
+First, calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+Next, multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final:** 1407",20,3918,1624,1258,14.24069649798912
+p0007,scouts_d,4,True,False,3,120144152,1407,,False,"**Proposed Solution:**
+
+First, calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+Next, multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final:** 1407",44,8803,3685,3677,32.17377348599257
+p0007,scouts_d,5,True,False,3,120144152,1407,,False,"**Proposed Solution:**
+
+First, calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+Next, multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final:** 1407",46,9217,3918,3740,34.15715937700588
+p0007,scouts_d,6,False,True,3,120144152,1407,,False,"**Proposed Solution:**
+
+First, calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+Next, multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final:** 1407",48,9787,4096,4124,35.72044080399792
+p0007,sequential,1,True,False,4,120144152,1407,342,False,"342  
+FINAL: 342",1,59,11,0,0.2159654079878237
+p0007,sequential,2,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",2,145,85,3,0.8187589209992439
+p0007,sequential,3,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",3,294,159,40,1.43499223300023
+p0007,sequential,4,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",4,443,233,188,2.023029175994452
+p0007,sequential,5,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",5,592,307,336,2.611347461002879
+p0007,sequential,6,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",6,741,381,484,3.1859148049843498
+p0007,sequential,7,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",7,890,455,632,3.758327418996487
+p0007,sequential,8,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",8,1039,529,780,4.332311217003735
+p0007,sequential,9,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",9,1188,603,928,4.914264970982913
+p0007,sequential,10,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",10,1337,677,1076,5.5035581959818956
+p0007,sequential,11,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",11,1486,751,1224,6.0797009939851705
+p0007,sequential,12,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",12,1635,825,1372,6.652470650995383
+p0007,sequential,13,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",13,1784,899,1520,7.226674870995339
+p0007,sequential,14,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",14,1933,973,1668,7.805572265002411
+p0007,sequential,15,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",15,2082,1047,1816,8.411996331997216
+p0007,sequential,16,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",16,2231,1121,1964,8.998582450003596
+p0007,sequential,17,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",17,2380,1195,2112,9.617216032987926
+p0007,sequential,18,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",18,2529,1269,2260,10.207099032006226
+p0007,sequential,19,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",19,2678,1343,2408,10.830958723992808
+p0007,sequential,20,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",20,2827,1417,2556,11.433014178997837
+p0007,sequential,21,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",21,2976,1491,2704,12.001397312997142
+p0007,sequential,22,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",22,3125,1565,2852,12.589994218986249
+p0007,sequential,23,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",23,3274,1639,3000,13.170355966984062
+p0007,sequential,24,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",24,3423,1713,3148,13.754068887006724
+p0007,sequential,25,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",25,3572,1787,3296,14.325225156004308
+p0007,sequential,26,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",26,3721,1861,3444,14.895145974995103
+p0007,sequential,27,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",27,3870,1935,3592,15.464735558984103
+p0007,sequential,28,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",28,4019,2009,3740,16.0430485070101
+p0007,sequential,29,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",29,4168,2083,3888,16.629078077996382
+p0007,sequential,30,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",30,4317,2157,4036,17.201866713003255
+p0007,sequential,31,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",31,4466,2231,4184,17.77048042800743
+p0007,sequential,32,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",32,4615,2305,4332,18.302353893988766
+p0007,sequential,33,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",33,4764,2379,4480,18.854682534001768
+p0007,sequential,34,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",34,4913,2453,4628,19.439494193007704
+p0007,sequential,35,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",35,5062,2527,4776,20.014550858992152
+p0007,sequential,36,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",36,5211,2601,4924,20.582591268001124
+p0007,sequential,37,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",37,5360,2675,5072,21.14965533799841
+p0007,sequential,38,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",38,5509,2749,5220,21.717574526002863
+p0007,sequential,39,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",39,5658,2823,5368,22.298692579002818
+p0007,sequential,40,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",40,5807,2897,5516,22.87832255900139
+p0007,sequential,41,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",41,5956,2971,5664,23.44617512600962
+p0007,sequential,42,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",42,6105,3045,5812,24.048450920003233
+p0007,sequential,43,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",43,6254,3119,5960,24.61384927399922
+p0007,sequential,44,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",44,6403,3193,6108,25.191897518001497
+p0007,sequential,45,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",45,6552,3267,6256,25.77186002000235
+p0007,sequential,46,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",46,6701,3341,6404,26.338303492986597
+p0007,sequential,47,True,False,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",47,6850,3415,6552,26.90537158199004
+p0007,sequential,48,True,True,4,120144152,1407,1407,True,"**Improved Solution:**
+
+**Step 1:** Calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+**Step 2:** Multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final Answer:**  
+FINAL: 1407",48,6999,3489,6700,27.474251128005562
+p0007,scouts_local,1,True,False,5,120144152,1407,342,False,"342  
+FINAL: 342",2,209,73,3,0.7581709279911593
+p0007,scouts_local,2,True,False,5,120144152,1407,,False,"**Proposed Solution:**
+
+First, calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+Next, multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final:** 1407",4,527,195,66,1.8423063390073366
+p0007,scouts_local,3,True,False,5,120144152,1407,,False,"**Proposed Solution:**
+
+First, calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+Next, multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final:** 1407",20,3918,1624,1258,14.173434157011798
+p0007,scouts_local,4,True,True,5,120144152,1407,,False,"**Proposed Solution:**
+
+First, calculate the sum inside the parentheses:  
+$ 17 + 50 = 67 $
+
+Next, multiply the result by 21:  
+$ 67 \times 21 = 1407 $
+
+**Final:** 1407",36,7219,2936,2982,25.406426097993972
+p0008,evolutionary,1,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",6,696,258,463,2.25982534699142
+p0008,evolutionary,2,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",11,1429,523,928,4.523811652004952
+p0008,evolutionary,3,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",16,2162,789,1656,6.69984955000109
+p0008,evolutionary,4,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",21,2895,1055,2384,8.86525354499463
+p0008,evolutionary,5,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",26,3628,1327,3027,11.104784033988835
+p0008,evolutionary,6,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",31,4361,1593,3755,13.273433296999428
+p0008,evolutionary,7,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",36,5094,1858,4398,15.479685047001112
+p0008,evolutionary,8,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",41,5827,2123,5126,17.712744390999433
+p0008,evolutionary,9,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",46,6560,2388,5854,19.940642554982333
+p0008,evolutionary,10,False,True,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",48,6728,2503,6020,20.839900705002947
+p0008,scouts_local,1,True,False,2,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",2,232,86,3,0.8768380859983154
+p0008,scouts_local,2,True,False,2,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",18,3624,1695,308,14.638166782999178
+p0008,scouts_local,3,True,True,2,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",34,7016,3317,995,28.60082446798333
+p0008,scouts_d,1,True,False,3,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",2,232,86,3,0.8779992109921295
+p0008,scouts_d,2,True,False,3,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",18,3624,1695,308,14.80512807398918
+p0008,scouts_d,3,True,False,3,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",42,8598,4004,1152,34.98118894500658
+p0008,scouts_d,4,False,True,3,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",45,9051,4096,1494,35.82952782799839
+p0008,direct,1,True,True,4,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",1,58,36,0,0.4182210589933675
+p0008,sequential,1,True,False,5,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",1,58,36,0,0.4077252999995835
+p0008,sequential,2,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",2,168,115,3,1.060698837012751
+p0008,sequential,3,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",3,321,194,39,1.724664739012951
+p0008,sequential,4,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",4,474,273,191,2.3433775610174052
+p0008,sequential,5,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",5,627,352,343,2.962843960005557
+p0008,sequential,6,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",6,780,431,495,3.5779380970052443
+p0008,sequential,7,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",7,933,510,647,4.198023742006626
+p0008,sequential,8,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",8,1086,589,799,4.816118268005084
+p0008,sequential,9,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",9,1239,668,951,5.4311479040188715
+p0008,sequential,10,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",10,1392,747,1103,6.052698373008752
+p0008,sequential,11,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",11,1545,826,1255,6.67445366299944
+p0008,sequential,12,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",12,1698,905,1407,7.293334906018572
+p0008,sequential,13,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",13,1851,984,1559,7.909237561019836
+p0008,sequential,14,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",14,2004,1063,1711,8.52555338901584
+p0008,sequential,15,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",15,2157,1142,1863,9.142548574018292
+p0008,sequential,16,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",16,2310,1221,2015,9.758063995017437
+p0008,sequential,17,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",17,2463,1300,2167,10.373486124008195
+p0008,sequential,18,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",18,2616,1379,2319,10.990943273005541
+p0008,sequential,19,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",19,2769,1458,2471,11.606157111003995
+p0008,sequential,20,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",20,2922,1537,2623,12.22790504101431
+p0008,sequential,21,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",21,3075,1616,2775,12.84389049501624
+p0008,sequential,22,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",22,3228,1695,2927,13.465542014018865
+p0008,sequential,23,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",23,3381,1774,3079,14.087054301024182
+p0008,sequential,24,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",24,3534,1853,3231,14.704595000017434
+p0008,sequential,25,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",25,3687,1932,3383,15.323784805019386
+p0008,sequential,26,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",26,3840,2011,3535,15.94115036202129
+p0008,sequential,27,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",27,3993,2090,3687,16.56003734402475
+p0008,sequential,28,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",28,4146,2169,3839,17.178503102011746
+p0008,sequential,29,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",29,4299,2248,3991,17.794884920003824
+p0008,sequential,30,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",30,4452,2327,4143,18.411817903019255
+p0008,sequential,31,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",31,4605,2406,4295,19.0297777360247
+p0008,sequential,32,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",32,4758,2485,4447,19.644347216002643
+p0008,sequential,33,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",33,4911,2564,4599,20.262423300009686
+p0008,sequential,34,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",34,5064,2643,4751,20.878686336014653
+p0008,sequential,35,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",35,5217,2722,4903,21.49756788701052
+p0008,sequential,36,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",36,5370,2801,5055,22.11954089801293
+p0008,sequential,37,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",37,5523,2880,5207,22.742517907026922
+p0008,sequential,38,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",38,5676,2959,5359,23.360384899016935
+p0008,sequential,39,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",39,5829,3038,5511,23.97645209301845
+p0008,sequential,40,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",40,5982,3117,5663,24.590793080016738
+p0008,sequential,41,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",41,6135,3196,5815,25.208651532011572
+p0008,sequential,42,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",42,6288,3275,5967,25.823391463025473
+p0008,sequential,43,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",43,6441,3354,6119,26.437633099005325
+p0008,sequential,44,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",44,6594,3433,6271,27.060184865025803
+p0008,sequential,45,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",45,6747,3512,6423,27.68637074000435
+p0008,sequential,46,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",46,6900,3591,6575,28.30165355000645
+p0008,sequential,47,True,False,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",47,7053,3670,6727,28.925007757003186
+p0008,sequential,48,True,True,5,807632717,1409,,False,"**Improved Solution:**
+
+**Step 1:** Calculate $ 22 \times 67 $  
+$ 22 \times 67 = 1474 $  
+
+**Step 2:** Subtract 65 from the result  
+$ 1474 - 65 = 1409 $  
+
+**FINAL:** 1409",48,7206,3749,6879,29.547052032023203
+p0009,evolutionary,1,True,False,1,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",6,877,553,340,4.738496365986066
+p0009,evolutionary,2,True,False,1,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",11,1821,1019,815,8.706419293012004
+p0009,evolutionary,3,True,False,1,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",16,2733,1450,1464,12.35197292099474
+p0009,evolutionary,4,True,False,1,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",21,3674,1861,2256,15.815473499009386
+p0009,evolutionary,5,True,False,1,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",26,4618,2327,3080,19.69674556000973
+p0009,evolutionary,6,True,False,1,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",31,5562,2766,3790,23.408170776994666
+p0009,evolutionary,7,True,False,1,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",36,6506,3205,4617,27.05635882000206
+p0009,evolutionary,8,True,False,1,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",41,7450,3619,5556,30.475938608986326
+p0009,evolutionary,9,True,False,1,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",46,8395,4035,6409,33.9039637040114
+p0009,evolutionary,10,False,True,1,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",47,8567,4096,6580,34.406962078996
+p0009,scouts_d,1,True,False,2,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",2,294,195,3,1.7190966419875622
+p0009,scouts_d,2,True,False,2,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",18,4032,1951,1735,16.592457441991428
+p0009,scouts_d,3,False,True,2,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",36,8507,4096,3606,34.888301650993526
+p0009,direct,1,True,True,3,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",1,58,98,0,0.8849354270205367
+p0009,scouts_local,1,True,False,4,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",2,294,195,3,1.7429091910016723
+p0009,scouts_local,2,True,False,4,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",18,4032,1951,1735,16.840397769003175
+p0009,scouts_local,3,True,True,4,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",34,7972,3804,3471,32.841465992009034
+p0009,sequential,1,True,False,5,1160070190,-5097,-5097,True,"To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",1,58,98,0,0.895632474013837
+p0009,sequential,2,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",2,230,201,3,1.7564865760214161
+p0009,sequential,3,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",3,407,304,39,2.630736301012803
+p0009,sequential,4,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",4,584,407,215,3.441574106022017
+p0009,sequential,5,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",5,761,510,391,4.257047548016999
+p0009,sequential,6,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",6,938,613,567,5.0729044470062945
+p0009,sequential,7,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",7,1115,716,743,5.887161223014118
+p0009,sequential,8,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",8,1292,819,919,6.707406365021598
+p0009,sequential,9,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",9,1469,922,1095,7.522390024998458
+p0009,sequential,10,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",10,1646,1025,1271,8.336620295012835
+p0009,sequential,11,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",11,1823,1128,1447,9.149664853001013
+p0009,sequential,12,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",12,2000,1231,1623,9.963861441006884
+p0009,sequential,13,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",13,2177,1334,1799,10.78051808901364
+p0009,sequential,14,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",14,2354,1437,1975,11.597973144002026
+p0009,sequential,15,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",15,2531,1540,2151,12.417560666013742
+p0009,sequential,16,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",16,2708,1643,2327,13.231330011010868
+p0009,sequential,17,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",17,2885,1746,2503,14.044060796004487
+p0009,sequential,18,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",18,3062,1849,2679,14.857784821011592
+p0009,sequential,19,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",19,3239,1952,2855,15.673300030000973
+p0009,sequential,20,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",20,3416,2055,3031,16.48937269599992
+p0009,sequential,21,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",21,3593,2158,3207,17.30210063001141
+p0009,sequential,22,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",22,3770,2261,3383,18.115288839995628
+p0009,sequential,23,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",23,3947,2364,3559,18.92682583600981
+p0009,sequential,24,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",24,4124,2467,3735,19.7414518330188
+p0009,sequential,25,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",25,4301,2570,3911,20.551642922015162
+p0009,sequential,26,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",26,4478,2673,4087,21.358627578010783
+p0009,sequential,27,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",27,4655,2776,4263,22.17221500299638
+p0009,sequential,28,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",28,4832,2879,4439,22.98479963702266
+p0009,sequential,29,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",29,5009,2982,4615,23.799080735014286
+p0009,sequential,30,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",30,5186,3085,4791,24.614621105021797
+p0009,sequential,31,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",31,5363,3188,4967,25.426146378013073
+p0009,sequential,32,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",32,5540,3291,5143,26.235082201019395
+p0009,sequential,33,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",33,5717,3394,5319,27.041957306995755
+p0009,sequential,34,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",34,5894,3497,5495,27.851258222013712
+p0009,sequential,35,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",35,6071,3600,5671,28.666090550017543
+p0009,sequential,36,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",36,6248,3703,5847,29.48674836399732
+p0009,sequential,37,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",37,6425,3806,6023,30.29611635202309
+p0009,sequential,38,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",38,6602,3909,6199,31.107769955997355
+p0009,sequential,39,True,False,5,1160070190,-5097,-5097,True,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 5148 = -5097
+$$
+
+FINAL: -5097",39,6779,4012,6375,31.926501233014278
+p0009,sequential,40,True,True,5,1160070190,-5097,,False,"**Improved Solution:**
+
+To calculate $ 51 - 78 \times 66 $, we follow the order of operations (PEMDAS/BODMAS), where multiplication is performed before subtraction.
+
+First, calculate the multiplication:
+
+$$
+78 \times 66 = 5148
+$$
+
+Now subtract this result from 51:
+
+$$
+51 - 51",40,6956,4096,6551,32.5994737050205
+p0010,sequential,1,True,False,1,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",1,59,66,0,0.650526004988933
+p0010,sequential,2,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",2,199,133,3,1.2125425249978434
+p0010,sequential,3,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",3,340,202,41,1.7940548829792533
+p0010,sequential,4,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",4,483,271,91,2.370253064989811
+p0010,sequential,5,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",5,626,340,233,2.9043881419929676
+p0010,sequential,6,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",6,769,409,375,3.438460649980698
+p0010,sequential,7,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",7,912,478,517,3.9785219629993662
+p0010,sequential,8,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",8,1055,547,659,4.520548438973492
+p0010,sequential,9,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",9,1198,616,801,5.053072053997312
+p0010,sequential,10,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",10,1341,685,943,5.5890017509809695
+p0010,sequential,11,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",11,1484,754,1085,6.120369053998729
+p0010,sequential,12,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",12,1627,823,1227,6.656271724990802
+p0010,sequential,13,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",13,1770,892,1369,7.192677838989766
+p0010,sequential,14,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",14,1913,961,1511,7.730115070997272
+p0010,sequential,15,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",15,2056,1030,1653,8.26043614599621
+p0010,sequential,16,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",16,2199,1099,1795,8.79419923198293
+p0010,sequential,17,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",17,2342,1168,1937,9.326595152990194
+p0010,sequential,18,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",18,2485,1237,2079,9.859927599987714
+p0010,sequential,19,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",19,2628,1306,2221,10.391154837998329
+p0010,sequential,20,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",20,2771,1375,2363,10.921769263979513
+p0010,sequential,21,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",21,2914,1444,2505,11.455384458997287
+p0010,sequential,22,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",22,3057,1513,2647,11.993402608990436
+p0010,sequential,23,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",23,3200,1582,2789,12.531948854972143
+p0010,sequential,24,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",24,3343,1651,2931,13.061471751978388
+p0010,sequential,25,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",25,3486,1720,3073,13.596729482989758
+p0010,sequential,26,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",26,3629,1789,3215,14.126830356981372
+p0010,sequential,27,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",27,3772,1858,3357,14.66015134198824
+p0010,sequential,28,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",28,3915,1927,3499,15.192654492973816
+p0010,sequential,29,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",29,4058,1996,3641,15.726873265986796
+p0010,sequential,30,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",30,4201,2065,3783,16.25696641797549
+p0010,sequential,31,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",31,4344,2134,3925,16.789590285974555
+p0010,sequential,32,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",32,4487,2203,4067,17.347145671985345
+p0010,sequential,33,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",33,4630,2272,4209,17.878026463993592
+p0010,sequential,34,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",34,4773,2341,4351,18.408483624982182
+p0010,sequential,35,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",35,4916,2410,4493,18.935966541990638
+p0010,sequential,36,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",36,5059,2479,4635,19.467242361977696
+p0010,sequential,37,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",37,5202,2548,4777,19.99748942698352
+p0010,sequential,38,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",38,5345,2617,4919,20.529110222996678
+p0010,sequential,39,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",39,5488,2686,5061,21.05810353497509
+p0010,sequential,40,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",40,5631,2755,5203,21.589847083989298
+p0010,sequential,41,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",41,5774,2824,5345,22.118191215995466
+p0010,sequential,42,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",42,5917,2893,5487,22.649077784997644
+p0010,sequential,43,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",43,6060,2962,5629,23.17649153599632
+p0010,sequential,44,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",44,6203,3031,5771,23.70537680698908
+p0010,sequential,45,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",45,6346,3100,5913,24.23129577297368
+p0010,sequential,46,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",46,6489,3169,6055,24.76256540097529
+p0010,sequential,47,True,False,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",47,6632,3238,6197,25.290663801977644
+p0010,sequential,48,True,True,1,558735920,5000,,False,"**Improved Solution:**
+
+First, calculate the sum inside the parentheses:  
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:  
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",48,6775,3307,6339,25.81911193797714
+p0010,evolutionary,1,True,False,2,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",6,758,355,382,3.045827889989596
+p0010,evolutionary,2,True,False,2,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",11,1570,677,910,5.754839556990191
+p0010,evolutionary,3,True,False,2,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",16,2382,999,1717,8.403242178988876
+p0010,evolutionary,4,True,False,2,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",21,3194,1321,2524,11.048767738975585
+p0010,evolutionary,5,True,False,2,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",26,4007,1644,3199,13.736449770978652
+p0010,evolutionary,6,True,False,2,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",31,4788,1934,3975,16.15040995000163
+p0010,evolutionary,7,True,False,2,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",36,5603,2258,4640,18.853044830990257
+p0010,evolutionary,8,True,False,2,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",41,6415,2580,5447,21.53807621699525
+p0010,evolutionary,9,True,False,2,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",46,7227,2902,6254,24.210657574993093
+p0010,evolutionary,10,False,True,2,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",48,7426,2977,6451,24.83530696897651
+p0010,scouts_d,1,True,False,3,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",2,263,129,3,1.2092070420039818
+p0010,scouts_d,2,True,False,3,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",18,3395,1364,1402,11.898916245001601
+p0010,scouts_d,3,True,False,3,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",42,8018,3203,3668,27.788760788011132
+p0010,scouts_d,4,False,True,3,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",48,8965,3613,4143,31.331434374995297
+p0010,direct,1,True,True,4,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",1,59,66,0,0.6446745940193068
+p0010,scouts_local,1,True,False,5,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",2,263,129,3,1.2173744759929832
+p0010,scouts_local,2,True,False,5,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",18,3395,1364,1402,12.081597698997939
+p0010,scouts_local,3,True,True,5,558735920,5000,,False,"**Solution:**
+
+First, calculate the sum inside the parentheses:
+$$ 75 + 25 = 100 $$
+
+Next, multiply the result by 50:
+$$ 100 \times 50 = 5000 $$
+
+**FINAL: 5000**",34,6428,2440,3298,21.407451905979542

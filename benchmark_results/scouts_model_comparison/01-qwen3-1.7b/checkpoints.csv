@@ -1,0 +1,1932 @@
+problem_id,algorithm,generation,generation_complete,final,execution_order,llm_seed,expected,parsed,correct,answer,calls,input_tokens,output_tokens,cached_input_tokens,seconds
+p0001,evolutionary,1,True,False,1,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",6,675,240,449,1.1081780789827462
+p0001,evolutionary,2,True,False,1,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",11,1316,423,900,1.9650131349917501
+p0001,evolutionary,3,True,False,1,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",16,1957,606,1536,2.7789638249960262
+p0001,evolutionary,4,True,False,1,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",21,2598,789,2172,3.579107836005278
+p0001,evolutionary,5,True,False,1,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",26,3239,972,2808,4.3587911629874725
+p0001,evolutionary,6,True,False,1,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",31,3880,1155,3444,5.163064859982114
+p0001,evolutionary,7,True,False,1,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",36,4521,1338,4080,5.947318935999647
+p0001,evolutionary,8,True,False,1,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",41,5162,1521,4716,6.728144475986483
+p0001,evolutionary,9,True,False,1,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",46,5803,1704,5352,7.511782282002969
+p0001,evolutionary,10,False,True,1,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",48,5964,1742,5511,7.679094146005809
+p0001,direct,1,True,True,2,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",1,57,31,0,0.24445852197823115
+p0001,scouts_d,1,True,False,3,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",2,225,80,3,0.4815046400181018
+p0001,scouts_d,2,True,False,3,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",18,3616,1788,228,8.096872472000541
+p0001,scouts_d,3,True,False,3,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",42,8344,3950,974,17.866927520022728
+p0001,scouts_d,4,False,True,3,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",45,8834,4096,1169,18.5580564350239
+p0001,sequential,1,True,False,4,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",1,57,31,0,0.24693567998474464
+p0001,sequential,2,True,False,4,329194353,137,137,True,FINAL: 137,2,161,38,3,0.30871721799485385
+p0001,sequential,3,True,False,4,329194353,137,227,False,FINAL: 227,3,241,45,38,0.35846233897609636
+p0001,sequential,4,True,False,4,329194353,137,227,False,FINAL: 227,4,321,52,76,0.40475649997824803
+p0001,sequential,5,True,False,4,329194353,137,227,False,FINAL: 227,5,401,59,155,0.4386039169912692
+p0001,sequential,6,True,False,4,329194353,137,227,False,FINAL: 227,6,481,66,234,0.47018151098745875
+p0001,sequential,7,True,False,4,329194353,137,227,False,FINAL: 227,7,561,73,313,0.5033068569900934
+p0001,sequential,8,True,False,4,329194353,137,227,False,FINAL: 227,8,641,80,392,0.5352397259848658
+p0001,sequential,9,True,False,4,329194353,137,227,False,FINAL: 227,9,721,87,471,0.567624111979967
+p0001,sequential,10,True,False,4,329194353,137,227,False,FINAL: 227,10,801,94,550,0.5990512539865449
+p0001,sequential,11,True,False,4,329194353,137,227,False,FINAL: 227,11,881,101,629,0.6308383909927215
+p0001,sequential,12,True,False,4,329194353,137,227,False,FINAL: 227,12,961,108,708,0.6629986729822122
+p0001,sequential,13,True,False,4,329194353,137,227,False,FINAL: 227,13,1041,115,787,0.6960180279857013
+p0001,sequential,14,True,False,4,329194353,137,227,False,FINAL: 227,14,1121,122,866,0.728277841990348
+p0001,sequential,15,True,False,4,329194353,137,227,False,FINAL: 227,15,1201,129,945,0.7605993159813806
+p0001,sequential,16,True,False,4,329194353,137,227,False,FINAL: 227,16,1281,136,1024,0.7925528459891211
+p0001,sequential,17,True,False,4,329194353,137,227,False,FINAL: 227,17,1361,143,1103,0.8248508999822661
+p0001,sequential,18,True,False,4,329194353,137,227,False,FINAL: 227,18,1441,150,1182,0.8564244239823893
+p0001,sequential,19,True,False,4,329194353,137,227,False,FINAL: 227,19,1521,157,1261,0.8926725269993767
+p0001,sequential,20,True,False,4,329194353,137,227,False,FINAL: 227,20,1601,164,1340,0.9278872039867565
+p0001,sequential,21,True,False,4,329194353,137,227,False,FINAL: 227,21,1681,171,1419,0.9623629399866331
+p0001,sequential,22,True,False,4,329194353,137,227,False,FINAL: 227,22,1761,178,1498,0.9965641829767264
+p0001,sequential,23,True,False,4,329194353,137,227,False,FINAL: 227,23,1841,185,1577,1.0315083859895822
+p0001,sequential,24,True,False,4,329194353,137,227,False,FINAL: 227,24,1921,192,1656,1.063344423979288
+p0001,sequential,25,True,False,4,329194353,137,227,False,FINAL: 227,25,2001,199,1735,1.0956548979738727
+p0001,sequential,26,True,False,4,329194353,137,227,False,FINAL: 227,26,2081,206,1814,1.1301837149949279
+p0001,sequential,27,True,False,4,329194353,137,227,False,FINAL: 227,27,2161,213,1893,1.1642158049799036
+p0001,sequential,28,True,False,4,329194353,137,227,False,FINAL: 227,28,2241,220,1972,1.1981706939986907
+p0001,sequential,29,True,False,4,329194353,137,227,False,FINAL: 227,29,2321,227,2051,1.2314729829959106
+p0001,sequential,30,True,False,4,329194353,137,227,False,FINAL: 227,30,2401,234,2130,1.2641752829949837
+p0001,sequential,31,True,False,4,329194353,137,227,False,FINAL: 227,31,2481,241,2209,1.298219493997749
+p0001,sequential,32,True,False,4,329194353,137,227,False,FINAL: 227,32,2561,248,2288,1.3296330949815456
+p0001,sequential,33,True,False,4,329194353,137,227,False,FINAL: 227,33,2641,255,2367,1.3722219609771855
+p0001,sequential,34,True,False,4,329194353,137,227,False,FINAL: 227,34,2721,262,2446,1.4060835179989226
+p0001,sequential,35,True,False,4,329194353,137,227,False,FINAL: 227,35,2801,269,2525,1.4393985770002473
+p0001,sequential,36,True,False,4,329194353,137,227,False,FINAL: 227,36,2881,276,2604,1.4716852809942793
+p0001,sequential,37,True,False,4,329194353,137,227,False,FINAL: 227,37,2961,283,2683,1.50704854997457
+p0001,sequential,38,True,False,4,329194353,137,227,False,FINAL: 227,38,3041,290,2762,1.5401688859856222
+p0001,sequential,39,True,False,4,329194353,137,227,False,FINAL: 227,39,3121,297,2841,1.5716406279825605
+p0001,sequential,40,True,False,4,329194353,137,227,False,FINAL: 227,40,3201,304,2920,1.6055721559969243
+p0001,sequential,41,True,False,4,329194353,137,227,False,FINAL: 227,41,3281,311,2999,1.6375826759904157
+p0001,sequential,42,True,False,4,329194353,137,227,False,FINAL: 227,42,3361,318,3078,1.6684546689793933
+p0001,sequential,43,True,False,4,329194353,137,227,False,FINAL: 227,43,3441,325,3157,1.7033864119730424
+p0001,sequential,44,True,False,4,329194353,137,227,False,FINAL: 227,44,3521,332,3236,1.7362952849944122
+p0001,sequential,45,True,False,4,329194353,137,227,False,FINAL: 227,45,3601,339,3315,1.7694774519768544
+p0001,sequential,46,True,False,4,329194353,137,227,False,FINAL: 227,46,3681,346,3394,1.8004543469869532
+p0001,sequential,47,True,False,4,329194353,137,227,False,FINAL: 227,47,3761,353,3473,1.832316334999632
+p0001,sequential,48,True,True,4,329194353,137,227,False,FINAL: 227,48,3841,360,3552,1.8643502240011003
+p0001,scouts_local,1,True,False,5,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",2,225,80,3,0.48045848301262595
+p0001,scouts_local,2,True,False,5,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",18,3616,1788,228,8.181528709013946
+p0001,scouts_local,3,True,True,5,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",34,6865,3306,698,15.115905015001772
+p0002,scouts_d,1,True,False,1,937555357,9570,11286,False,Final: 11286,2,207,76,3,0.48854023599415086
+p0002,scouts_d,2,True,False,1,937555357,9570,9570,True,"To calculate $(61 + 49) \times 87$ exactly, we follow these steps:
+
+1. Add 61 and 49:
+   $$
+   61 + 49 = 110
+   $$
+
+2. Multiply the result by 87:
+   $$
+   110 \times 87
+   $$
+
+To compute $110 \times 87$, we can break it down:
+$$
+110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7)
+$$
+$$
+= 8800 + 770 = 9570
+$$
+
+Final: 9570
+
+FINAL: 9570",4,642,325,66,1.599724450003123
+p0002,scouts_d,3,True,False,1,937555357,9570,9570,True,"To calculate $(61 + 49) \times 87$ exactly, we follow these steps:
+
+1. Add 61 and 49:
+   $$
+   61 + 49 = 110
+   $$
+
+2. Multiply the result by 87:
+   $$
+   110 \times 87
+   $$
+
+To compute $110 \times 87$, we can break it down:
+$$
+110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7)
+$$
+$$
+= 8800 + 770 = 9570
+$$
+
+Final: 9570
+
+FINAL: 9570",20,5550,2353,1926,10.885469202999957
+p0002,scouts_d,4,False,True,1,937555357,9570,9570,True,"To calculate $(61 + 49) \times 87$ exactly, we follow these steps:
+
+1. Add 61 and 49:
+   $$
+   61 + 49 = 110
+   $$
+
+2. Multiply the result by 87:
+   $$
+   110 \times 87
+   $$
+
+To compute $110 \times 87$, we can break it down:
+$$
+110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7)
+$$
+$$
+= 8800 + 770 = 9570
+$$
+
+Final: 9570
+
+FINAL: 9570",35,9977,4096,4050,18.948554789007176
+p0002,sequential,1,True,False,2,937555357,9570,11286,False,Final: 11286,1,59,9,0,0.1559156970179174
+p0002,sequential,2,True,False,2,937555357,9570,11286,False,FINAL: 11286,2,143,18,3,0.22310189600102603
+p0002,sequential,3,True,False,2,937555357,9570,11286,False,FINAL: 11286,3,227,27,40,0.28022714200778864
+p0002,sequential,4,True,False,2,937555357,9570,11286,False,FINAL: 11286,4,311,36,123,0.3224210549960844
+p0002,sequential,5,True,False,2,937555357,9570,11286,False,FINAL: 11286,5,395,45,206,0.3650444830127526
+p0002,sequential,6,True,False,2,937555357,9570,11286,False,FINAL: 11286,6,479,54,289,0.4065936070110183
+p0002,sequential,7,True,False,2,937555357,9570,11286,False,FINAL: 11286,7,563,63,372,0.4483960439974908
+p0002,sequential,8,True,False,2,937555357,9570,11286,False,FINAL: 11286,8,647,72,455,0.4924931830028072
+p0002,sequential,9,True,False,2,937555357,9570,11286,False,FINAL: 11286,9,731,81,538,0.5340741870168131
+p0002,sequential,10,True,False,2,937555357,9570,11286,False,FINAL: 11286,10,815,90,621,0.5755066779966
+p0002,sequential,11,True,False,2,937555357,9570,11286,False,FINAL: 11286,11,899,99,704,0.6174723570002243
+p0002,sequential,12,True,False,2,937555357,9570,11286,False,FINAL: 11286,12,983,108,787,0.6599779240204953
+p0002,sequential,13,True,False,2,937555357,9570,11286,False,FINAL: 11286,13,1067,117,870,0.7016879790171515
+p0002,sequential,14,True,False,2,937555357,9570,11286,False,FINAL: 11286,14,1151,126,953,0.7431004800018854
+p0002,sequential,15,True,False,2,937555357,9570,11286,False,FINAL: 11286,15,1235,135,1036,0.7883734260103665
+p0002,sequential,16,True,False,2,937555357,9570,11286,False,FINAL: 11286,16,1319,144,1119,0.8314068000181578
+p0002,sequential,17,True,False,2,937555357,9570,11286,False,FINAL: 11286,17,1403,153,1202,0.8744453440012876
+p0002,sequential,18,True,False,2,937555357,9570,11286,False,FINAL: 11286,18,1487,162,1285,0.9156801530043595
+p0002,sequential,19,True,False,2,937555357,9570,11286,False,FINAL: 11286,19,1571,171,1368,0.9567376490158495
+p0002,sequential,20,True,False,2,937555357,9570,11286,False,FINAL: 11286,20,1655,180,1451,0.9983387130196206
+p0002,sequential,21,True,False,2,937555357,9570,11286,False,FINAL: 11286,21,1739,189,1534,1.0405638850061223
+p0002,sequential,22,True,False,2,937555357,9570,11286,False,FINAL: 11286,22,1823,198,1617,1.0815587700053584
+p0002,sequential,23,True,False,2,937555357,9570,11286,False,FINAL: 11286,23,1907,207,1700,1.1228547189966775
+p0002,sequential,24,True,False,2,937555357,9570,11286,False,FINAL: 11286,24,1991,216,1783,1.1647202770109288
+p0002,sequential,25,True,False,2,937555357,9570,11286,False,FINAL: 11286,25,2075,225,1866,1.205431498005055
+p0002,sequential,26,True,False,2,937555357,9570,11286,False,FINAL: 11286,26,2159,234,1949,1.2449409520195331
+p0002,sequential,27,True,False,2,937555357,9570,11286,False,FINAL: 11286,27,2243,243,2032,1.2860486980061978
+p0002,sequential,28,True,False,2,937555357,9570,11286,False,FINAL: 11286,28,2327,252,2115,1.327953775995411
+p0002,sequential,29,True,False,2,937555357,9570,11286,False,FINAL: 11286,29,2411,261,2198,1.369916005001869
+p0002,sequential,30,True,False,2,937555357,9570,11286,False,FINAL: 11286,30,2495,270,2281,1.4108344090054743
+p0002,sequential,31,True,False,2,937555357,9570,11286,False,FINAL: 11286,31,2579,279,2364,1.4525011840160005
+p0002,sequential,32,True,False,2,937555357,9570,11286,False,FINAL: 11286,32,2663,288,2447,1.4926559170125984
+p0002,sequential,33,True,False,2,937555357,9570,11286,False,FINAL: 11286,33,2747,297,2530,1.534214420011267
+p0002,sequential,34,True,False,2,937555357,9570,11286,False,FINAL: 11286,34,2831,306,2613,1.5743922230030876
+p0002,sequential,35,True,False,2,937555357,9570,11286,False,FINAL: 11286,35,2915,315,2696,1.6146981280180626
+p0002,sequential,36,True,False,2,937555357,9570,11286,False,FINAL: 11286,36,2999,324,2779,1.6557833940023556
+p0002,sequential,37,True,False,2,937555357,9570,11286,False,FINAL: 11286,37,3083,333,2862,1.6967258180084173
+p0002,sequential,38,True,False,2,937555357,9570,11286,False,FINAL: 11286,38,3167,342,2945,1.7369036310119554
+p0002,sequential,39,True,False,2,937555357,9570,11286,False,FINAL: 11286,39,3251,351,3028,1.7780225170135964
+p0002,sequential,40,True,False,2,937555357,9570,11286,False,FINAL: 11286,40,3335,360,3111,1.8191793140140362
+p0002,sequential,41,True,False,2,937555357,9570,11286,False,FINAL: 11286,41,3419,369,3194,1.8594101979979314
+p0002,sequential,42,True,False,2,937555357,9570,11286,False,FINAL: 11286,42,3503,378,3277,1.8999127949937247
+p0002,sequential,43,True,False,2,937555357,9570,11286,False,FINAL: 11286,43,3587,387,3360,1.9416377900051884
+p0002,sequential,44,True,False,2,937555357,9570,11286,False,FINAL: 11286,44,3671,396,3443,1.983004659996368
+p0002,sequential,45,True,False,2,937555357,9570,11286,False,FINAL: 11286,45,3755,405,3526,2.023857943015173
+p0002,sequential,46,True,False,2,937555357,9570,11286,False,FINAL: 11286,46,3839,414,3609,2.064559543010546
+p0002,sequential,47,True,False,2,937555357,9570,11286,False,FINAL: 11286,47,3923,423,3692,2.1051307420129888
+p0002,sequential,48,True,True,2,937555357,9570,11286,False,FINAL: 11286,48,4007,432,3775,2.1449793100182433
+p0002,scouts_local,1,True,False,3,937555357,9570,11286,False,Final: 11286,2,207,76,3,0.4725720600108616
+p0002,scouts_local,2,True,False,3,937555357,9570,9570,True,"To calculate $(61 + 49) \times 87$ exactly, we follow these steps:
+
+1. Add 61 and 49:
+   $$
+   61 + 49 = 110
+   $$
+
+2. Multiply the result by 87:
+   $$
+   110 \times 87
+   $$
+
+To compute $110 \times 87$, we can break it down:
+$$
+110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7)
+$$
+$$
+= 8800 + 770 = 9570
+$$
+
+Final: 9570
+
+FINAL: 9570",4,642,325,66,1.5691333360155113
+p0002,scouts_local,3,True,False,3,937555357,9570,9570,True,"To calculate $(61 + 49) \times 87$ exactly, we follow these steps:
+
+1. Add 61 and 49:
+   $$
+   61 + 49 = 110
+   $$
+
+2. Multiply the result by 87:
+   $$
+   110 \times 87
+   $$
+
+To compute $110 \times 87$, we can break it down:
+$$
+110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7)
+$$
+$$
+= 8800 + 770 = 9570
+$$
+
+Final: 9570
+
+FINAL: 9570",20,5550,2353,1926,10.81839703200967
+p0002,scouts_local,4,False,True,3,937555357,9570,9570,True,"To calculate $(61 + 49) \times 87$ exactly, we follow these steps:
+
+1. Add 61 and 49:
+   $$
+   61 + 49 = 110
+   $$
+
+2. Multiply the result by 87:
+   $$
+   110 \times 87
+   $$
+
+To compute $110 \times 87$, we can break it down:
+$$
+110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7)
+$$
+$$
+= 8800 + 770 = 9570
+$$
+
+Final: 9570
+
+FINAL: 9570",35,9977,4096,4050,18.85823351799627
+p0002,evolutionary,1,True,False,4,937555357,9570,11286,False,Final: 11286,6,620,226,249,1.1900514510052744
+p0002,evolutionary,2,True,False,4,937555357,9570,11286,False,Final: 11286,11,1206,442,663,2.1973372049978934
+p0002,evolutionary,3,True,False,4,937555357,9570,11286,False,Final: 11286,16,1792,658,1163,3.2287350080150645
+p0002,evolutionary,4,True,False,4,937555357,9570,9570,True,"First, calculate the sum inside the parentheses:
+
+$$
+61 + 49 = 110
+$$
+
+Now multiply by 87:
+
+$$
+110 \times 87 = 9570
+$$
+
+FINAL: 9570",21,2429,924,1658,4.4224147550121415
+p0002,evolutionary,5,True,False,4,937555357,9570,9570,True,"First, calculate the sum inside the parentheses:
+
+$$
+61 + 49 = 110
+$$
+
+Now multiply by 87:
+
+$$
+110 \times 87 = 9570
+$$
+
+FINAL: 9570",26,3115,1125,2079,5.411758339003427
+p0002,evolutionary,6,True,False,4,937555357,9570,9570,True,"First, calculate the sum inside the parentheses:
+
+$$
+61 + 49 = 110
+$$
+
+Now multiply by 87:
+
+$$
+110 \times 87 = 9570
+$$
+
+FINAL: 9570",31,3801,1326,2679,6.356803973991191
+p0002,evolutionary,7,True,False,4,937555357,9570,9570,True,"First, calculate the sum inside the parentheses:
+
+$$
+61 + 49 = 110
+$$
+
+Now multiply by 87:
+
+$$
+110 \times 87 = 9570
+$$
+
+FINAL: 9570",36,4487,1528,3278,7.317760113015538
+p0002,evolutionary,8,True,False,4,937555357,9570,9570,True,"First, calculate the sum inside the parentheses:
+
+$$
+61 + 49 = 110
+$$
+
+Now multiply by 87:
+
+$$
+110 \times 87 = 9570
+$$
+
+FINAL: 9570",41,5216,1765,3872,8.400969623005949
+p0002,evolutionary,9,True,False,4,937555357,9570,9570,True,"First, calculate the sum inside the parentheses:
+
+$$
+61 + 49 = 110
+$$
+
+Now multiply by 87:
+
+$$
+110 \times 87 = 9570
+$$
+
+FINAL: 9570",46,5902,1957,4473,9.296606132993475
+p0002,evolutionary,10,False,True,4,937555357,9570,9570,True,"First, calculate the sum inside the parentheses:
+
+$$
+61 + 49 = 110
+$$
+
+Now multiply by 87:
+
+$$
+110 \times 87 = 9570
+$$
+
+FINAL: 9570",48,6095,1974,4664,9.384605700994143
+p0002,direct,1,True,True,5,937555357,9570,11286,False,Final: 11286,1,59,9,0,0.14959517598617822
+p0003,sequential,1,True,False,1,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",1,59,172,0,0.7818814349884633
+p0003,sequential,2,True,False,1,710490152,8970,8970,True,"Improved solution:
+
+First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",2,306,347,3,1.5355458839912899
+p0003,sequential,3,True,False,1,710490152,8970,8970,True,FINAL: 8970,3,556,355,40,1.6238908029918093
+p0003,sequential,4,True,False,1,710490152,8970,8970,True,FINAL: 8970,4,639,363,77,1.6935923029959667
+p0003,sequential,5,True,False,1,710490152,8970,8970,True,FINAL: 8970,5,722,371,159,1.7293198400002439
+p0003,sequential,6,True,False,1,710490152,8970,8970,True,FINAL: 8970,6,805,379,241,1.7649391849990934
+p0003,sequential,7,True,False,1,710490152,8970,8970,True,FINAL: 8970,7,888,387,323,1.8016536659852136
+p0003,sequential,8,True,False,1,710490152,8970,8970,True,FINAL: 8970,8,971,395,405,1.839370311005041
+p0003,sequential,9,True,False,1,710490152,8970,8970,True,FINAL: 8970,9,1054,403,487,1.876829782006098
+p0003,sequential,10,True,False,1,710490152,8970,8970,True,FINAL: 8970,10,1137,411,569,1.9162187199981418
+p0003,sequential,11,True,False,1,710490152,8970,8970,True,FINAL: 8970,11,1220,419,651,1.9534229970013257
+p0003,sequential,12,True,False,1,710490152,8970,8970,True,FINAL: 8970,12,1303,427,733,1.9912438140017912
+p0003,sequential,13,True,False,1,710490152,8970,8970,True,FINAL: 8970,13,1386,435,815,2.0283473299932666
+p0003,sequential,14,True,False,1,710490152,8970,8970,True,FINAL: 8970,14,1469,443,897,2.0639834860048722
+p0003,sequential,15,True,False,1,710490152,8970,8970,True,FINAL: 8970,15,1552,451,979,2.1001791289891116
+p0003,sequential,16,True,False,1,710490152,8970,8970,True,FINAL: 8970,16,1635,459,1061,2.1371497130021453
+p0003,sequential,17,True,False,1,710490152,8970,8970,True,FINAL: 8970,17,1718,467,1143,2.1739777059992775
+p0003,sequential,18,True,False,1,710490152,8970,8970,True,FINAL: 8970,18,1801,475,1225,2.2111991929996293
+p0003,sequential,19,True,False,1,710490152,8970,8970,True,FINAL: 8970,19,1884,483,1307,2.249250902008498
+p0003,sequential,20,True,False,1,710490152,8970,8970,True,FINAL: 8970,20,1967,491,1389,2.2872683010064065
+p0003,sequential,21,True,False,1,710490152,8970,8970,True,FINAL: 8970,21,2050,499,1471,2.3238078489957843
+p0003,sequential,22,True,False,1,710490152,8970,8970,True,FINAL: 8970,22,2133,507,1553,2.3609999360051006
+p0003,sequential,23,True,False,1,710490152,8970,8970,True,FINAL: 8970,23,2216,515,1635,2.3975735050044023
+p0003,sequential,24,True,False,1,710490152,8970,8970,True,FINAL: 8970,24,2299,523,1717,2.4342224239953794
+p0003,sequential,25,True,False,1,710490152,8970,8970,True,FINAL: 8970,25,2382,531,1799,2.4723003929830156
+p0003,sequential,26,True,False,1,710490152,8970,8970,True,FINAL: 8970,26,2465,539,1881,2.509864685998764
+p0003,sequential,27,True,False,1,710490152,8970,8970,True,FINAL: 8970,27,2548,547,1963,2.5487497359863482
+p0003,sequential,28,True,False,1,710490152,8970,8970,True,FINAL: 8970,28,2631,555,2045,2.5867083439952694
+p0003,sequential,29,True,False,1,710490152,8970,8970,True,FINAL: 8970,29,2714,563,2127,2.6247273629996926
+p0003,sequential,30,True,False,1,710490152,8970,8970,True,FINAL: 8970,30,2797,571,2209,2.6631710669898894
+p0003,sequential,31,True,False,1,710490152,8970,8970,True,FINAL: 8970,31,2880,579,2291,2.700453355006175
+p0003,sequential,32,True,False,1,710490152,8970,8970,True,FINAL: 8970,32,2963,587,2373,2.7377695940085687
+p0003,sequential,33,True,False,1,710490152,8970,8970,True,FINAL: 8970,33,3046,595,2455,2.7742016009869985
+p0003,sequential,34,True,False,1,710490152,8970,8970,True,FINAL: 8970,34,3129,603,2537,2.8116103709908202
+p0003,sequential,35,True,False,1,710490152,8970,8970,True,FINAL: 8970,35,3212,611,2619,2.848932410008274
+p0003,sequential,36,True,False,1,710490152,8970,8970,True,FINAL: 8970,36,3295,619,2701,2.885179053992033
+p0003,sequential,37,True,False,1,710490152,8970,8970,True,FINAL: 8970,37,3378,627,2783,2.921584260009695
+p0003,sequential,38,True,False,1,710490152,8970,8970,True,FINAL: 8970,38,3461,635,2865,2.958502863009926
+p0003,sequential,39,True,False,1,710490152,8970,8970,True,FINAL: 8970,39,3544,643,2947,2.9958000220067333
+p0003,sequential,40,True,False,1,710490152,8970,8970,True,FINAL: 8970,40,3627,651,3029,3.0341701849829406
+p0003,sequential,41,True,False,1,710490152,8970,8970,True,FINAL: 8970,41,3710,659,3111,3.071225269988645
+p0003,sequential,42,True,False,1,710490152,8970,8970,True,FINAL: 8970,42,3793,667,3193,3.1084192380076274
+p0003,sequential,43,True,False,1,710490152,8970,8970,True,FINAL: 8970,43,3876,675,3275,3.14473997199093
+p0003,sequential,44,True,False,1,710490152,8970,8970,True,FINAL: 8970,44,3959,683,3357,3.181205589004094
+p0003,sequential,45,True,False,1,710490152,8970,8970,True,FINAL: 8970,45,4042,691,3439,3.2165394499897957
+p0003,sequential,46,True,False,1,710490152,8970,8970,True,FINAL: 8970,46,4125,699,3521,3.2525297600077465
+p0003,sequential,47,True,False,1,710490152,8970,8970,True,FINAL: 8970,47,4208,707,3603,3.288456579990452
+p0003,sequential,48,True,True,1,710490152,8970,8970,True,FINAL: 8970,48,4291,715,3685,3.324917205987731
+p0003,evolutionary,1,True,False,2,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",6,784,405,244,1.9505639190028887
+p0003,evolutionary,2,True,False,2,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",11,1944,936,822,4.371147319005104
+p0003,evolutionary,3,True,False,2,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",16,3079,1435,1556,6.650056412006961
+p0003,evolutionary,4,True,False,2,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",21,4393,2149,2352,9.81994368400774
+p0003,evolutionary,5,True,False,2,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",26,5631,2770,2960,12.626005729020108
+p0003,evolutionary,6,True,False,2,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",31,6843,3353,3759,15.251058669004124
+p0003,evolutionary,7,True,False,2,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",36,7922,3775,4751,17.181332631007535
+p0003,evolutionary,8,False,True,2,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",38,8228,4096,5055,18.551263324014144
+p0003,scouts_d,1,True,False,3,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",2,370,271,3,1.2715271780034527
+p0003,scouts_d,2,True,False,3,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",18,5496,2678,1479,12.099972327996511
+p0003,scouts_d,3,False,True,3,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",27,8366,4096,2734,18.412160086998483
+p0003,scouts_local,1,True,False,4,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",2,370,271,3,1.2496228849922772
+p0003,scouts_local,2,True,False,4,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",18,5496,2678,1479,12.044653443997959
+p0003,scouts_local,3,False,True,4,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",27,8366,4096,2734,18.32638072100235
+p0003,direct,1,True,True,5,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",1,59,172,0,0.7866116779914591
+p0004,scouts_d,1,True,False,1,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,2,226,118,3,0.6500338269979693
+p0004,scouts_d,2,True,False,1,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,18,3227,1431,485,6.6629462109995075
+p0004,scouts_d,3,True,False,1,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,42,7831,3573,1449,16.326810530998046
+p0004,scouts_d,4,False,True,1,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,48,8950,4096,1752,18.696380681998562
+p0004,scouts_local,1,True,False,2,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,2,226,118,3,0.6269119610078633
+p0004,scouts_local,2,True,False,2,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,18,3227,1431,485,6.696815046016127
+p0004,scouts_local,3,True,True,2,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,34,6342,2855,1069,13.078758949006442
+p0004,direct,1,True,True,3,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,1,58,30,0,0.23735936600132845
+p0004,sequential,1,True,False,4,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,1,58,30,0,0.22928051601047628
+p0004,sequential,2,True,False,4,1259508728,-4208,-4208,True,Final: -4208,2,162,38,3,0.2935740349930711
+p0004,sequential,3,True,False,4,1259508728,-4208,-4208,True,Final: -4208,3,244,46,41,0.34648842699243687
+p0004,sequential,4,True,False,4,1259508728,-4208,-4208,True,"The previous solution is incorrect. The error lies in the order of operations. According to PEMDAS (Parentheses, Exponents, Multiplication and Division, Addition and Subtraction), multiplication should be performed before subtraction.
+
+### Corrected Solution:
+First, calculate $ 57 \times 75 $:
+$$
+57 \times 75 = 4275
+$$
+Then subtract from 67:
+$$
+67 - 4275 = -4208
+$$
+
+### Final:
+FINAL: -4208",4,326,164,122,0.8084317320026457
+p0004,sequential,5,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,5,518,172,158,0.8783164049964398
+p0004,sequential,6,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,6,600,180,194,0.937791742006084
+p0004,sequential,7,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,7,682,188,275,0.975351981993299
+p0004,sequential,8,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,8,764,196,356,1.0138769659970421
+p0004,sequential,9,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,9,846,204,437,1.0517919209960382
+p0004,sequential,10,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,10,928,212,518,1.0894527430064045
+p0004,sequential,11,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,11,1010,220,599,1.1255551840004046
+p0004,sequential,12,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,12,1092,228,680,1.1621177619963419
+p0004,sequential,13,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,13,1174,236,761,1.1985272070160136
+p0004,sequential,14,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,14,1256,244,842,1.2361466180009302
+p0004,sequential,15,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,15,1338,252,923,1.2726665649970528
+p0004,sequential,16,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,16,1420,260,1004,1.3107951130077709
+p0004,sequential,17,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,17,1502,268,1085,1.3477574549906421
+p0004,sequential,18,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,18,1584,276,1166,1.3844761849904899
+p0004,sequential,19,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,19,1666,284,1247,1.4215009979961906
+p0004,sequential,20,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,20,1748,292,1328,1.4573980369896162
+p0004,sequential,21,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,21,1830,300,1409,1.4938393830088899
+p0004,sequential,22,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,22,1912,308,1490,1.5312688119884115
+p0004,sequential,23,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,23,1994,316,1571,1.568152113002725
+p0004,sequential,24,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,24,2076,324,1652,1.6061206290032715
+p0004,sequential,25,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,25,2158,332,1733,1.6442874270142056
+p0004,sequential,26,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,26,2240,340,1814,1.680875135003589
+p0004,sequential,27,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,27,2322,348,1895,1.7197008919902146
+p0004,sequential,28,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,28,2404,356,1976,1.756612363999011
+p0004,sequential,29,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,29,2486,364,2057,1.7936699079873506
+p0004,sequential,30,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,30,2568,372,2138,1.8304245480103418
+p0004,sequential,31,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,31,2650,380,2219,1.867262779007433
+p0004,sequential,32,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,32,2732,388,2300,1.9050843830045778
+p0004,sequential,33,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,33,2814,396,2381,1.9424081199977081
+p0004,sequential,34,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,34,2896,404,2462,1.9792326310125645
+p0004,sequential,35,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,35,2978,412,2543,2.0149713270075154
+p0004,sequential,36,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,36,3060,420,2624,2.051117978990078
+p0004,sequential,37,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,37,3142,428,2705,2.087507454009028
+p0004,sequential,38,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,38,3224,436,2786,2.1226843830081634
+p0004,sequential,39,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,39,3306,444,2867,2.1589505070005544
+p0004,sequential,40,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,40,3388,452,2948,2.1944041090027895
+p0004,sequential,41,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,41,3470,460,3029,2.231196568987798
+p0004,sequential,42,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,42,3552,468,3110,2.2660576839989517
+p0004,sequential,43,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,43,3634,476,3191,2.3019007520051673
+p0004,sequential,44,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,44,3716,484,3272,2.339163858006941
+p0004,sequential,45,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,45,3798,492,3353,2.3762214120069984
+p0004,sequential,46,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,46,3880,500,3434,2.4133976369921584
+p0004,sequential,47,True,False,4,1259508728,-4208,-4208,True,FINAL: -4208,47,3962,508,3515,2.4498757729888894
+p0004,sequential,48,True,True,4,1259508728,-4208,-4208,True,FINAL: -4208,48,4044,516,3596,2.485190793988295
+p0004,evolutionary,1,True,False,5,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,6,678,366,343,1.6782974089728668
+p0004,evolutionary,2,True,False,5,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,11,1322,637,798,2.912530847999733
+p0004,evolutionary,3,True,False,5,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,16,1976,927,1358,4.224098682985641
+p0004,evolutionary,4,True,False,5,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,21,2630,1208,2007,5.432672397990245
+p0004,evolutionary,5,True,False,5,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,26,3284,1498,2656,6.702876101975562
+p0004,evolutionary,6,True,False,5,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,31,3938,1788,3305,7.952863581973361
+p0004,evolutionary,7,True,False,5,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,36,4582,2059,3944,9.139920464978786
+p0004,evolutionary,8,True,False,5,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,41,5226,2339,4497,10.37412883999059
+p0004,evolutionary,9,True,False,5,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,46,5870,2610,5136,11.545899584976723
+p0004,evolutionary,10,False,True,5,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,48,6032,2648,5296,11.721854463976342
+p0005,direct,1,True,True,1,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",1,59,43,0,0.28430883801775053
+p0005,evolutionary,1,True,False,2,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",6,723,318,260,1.5546464349899907
+p0005,evolutionary,2,True,False,2,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",11,1410,531,743,2.594736411992926
+p0005,evolutionary,3,True,False,2,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",16,2102,752,1304,3.636353912006598
+p0005,evolutionary,4,True,False,2,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",21,2778,945,1865,4.529481309989933
+p0005,evolutionary,5,True,False,2,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",26,3454,1138,2536,5.43018155999016
+p0005,evolutionary,6,True,False,2,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",31,4141,1351,3218,6.392305896006292
+p0005,evolutionary,7,True,False,2,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",36,4828,1564,3900,7.352770013996633
+p0005,evolutionary,8,True,False,2,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",41,5515,1777,4582,8.329074998997385
+p0005,evolutionary,9,True,False,2,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",46,6202,1990,5264,9.285606624005595
+p0005,evolutionary,10,False,True,2,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",48,6379,2045,5439,9.52297065698076
+p0005,scouts_local,1,True,False,3,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",2,241,106,3,0.5981930039997678
+p0005,scouts_local,2,True,False,3,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",18,3326,1307,626,6.2061380420054775
+p0005,scouts_local,3,True,True,3,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",34,6451,2554,1467,11.9984994349943
+p0005,scouts_d,1,True,False,4,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",2,241,106,3,0.5982876389753073
+p0005,scouts_d,2,True,False,4,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",18,3326,1307,626,6.260421176993987
+p0005,scouts_d,3,True,False,4,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",42,8034,3256,1845,15.219216268975288
+p0005,scouts_d,4,False,True,4,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",48,9149,3683,2166,17.165912512980867
+p0005,sequential,1,True,False,5,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",1,59,43,0,0.2861364639829844
+p0005,sequential,2,True,False,5,806431949,882,882,True,FINAL: 882,2,177,50,3,0.3520571870030835
+p0005,sequential,3,True,False,5,806431949,882,882,True,FINAL: 882,3,259,57,40,0.40226564099430107
+p0005,sequential,4,True,False,5,806431949,882,882,True,FINAL: 882,4,341,64,121,0.43562888298765756
+p0005,sequential,5,True,False,5,806431949,882,882,True,FINAL: 882,5,423,71,202,0.46824794498388655
+p0005,sequential,6,True,False,5,806431949,882,882,True,FINAL: 882,6,505,78,283,0.5009953379922081
+p0005,sequential,7,True,False,5,806431949,882,882,True,FINAL: 882,7,587,85,364,0.5335745199990924
+p0005,sequential,8,True,False,5,806431949,882,882,True,FINAL: 882,8,669,92,445,0.5659019179875031
+p0005,sequential,9,True,False,5,806431949,882,882,True,FINAL: 882,9,751,99,526,0.5989369849849027
+p0005,sequential,10,True,False,5,806431949,882,882,True,FINAL: 882,10,833,106,607,0.6316465479903854
+p0005,sequential,11,True,False,5,806431949,882,882,True,FINAL: 882,11,915,113,688,0.663728262996301
+p0005,sequential,12,True,False,5,806431949,882,882,True,FINAL: 882,12,997,120,769,0.6966299680061638
+p0005,sequential,13,True,False,5,806431949,882,882,True,FINAL: 882,13,1079,127,850,0.7305197459936608
+p0005,sequential,14,True,False,5,806431949,882,882,True,FINAL: 882,14,1161,134,931,0.7649809909926262
+p0005,sequential,15,True,False,5,806431949,882,882,True,FINAL: 882,15,1243,141,1012,0.7971987079945393
+p0005,sequential,16,True,False,5,806431949,882,882,True,FINAL: 882,16,1325,148,1093,0.8311541069997475
+p0005,sequential,17,True,False,5,806431949,882,882,True,FINAL: 882,17,1407,155,1174,0.8663315709854942
+p0005,sequential,18,True,False,5,806431949,882,882,True,FINAL: 882,18,1489,162,1255,0.9011904310027603
+p0005,sequential,19,True,False,5,806431949,882,882,True,FINAL: 882,19,1571,169,1336,0.9362023129942827
+p0005,sequential,20,True,False,5,806431949,882,882,True,FINAL: 882,20,1653,176,1417,0.971168203977868
+p0005,sequential,21,True,False,5,806431949,882,882,True,FINAL: 882,21,1735,183,1498,1.00726360999397
+p0005,sequential,22,True,False,5,806431949,882,882,True,FINAL: 882,22,1817,190,1579,1.0422604019986466
+p0005,sequential,23,True,False,5,806431949,882,882,True,FINAL: 882,23,1899,197,1660,1.0775753979978617
+p0005,sequential,24,True,False,5,806431949,882,882,True,FINAL: 882,24,1981,204,1741,1.112814392981818
+p0005,sequential,25,True,False,5,806431949,882,882,True,FINAL: 882,25,2063,211,1822,1.147532960982062
+p0005,sequential,26,True,False,5,806431949,882,882,True,FINAL: 882,26,2145,218,1903,1.1819304749951698
+p0005,sequential,27,True,False,5,806431949,882,882,True,FINAL: 882,27,2227,225,1984,1.2165229519887362
+p0005,sequential,28,True,False,5,806431949,882,882,True,FINAL: 882,28,2309,232,2065,1.2517193059902638
+p0005,sequential,29,True,False,5,806431949,882,882,True,FINAL: 882,29,2391,239,2146,1.2838799019809812
+p0005,sequential,30,True,False,5,806431949,882,882,True,FINAL: 882,30,2473,246,2227,1.3166607859893702
+p0005,sequential,31,True,False,5,806431949,882,882,True,FINAL: 882,31,2555,253,2308,1.3487207909929566
+p0005,sequential,32,True,False,5,806431949,882,882,True,FINAL: 882,32,2637,260,2389,1.3803978109790478
+p0005,sequential,33,True,False,5,806431949,882,882,True,FINAL: 882,33,2719,267,2470,1.412033889995655
+p0005,sequential,34,True,False,5,806431949,882,882,True,FINAL: 882,34,2801,274,2551,1.44333070499124
+p0005,sequential,35,True,False,5,806431949,882,882,True,FINAL: 882,35,2883,281,2632,1.475869875983335
+p0005,sequential,36,True,False,5,806431949,882,882,True,FINAL: 882,36,2965,288,2713,1.5078246000048239
+p0005,sequential,37,True,False,5,806431949,882,882,True,FINAL: 882,37,3047,295,2794,1.5384636359813157
+p0005,sequential,38,True,False,5,806431949,882,882,True,FINAL: 882,38,3129,302,2875,1.572894370998256
+p0005,sequential,39,True,False,5,806431949,882,882,True,FINAL: 882,39,3211,309,2956,1.604193035978824
+p0005,sequential,40,True,False,5,806431949,882,882,True,FINAL: 882,40,3293,316,3037,1.6357169529946987
+p0005,sequential,41,True,False,5,806431949,882,882,True,FINAL: 882,41,3375,323,3118,1.6676943569909781
+p0005,sequential,42,True,False,5,806431949,882,882,True,FINAL: 882,42,3457,330,3199,1.700300177995814
+p0005,sequential,43,True,False,5,806431949,882,882,True,FINAL: 882,43,3539,337,3280,1.7329245999862906
+p0005,sequential,44,True,False,5,806431949,882,882,True,FINAL: 882,44,3621,344,3361,1.7647483519976959
+p0005,sequential,45,True,False,5,806431949,882,882,True,FINAL: 882,45,3703,351,3442,1.7985561979876366
+p0005,sequential,46,True,False,5,806431949,882,882,True,FINAL: 882,46,3785,358,3523,1.8308426860021427
+p0005,sequential,47,True,False,5,806431949,882,882,True,FINAL: 882,47,3867,365,3604,1.8635669089853764
+p0005,sequential,48,True,True,5,806431949,882,882,True,FINAL: 882,48,3949,372,3685,1.8979941029974725
+p0006,scouts_local,1,True,False,1,755862680,684,696,False,Final: 696,2,203,60,3,0.394674834999023
+p0006,scouts_local,2,True,False,1,755862680,684,684,True,"Direction: Continue the current approach and independently recompute its result.
+
+Proposed solution:  
+First, compute the sum inside the parentheses:  
+$ 52 + 24 = 76 $
+
+Now multiply by 9:  
+$ 76 \times 9 $
+
+Break it down:  
+$ 70 \times 9 + 6 \times 9 = 630 + 54 = 684 $
+
+Final:  
+FINAL: 684",4,552,185,65,0.9764209259883501
+p0006,scouts_local,3,True,False,1,755862680,684,684,True,"Direction: Continue the current approach and independently recompute its result.
+
+Proposed solution:  
+First, compute the sum inside the parentheses:  
+$ 52 + 24 = 76 $
+
+Now multiply by 9:  
+$ 76 \times 9 $
+
+Break it down:  
+$ 70 \times 9 + 6 \times 9 = 630 + 54 = 684 $
+
+Final:  
+FINAL: 684",20,4119,1423,1417,6.657578152982751
+p0006,scouts_local,4,True,True,1,755862680,684,684,True,"Direction: Continue the current approach and independently recompute its result.
+
+Proposed solution:  
+First, compute the sum inside the parentheses:  
+$ 52 + 24 = 76 $
+
+Now multiply by 9:  
+$ 76 \times 9 $
+
+Break it down:  
+$ 70 \times 9 + 6 \times 9 = 630 + 54 = 684 $
+
+Final:  
+FINAL: 684",36,7711,2626,3227,12.139275038993219
+p0006,sequential,1,True,False,2,755862680,684,696,False,Final: 696,1,58,7,0,0.1416224830027204
+p0006,sequential,2,True,False,2,755862680,684,696,False,FINAL: 696,2,139,14,3,0.20018607602105476
+p0006,sequential,3,True,False,2,755862680,684,696,False,FINAL: 696,3,220,21,39,0.24736151701654308
+p0006,sequential,4,True,False,2,755862680,684,696,False,FINAL: 696,4,301,28,119,0.2798544329998549
+p0006,sequential,5,True,False,2,755862680,684,696,False,FINAL: 696,5,382,35,199,0.31254717300180346
+p0006,sequential,6,True,False,2,755862680,684,696,False,FINAL: 696,6,463,42,279,0.34386165501200594
+p0006,sequential,7,True,False,2,755862680,684,696,False,FINAL: 696,7,544,49,359,0.3756846729957033
+p0006,sequential,8,True,False,2,755862680,684,696,False,FINAL: 696,8,625,56,439,0.4074911010102369
+p0006,sequential,9,True,False,2,755862680,684,696,False,FINAL: 696,9,706,63,519,0.43845236900961027
+p0006,sequential,10,True,False,2,755862680,684,696,False,FINAL: 696,10,787,70,599,0.4698496420169249
+p0006,sequential,11,True,False,2,755862680,684,696,False,FINAL: 696,11,868,77,679,0.5027022730209865
+p0006,sequential,12,True,False,2,755862680,684,696,False,FINAL: 696,12,949,84,759,0.5365084760123864
+p0006,sequential,13,True,False,2,755862680,684,696,False,FINAL: 696,13,1030,91,839,0.5708753670041915
+p0006,sequential,14,True,False,2,755862680,684,696,False,FINAL: 696,14,1111,98,919,0.6021303879970219
+p0006,sequential,15,True,False,2,755862680,684,696,False,FINAL: 696,15,1192,105,999,0.6339506460062694
+p0006,sequential,16,True,False,2,755862680,684,696,False,FINAL: 696,16,1273,112,1079,0.6663166609941982
+p0006,sequential,17,True,False,2,755862680,684,696,False,FINAL: 696,17,1354,119,1159,0.6997014289954677
+p0006,sequential,18,True,False,2,755862680,684,696,False,FINAL: 696,18,1435,126,1239,0.7309263490024023
+p0006,sequential,19,True,False,2,755862680,684,696,False,FINAL: 696,19,1516,133,1319,0.7624018930073362
+p0006,sequential,20,True,False,2,755862680,684,696,False,FINAL: 696,20,1597,140,1399,0.7946115060185548
+p0006,sequential,21,True,False,2,755862680,684,696,False,FINAL: 696,21,1678,147,1479,0.8274927980091888
+p0006,sequential,22,True,False,2,755862680,684,696,False,FINAL: 696,22,1759,154,1559,0.8593804770207498
+p0006,sequential,23,True,False,2,755862680,684,696,False,FINAL: 696,23,1840,161,1639,0.8934426330088172
+p0006,sequential,24,True,False,2,755862680,684,696,False,FINAL: 696,24,1921,168,1719,0.9246254530153237
+p0006,sequential,25,True,False,2,755862680,684,696,False,FINAL: 696,25,2002,175,1799,0.9578733390080743
+p0006,sequential,26,True,False,2,755862680,684,696,False,FINAL: 696,26,2083,182,1879,0.9899778410035651
+p0006,sequential,27,True,False,2,755862680,684,696,False,FINAL: 696,27,2164,189,1959,1.0240432670107111
+p0006,sequential,28,True,False,2,755862680,684,696,False,FINAL: 696,28,2245,196,2039,1.0559897769999225
+p0006,sequential,29,True,False,2,755862680,684,696,False,FINAL: 696,29,2326,203,2119,1.0885826050071046
+p0006,sequential,30,True,False,2,755862680,684,696,False,FINAL: 696,30,2407,210,2199,1.120216501003597
+p0006,sequential,31,True,False,2,755862680,684,696,False,FINAL: 696,31,2488,217,2279,1.1524593840003945
+p0006,sequential,32,True,False,2,755862680,684,696,False,FINAL: 696,32,2569,224,2359,1.184574656013865
+p0006,sequential,33,True,False,2,755862680,684,696,False,FINAL: 696,33,2650,231,2439,1.2175026780168992
+p0006,sequential,34,True,False,2,755862680,684,696,False,FINAL: 696,34,2731,238,2519,1.249415936996229
+p0006,sequential,35,True,False,2,755862680,684,696,False,FINAL: 696,35,2812,245,2599,1.2819112240104005
+p0006,sequential,36,True,False,2,755862680,684,696,False,FINAL: 696,36,2893,252,2679,1.314351250010077
+p0006,sequential,37,True,False,2,755862680,684,696,False,FINAL: 696,37,2974,259,2759,1.3476692470139824
+p0006,sequential,38,True,False,2,755862680,684,696,False,FINAL: 696,38,3055,266,2839,1.380325485020876
+p0006,sequential,39,True,False,2,755862680,684,696,False,FINAL: 696,39,3136,273,2919,1.412992944009602
+p0006,sequential,40,True,False,2,755862680,684,696,False,FINAL: 696,40,3217,280,2999,1.4450838660122827
+p0006,sequential,41,True,False,2,755862680,684,696,False,FINAL: 696,41,3298,287,3079,1.4769182440068107
+p0006,sequential,42,True,False,2,755862680,684,696,False,FINAL: 696,42,3379,294,3159,1.5088774939940777
+p0006,sequential,43,True,False,2,755862680,684,696,False,FINAL: 696,43,3460,301,3239,1.5413581500179134
+p0006,sequential,44,True,False,2,755862680,684,696,False,FINAL: 696,44,3541,308,3319,1.573748875001911
+p0006,sequential,45,True,False,2,755862680,684,696,False,FINAL: 696,45,3622,315,3399,1.6058151370089035
+p0006,sequential,46,True,False,2,755862680,684,696,False,FINAL: 696,46,3703,322,3479,1.636298108001938
+p0006,sequential,47,True,False,2,755862680,684,696,False,FINAL: 696,47,3784,329,3559,1.6683213580108713
+p0006,sequential,48,True,True,2,755862680,684,696,False,FINAL: 696,48,3865,336,3639,1.7009787269926164
+p0006,scouts_d,1,True,False,3,755862680,684,696,False,Final: 696,2,203,60,3,0.4082255010143854
+p0006,scouts_d,2,True,False,3,755862680,684,684,True,"Direction: Continue the current approach and independently recompute its result.
+
+Proposed solution:  
+First, compute the sum inside the parentheses:  
+$ 52 + 24 = 76 $
+
+Now multiply by 9:  
+$ 76 \times 9 $
+
+Break it down:  
+$ 70 \times 9 + 6 \times 9 = 630 + 54 = 684 $
+
+Final:  
+FINAL: 684",4,552,185,65,0.9848304660117719
+p0006,scouts_d,3,True,False,3,755862680,684,684,True,"Direction: Continue the current approach and independently recompute its result.
+
+Proposed solution:  
+First, compute the sum inside the parentheses:  
+$ 52 + 24 = 76 $
+
+Now multiply by 9:  
+$ 76 \times 9 $
+
+Break it down:  
+$ 70 \times 9 + 6 \times 9 = 630 + 54 = 684 $
+
+Final:  
+FINAL: 684",20,4119,1423,1417,6.627902437990997
+p0006,scouts_d,4,True,False,3,755862680,684,684,True,"Direction: Continue the current approach and independently recompute its result.
+
+Proposed solution:  
+First, compute the sum inside the parentheses:  
+$ 52 + 24 = 76 $
+
+Now multiply by 9:  
+$ 76 \times 9 $
+
+Break it down:  
+$ 70 \times 9 + 6 \times 9 = 630 + 54 = 684 $
+
+Final:  
+FINAL: 684",44,9376,3294,3704,15.138257757003885
+p0006,scouts_d,5,True,False,3,755862680,684,684,True,"Direction: Continue the current approach and independently recompute its result.
+
+Proposed solution:  
+First, compute the sum inside the parentheses:  
+$ 52 + 24 = 76 $
+
+Now multiply by 9:  
+$ 76 \times 9 $
+
+Break it down:  
+$ 70 \times 9 + 6 \times 9 = 630 + 54 = 684 $
+
+Final:  
+FINAL: 684",46,9737,3459,3884,15.847048119001556
+p0006,scouts_d,6,False,True,3,755862680,684,684,True,"Direction: Continue the current approach and independently recompute its result.
+
+Proposed solution:  
+First, compute the sum inside the parentheses:  
+$ 52 + 24 = 76 $
+
+Now multiply by 9:  
+$ 76 \times 9 $
+
+Break it down:  
+$ 70 \times 9 + 6 \times 9 = 630 + 54 = 684 $
+
+Final:  
+FINAL: 684",48,10193,3619,3946,16.598578858014662
+p0006,direct,1,True,True,4,755862680,684,696,False,Final: 696,1,58,7,0,0.14561116299591959
+p0006,evolutionary,1,True,False,5,755862680,684,696,False,Final: 696,6,609,180,324,0.9536960079858545
+p0006,evolutionary,2,True,False,5,755862680,684,696,False,Final: 696,11,1183,353,816,1.7450854440103285
+p0006,evolutionary,3,True,False,5,755862680,684,696,False,Final: 696,16,1757,526,1385,2.5440380400104914
+p0006,evolutionary,4,True,False,5,755862680,684,696,False,Final: 696,21,2331,699,1869,3.3497094259946607
+p0006,evolutionary,5,True,False,5,755862680,684,696,False,Final: 696,26,2905,871,2356,4.1393996799888555
+p0006,evolutionary,6,True,False,5,755862680,684,696,False,Final: 696,31,3479,1043,2843,4.9446285020094365
+p0006,evolutionary,7,True,False,5,755862680,684,696,False,Final: 696,36,4053,1216,3412,5.733366637985455
+p0006,evolutionary,8,True,False,5,755862680,684,696,False,Final: 696,41,4627,1389,3981,6.509725645999424
+p0006,evolutionary,9,True,False,5,755862680,684,696,False,Final: 696,46,5201,1562,4550,7.287226065993309
+p0006,evolutionary,10,False,True,5,755862680,684,696,False,Final: 696,48,5340,1576,4687,7.363525977008976
+p0007,evolutionary,1,True,False,1,120144152,1407,1674,False,Final: 1674,6,618,192,249,1.0096214159857482
+p0007,evolutionary,2,True,False,1,120144152,1407,1674,False,Final: 1674,11,1201,364,662,1.8509891239809804
+p0007,evolutionary,3,True,False,1,120144152,1407,1674,False,Final: 1674,16,1784,548,1158,2.6986124649993144
+p0007,evolutionary,4,True,False,1,120144152,1407,1674,False,Final: 1674,21,2367,719,1654,3.471097467991058
+p0007,evolutionary,5,True,False,1,120144152,1407,1674,False,Final: 1674,26,2950,891,2069,4.265249663993018
+p0007,evolutionary,6,True,False,1,120144152,1407,1674,False,Final: 1674,31,3533,1075,2647,5.122802725003567
+p0007,evolutionary,7,True,False,1,120144152,1407,1674,False,Final: 1674,36,4116,1247,3225,5.909921487997053
+p0007,evolutionary,8,True,False,1,120144152,1407,1674,False,Final: 1674,41,4699,1419,3803,6.672894369985443
+p0007,evolutionary,9,True,False,1,120144152,1407,1674,False,Final: 1674,46,5282,1579,4381,7.393230894987937
+p0007,evolutionary,10,False,True,1,120144152,1407,1674,False,Final: 1674,48,5424,1595,4521,7.4726746499945875
+p0007,direct,1,True,True,2,120144152,1407,1674,False,Final: 1674,1,59,8,0,0.1464004759909585
+p0007,scouts_d,1,True,False,3,120144152,1407,1674,False,Final: 1674,2,206,64,3,0.4266291680105496
+p0007,scouts_d,2,True,False,3,120144152,1407,1407,True,"To calculate $(17 + 50) \times 21$ exactly:
+
+1. First, compute the sum inside the parentheses:
+   $$
+   17 + 50 = 67
+   $$
+
+2. Then multiply the result by 21:
+   $$
+   67 \times 21
+   $$
+
+3. Perform the multiplication:
+   $$
+   67 \times 21 = (60 \times 21) + (7 \times 21) = 1260 + 147 = 1407
+   $$
+
+Final: 1407
+
+FINAL: 1407",4,605,273,66,1.330511949985521
+p0007,scouts_d,3,True,False,3,120144152,1407,1407,True,"To calculate $(17 + 50) \times 21$ exactly:
+
+1. First, compute the sum inside the parentheses:
+   $$
+   17 + 50 = 67
+   $$
+
+2. Then multiply the result by 21:
+   $$
+   67 \times 21
+   $$
+
+3. Perform the multiplication:
+   $$
+   67 \times 21 = (60 \times 21) + (7 \times 21) = 1260 + 147 = 1407
+   $$
+
+Final: 1407
+
+FINAL: 1407",20,5217,2261,1381,10.1413601259992
+p0007,scouts_d,4,False,True,3,120144152,1407,1407,True,"To calculate $(17 + 50) \times 21$ exactly:
+
+1. First, compute the sum inside the parentheses:
+   $$
+   17 + 50 = 67
+   $$
+
+2. Then multiply the result by 21:
+   $$
+   67 \times 21
+   $$
+
+3. Perform the multiplication:
+   $$
+   67 \times 21 = (60 \times 21) + (7 \times 21) = 1260 + 147 = 1407
+   $$
+
+Final: 1407
+
+FINAL: 1407",36,9773,4096,2877,18.36691053400864
+p0007,sequential,1,True,False,4,120144152,1407,1674,False,Final: 1674,1,59,8,0,0.14994284100248478
+p0007,sequential,2,True,False,4,120144152,1407,1674,False,FINAL: 1674,2,142,16,3,0.21650561899878085
+p0007,sequential,3,True,False,4,120144152,1407,1674,False,FINAL: 1674,3,225,24,40,0.26857584100798704
+p0007,sequential,4,True,False,4,120144152,1407,1674,False,FINAL: 1674,4,308,32,122,0.30418144300347194
+p0007,sequential,5,True,False,4,120144152,1407,1674,False,FINAL: 1674,5,391,40,204,0.3418142200098373
+p0007,sequential,6,True,False,4,120144152,1407,1674,False,FINAL: 1674,6,474,48,286,0.3788039789942559
+p0007,sequential,7,True,False,4,120144152,1407,1674,False,FINAL: 1674,7,557,56,368,0.4155309849884361
+p0007,sequential,8,True,False,4,120144152,1407,1674,False,FINAL: 1674,8,640,64,450,0.4524488929891959
+p0007,sequential,9,True,False,4,120144152,1407,1674,False,FINAL: 1674,9,723,72,532,0.48905976698733866
+p0007,sequential,10,True,False,4,120144152,1407,1674,False,FINAL: 1674,10,806,80,614,0.5262230889929924
+p0007,sequential,11,True,False,4,120144152,1407,1674,False,FINAL: 1674,11,889,88,696,0.5628709729935508
+p0007,sequential,12,True,False,4,120144152,1407,1674,False,FINAL: 1674,12,972,96,778,0.5993361659930088
+p0007,sequential,13,True,False,4,120144152,1407,1674,False,FINAL: 1674,13,1055,104,860,0.6373004069901071
+p0007,sequential,14,True,False,4,120144152,1407,1674,False,FINAL: 1674,14,1138,112,942,0.6725910849927459
+p0007,sequential,15,True,False,4,120144152,1407,1674,False,FINAL: 1674,15,1221,120,1024,0.7095356640056707
+p0007,sequential,16,True,False,4,120144152,1407,1674,False,FINAL: 1674,16,1304,128,1106,0.7472385409928393
+p0007,sequential,17,True,False,4,120144152,1407,1674,False,FINAL: 1674,17,1387,136,1188,0.7832014480081853
+p0007,sequential,18,True,False,4,120144152,1407,1674,False,FINAL: 1674,18,1470,144,1270,0.8178978489886504
+p0007,sequential,19,True,False,4,120144152,1407,1674,False,FINAL: 1674,19,1553,152,1352,0.8523383970023133
+p0007,sequential,20,True,False,4,120144152,1407,1674,False,FINAL: 1674,20,1636,160,1434,0.8871598400000948
+p0007,sequential,21,True,False,4,120144152,1407,1674,False,FINAL: 1674,21,1719,168,1516,0.9246335350035224
+p0007,sequential,22,True,False,4,120144152,1407,1674,False,FINAL: 1674,22,1802,176,1598,0.9597008810087573
+p0007,sequential,23,True,False,4,120144152,1407,1674,False,FINAL: 1674,23,1885,184,1680,0.9951526109944098
+p0007,sequential,24,True,False,4,120144152,1407,1674,False,FINAL: 1674,24,1968,192,1762,1.029580967995571
+p0007,sequential,25,True,False,4,120144152,1407,1674,False,FINAL: 1674,25,2051,200,1844,1.064298779994715
+p0007,sequential,26,True,False,4,120144152,1407,1674,False,FINAL: 1674,26,2134,208,1926,1.0988688090001233
+p0007,sequential,27,True,False,4,120144152,1407,1674,False,FINAL: 1674,27,2217,216,2008,1.1352737509878352
+p0007,sequential,28,True,False,4,120144152,1407,1674,False,FINAL: 1674,28,2300,224,2090,1.1707208410080057
+p0007,sequential,29,True,False,4,120144152,1407,1674,False,FINAL: 1674,29,2383,232,2172,1.2066086969862226
+p0007,sequential,30,True,False,4,120144152,1407,1674,False,FINAL: 1674,30,2466,240,2254,1.2429770280141383
+p0007,sequential,31,True,False,4,120144152,1407,1674,False,FINAL: 1674,31,2549,248,2336,1.2798380450112745
+p0007,sequential,32,True,False,4,120144152,1407,1674,False,FINAL: 1674,32,2632,256,2418,1.316073914989829
+p0007,sequential,33,True,False,4,120144152,1407,1674,False,FINAL: 1674,33,2715,264,2500,1.352916122006718
+p0007,sequential,34,True,False,4,120144152,1407,1674,False,FINAL: 1674,34,2798,272,2582,1.3877500949893147
+p0007,sequential,35,True,False,4,120144152,1407,1674,False,FINAL: 1674,35,2881,280,2664,1.4218813990009949
+p0007,sequential,36,True,False,4,120144152,1407,1674,False,FINAL: 1674,36,2964,288,2746,1.4575037109898403
+p0007,sequential,37,True,False,4,120144152,1407,1674,False,FINAL: 1674,37,3047,296,2828,1.4931800740014296
+p0007,sequential,38,True,False,4,120144152,1407,1674,False,FINAL: 1674,38,3130,304,2910,1.5293192719982471
+p0007,sequential,39,True,False,4,120144152,1407,1674,False,FINAL: 1674,39,3213,312,2992,1.5643919080030173
+p0007,sequential,40,True,False,4,120144152,1407,1674,False,FINAL: 1674,40,3296,320,3074,1.6003798549936619
+p0007,sequential,41,True,False,4,120144152,1407,1674,False,FINAL: 1674,41,3379,328,3156,1.6357563739875332
+p0007,sequential,42,True,False,4,120144152,1407,1674,False,FINAL: 1674,42,3462,336,3238,1.6714773470012005
+p0007,sequential,43,True,False,4,120144152,1407,1674,False,FINAL: 1674,43,3545,344,3320,1.7067761659855023
+p0007,sequential,44,True,False,4,120144152,1407,1674,False,FINAL: 1674,44,3628,352,3402,1.7424111280124635
+p0007,sequential,45,True,False,4,120144152,1407,1674,False,FINAL: 1674,45,3711,360,3484,1.77876301901415
+p0007,sequential,46,True,False,4,120144152,1407,1674,False,FINAL: 1674,46,3794,368,3566,1.8141911689890549
+p0007,sequential,47,True,False,4,120144152,1407,1674,False,FINAL: 1674,47,3877,376,3648,1.8498143409960903
+p0007,sequential,48,True,True,4,120144152,1407,1674,False,FINAL: 1674,48,3960,384,3730,1.8849696980032604
+p0007,scouts_local,1,True,False,5,120144152,1407,1674,False,Final: 1674,2,206,64,3,0.4058514189964626
+p0007,scouts_local,2,True,False,5,120144152,1407,1407,True,"To calculate $(17 + 50) \times 21$ exactly:
+
+1. First, compute the sum inside the parentheses:
+   $$
+   17 + 50 = 67
+   $$
+
+2. Then multiply the result by 21:
+   $$
+   67 \times 21
+   $$
+
+3. Perform the multiplication:
+   $$
+   67 \times 21 = (60 \times 21) + (7 \times 21) = 1260 + 147 = 1407
+   $$
+
+Final: 1407
+
+FINAL: 1407",4,605,273,66,1.3208260359824635
+p0007,scouts_local,3,True,False,5,120144152,1407,1407,True,"To calculate $(17 + 50) \times 21$ exactly:
+
+1. First, compute the sum inside the parentheses:
+   $$
+   17 + 50 = 67
+   $$
+
+2. Then multiply the result by 21:
+   $$
+   67 \times 21
+   $$
+
+3. Perform the multiplication:
+   $$
+   67 \times 21 = (60 \times 21) + (7 \times 21) = 1260 + 147 = 1407
+   $$
+
+Final: 1407
+
+FINAL: 1407",20,5217,2261,1381,10.20967446800205
+p0007,scouts_local,4,True,True,5,120144152,1407,1407,True,"To calculate $(17 + 50) \times 21$ exactly:
+
+1. First, compute the sum inside the parentheses:
+   $$
+   17 + 50 = 67
+   $$
+
+2. Then multiply the result by 21:
+   $$
+   67 \times 21
+   $$
+
+3. Perform the multiplication:
+   $$
+   67 \times 21 = (60 \times 21) + (7 \times 21) = 1260 + 147 = 1407
+   $$
+
+Final: 1407
+
+FINAL: 1407",36,9773,4096,2877,18.520380795001984
+p0008,evolutionary,1,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",6,696,280,463,1.3444975889869966
+p0008,evolutionary,2,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",11,1371,489,928,2.3523735589988064
+p0008,evolutionary,3,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",16,2071,696,1504,3.3055662979895715
+p0008,evolutionary,4,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",21,2772,931,2083,4.365121746988734
+p0008,evolutionary,5,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",26,3473,1173,2779,5.426288071001181
+p0008,evolutionary,6,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",31,4172,1415,3358,6.52774154098006
+p0008,evolutionary,7,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",36,4871,1657,4052,7.585417249996681
+p0008,evolutionary,8,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",41,5572,1892,4631,8.672341134981252
+p0008,evolutionary,9,True,False,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",46,6273,2134,5327,9.755327675986337
+p0008,evolutionary,10,False,True,1,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",48,6441,2215,5493,10.093783655000152
+p0008,scouts_local,1,True,False,2,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",2,232,102,3,0.5715974020131398
+p0008,scouts_local,2,True,False,2,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",18,3898,2069,118,9.316874231997645
+p0008,scouts_local,3,True,True,2,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",34,7421,3886,700,17.395996050996473
+p0008,scouts_d,1,True,False,3,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",2,232,102,3,0.5749033260217402
+p0008,scouts_d,2,True,False,3,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",18,3898,2069,118,9.343149660009658
+p0008,scouts_d,3,False,True,3,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",36,7906,4096,706,18.392317064019153
+p0008,direct,1,True,True,4,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",1,58,36,0,0.25018220199854113
+p0008,sequential,1,True,False,5,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",1,58,36,0,0.2547404239885509
+p0008,sequential,2,True,False,5,807632717,1409,1409,True,"The solution is correct. There are no errors in the calculation.
+
+FINAL: 1409",2,168,57,3,0.37068987599923275
+p0008,sequential,3,True,False,5,807632717,1409,1409,True,FINAL: 1409,3,263,65,39,0.42480380201595835
+p0008,sequential,4,True,False,5,807632717,1409,1409,True,FINAL: 1409,4,345,73,75,0.476198755990481
+p0008,sequential,5,True,False,5,807632717,1409,1409,True,FINAL: 1409,5,427,81,156,0.5128268859989475
+p0008,sequential,6,True,False,5,807632717,1409,1409,True,FINAL: 1409,6,509,89,237,0.5493809560139198
+p0008,sequential,7,True,False,5,807632717,1409,1409,True,FINAL: 1409,7,591,97,318,0.5872284700162709
+p0008,sequential,8,True,False,5,807632717,1409,1409,True,FINAL: 1409,8,673,105,399,0.6229897110024467
+p0008,sequential,9,True,False,5,807632717,1409,1409,True,FINAL: 1409,9,755,113,480,0.6585202279966325
+p0008,sequential,10,True,False,5,807632717,1409,1409,True,FINAL: 1409,10,837,121,561,0.6940211250039283
+p0008,sequential,11,True,False,5,807632717,1409,1409,True,FINAL: 1409,11,919,129,642,0.7310028600040823
+p0008,sequential,12,True,False,5,807632717,1409,1409,True,FINAL: 1409,12,1001,137,723,0.7663839150045533
+p0008,sequential,13,True,False,5,807632717,1409,1409,True,FINAL: 1409,13,1083,145,804,0.8031436669989489
+p0008,sequential,14,True,False,5,807632717,1409,1409,True,FINAL: 1409,14,1165,153,885,0.8390467390127014
+p0008,sequential,15,True,False,5,807632717,1409,1409,True,FINAL: 1409,15,1247,161,966,0.8744647850107867
+p0008,sequential,16,True,False,5,807632717,1409,1409,True,FINAL: 1409,16,1329,169,1047,0.9105408980103675
+p0008,sequential,17,True,False,5,807632717,1409,1409,True,FINAL: 1409,17,1411,177,1128,0.9468160450051073
+p0008,sequential,18,True,False,5,807632717,1409,1409,True,FINAL: 1409,18,1493,185,1209,0.9819799170072656
+p0008,sequential,19,True,False,5,807632717,1409,1409,True,FINAL: 1409,19,1575,193,1290,1.0180972520029172
+p0008,sequential,20,True,False,5,807632717,1409,1409,True,FINAL: 1409,20,1657,201,1371,1.0538523120048922
+p0008,sequential,21,True,False,5,807632717,1409,1409,True,FINAL: 1409,21,1739,209,1452,1.089665812003659
+p0008,sequential,22,True,False,5,807632717,1409,1409,True,FINAL: 1409,22,1821,217,1533,1.1253803920117207
+p0008,sequential,23,True,False,5,807632717,1409,1409,True,FINAL: 1409,23,1903,225,1614,1.160672746016644
+p0008,sequential,24,True,False,5,807632717,1409,1409,True,FINAL: 1409,24,1985,233,1695,1.1954592149995733
+p0008,sequential,25,True,False,5,807632717,1409,1409,True,FINAL: 1409,25,2067,241,1776,1.23133556600078
+p0008,sequential,26,True,False,5,807632717,1409,1409,True,FINAL: 1409,26,2149,249,1857,1.2682506999990437
+p0008,sequential,27,True,False,5,807632717,1409,1409,True,FINAL: 1409,27,2231,257,1938,1.304826519015478
+p0008,sequential,28,True,False,5,807632717,1409,1409,True,FINAL: 1409,28,2313,265,2019,1.3401261839899234
+p0008,sequential,29,True,False,5,807632717,1409,1409,True,FINAL: 1409,29,2395,273,2100,1.3765907819906715
+p0008,sequential,30,True,False,5,807632717,1409,1409,True,FINAL: 1409,30,2477,281,2181,1.413248883007327
+p0008,sequential,31,True,False,5,807632717,1409,1409,True,FINAL: 1409,31,2559,289,2262,1.4494180270121433
+p0008,sequential,32,True,False,5,807632717,1409,1409,True,FINAL: 1409,32,2641,297,2343,1.4854199099936523
+p0008,sequential,33,True,False,5,807632717,1409,1409,True,FINAL: 1409,33,2723,305,2424,1.5216554559883662
+p0008,sequential,34,True,False,5,807632717,1409,1409,True,FINAL: 1409,34,2805,313,2505,1.5580601539986674
+p0008,sequential,35,True,False,5,807632717,1409,1409,True,FINAL: 1409,35,2887,321,2586,1.5946685539965983
+p0008,sequential,36,True,False,5,807632717,1409,1409,True,FINAL: 1409,36,2969,329,2667,1.6295895540097263
+p0008,sequential,37,True,False,5,807632717,1409,1409,True,FINAL: 1409,37,3051,337,2748,1.665254321997054
+p0008,sequential,38,True,False,5,807632717,1409,1409,True,FINAL: 1409,38,3133,345,2829,1.701145274011651
+p0008,sequential,39,True,False,5,807632717,1409,1409,True,FINAL: 1409,39,3215,353,2910,1.7370640260051005
+p0008,sequential,40,True,False,5,807632717,1409,1409,True,FINAL: 1409,40,3297,361,2991,1.7733451320091262
+p0008,sequential,41,True,False,5,807632717,1409,1409,True,FINAL: 1409,41,3379,369,3072,1.8090346310054883
+p0008,sequential,42,True,False,5,807632717,1409,1409,True,FINAL: 1409,42,3461,377,3153,1.8462716480134986
+p0008,sequential,43,True,False,5,807632717,1409,1409,True,FINAL: 1409,43,3543,385,3234,1.8821248289896175
+p0008,sequential,44,True,False,5,807632717,1409,1409,True,FINAL: 1409,44,3625,393,3315,1.9180299710133113
+p0008,sequential,45,True,False,5,807632717,1409,1409,True,FINAL: 1409,45,3707,401,3396,1.9537060389993712
+p0008,sequential,46,True,False,5,807632717,1409,1409,True,FINAL: 1409,46,3789,409,3477,1.9902671390154865
+p0008,sequential,47,True,False,5,807632717,1409,1409,True,FINAL: 1409,47,3871,417,3558,2.026429393008584
+p0008,sequential,48,True,True,5,807632717,1409,1409,True,FINAL: 1409,48,3953,425,3639,2.061195142014185
+p0009,evolutionary,1,True,False,1,1160070190,-5097,-3888,False,FINAL: -3888,6,612,212,245,1.1182072270021308
+p0009,evolutionary,2,True,False,1,1160070190,-5097,-3888,False,FINAL: -3888,11,1190,459,658,2.276500837004278
+p0009,evolutionary,3,True,False,1,1160070190,-5097,-3888,False,FINAL: -3888,16,1768,696,1145,3.362405073014088
+p0009,evolutionary,4,True,False,1,1160070190,-5097,-3888,False,FINAL: -3888,21,2346,943,1637,4.471940641000401
+p0009,evolutionary,5,True,False,1,1160070190,-5097,-3888,False,FINAL: -3888,26,2924,1155,2129,5.441204870992806
+p0009,evolutionary,6,True,False,1,1160070190,-5097,-3888,False,FINAL: -3888,31,3502,1392,2621,6.504915611993056
+p0009,evolutionary,7,True,False,1,1160070190,-5097,-3888,False,FINAL: -3888,36,4080,1639,3113,7.617479028995149
+p0009,evolutionary,8,True,False,1,1160070190,-5097,-3888,False,FINAL: -3888,41,4658,1853,3686,8.59529265499441
+p0009,evolutionary,9,True,False,1,1160070190,-5097,-3888,False,FINAL: -3888,46,5236,2065,4259,9.547270225011744
+p0009,evolutionary,10,False,True,1,1160070190,-5097,-3888,False,FINAL: -3888,48,5376,2081,4397,9.627210108999861
+p0009,scouts_d,1,True,False,2,1160070190,-5097,-3888,False,FINAL: -3888,2,204,85,3,0.5063386829860974
+p0009,scouts_d,2,True,False,2,1160070190,-5097,-3888,False,FINAL: -3888,18,3344,1793,194,8.116694133990677
+p0009,scouts_d,3,False,True,2,1160070190,-5097,-3888,False,FINAL: -3888,39,7810,4096,538,18.326027187984437
+p0009,direct,1,True,True,3,1160070190,-5097,-3888,False,FINAL: -3888,1,58,8,0,0.14723077599774115
+p0009,scouts_local,1,True,False,4,1160070190,-5097,-3888,False,FINAL: -3888,2,204,85,3,0.5082027350144926
+p0009,scouts_local,2,True,False,4,1160070190,-5097,-3888,False,FINAL: -3888,18,3344,1793,194,8.021661670994945
+p0009,scouts_local,3,True,True,4,1160070190,-5097,-3888,False,FINAL: -3888,34,6568,3549,471,15.69954895999399
+p0009,sequential,1,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,1,58,8,0,0.15117109002312645
+p0009,sequential,2,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,2,140,16,3,0.2119739800109528
+p0009,sequential,3,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,3,222,24,84,0.24881138300406747
+p0009,sequential,4,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,4,304,32,165,0.28414076002081856
+p0009,sequential,5,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,5,386,40,246,0.3196472180134151
+p0009,sequential,6,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,6,468,48,327,0.3567552950116806
+p0009,sequential,7,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,7,550,56,408,0.39296565201948397
+p0009,sequential,8,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,8,632,64,489,0.42788469302468
+p0009,sequential,9,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,9,714,72,570,0.46248072100570425
+p0009,sequential,10,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,10,796,80,651,0.4977712070103735
+p0009,sequential,11,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,11,878,88,732,0.5327799700025935
+p0009,sequential,12,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,12,960,96,813,0.5689835869998205
+p0009,sequential,13,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,13,1042,104,894,0.6043421030044556
+p0009,sequential,14,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,14,1124,112,975,0.6395708089985419
+p0009,sequential,15,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,15,1206,120,1056,0.6744753800157923
+p0009,sequential,16,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,16,1288,128,1137,0.712200303998543
+p0009,sequential,17,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,17,1370,136,1218,0.7485566230025142
+p0009,sequential,18,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,18,1452,144,1299,0.7847487890103366
+p0009,sequential,19,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,19,1534,152,1380,0.82054171100026
+p0009,sequential,20,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,20,1616,160,1461,0.8561781410244294
+p0009,sequential,21,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,21,1698,168,1542,0.8921038840198889
+p0009,sequential,22,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,22,1780,176,1623,0.9295166840020102
+p0009,sequential,23,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,23,1862,184,1704,0.9648873010009993
+p0009,sequential,24,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,24,1944,192,1785,1.0003198390186299
+p0009,sequential,25,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,25,2026,200,1866,1.0374455460114405
+p0009,sequential,26,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,26,2108,208,1947,1.0741324380214792
+p0009,sequential,27,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,27,2190,216,2028,1.1103523549973033
+p0009,sequential,28,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,28,2272,224,2109,1.146811284008436
+p0009,sequential,29,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,29,2354,232,2190,1.1822577220154926
+p0009,sequential,30,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,30,2436,240,2271,1.2191622469981667
+p0009,sequential,31,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,31,2518,248,2352,1.2551783510134555
+p0009,sequential,32,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,32,2600,256,2433,1.2911850550153758
+p0009,sequential,33,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,33,2682,264,2514,1.328748877014732
+p0009,sequential,34,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,34,2764,272,2595,1.3649265530111734
+p0009,sequential,35,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,35,2846,280,2676,1.4019521890149917
+p0009,sequential,36,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,36,2928,288,2757,1.4375220380024984
+p0009,sequential,37,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,37,3010,296,2838,1.473603903024923
+p0009,sequential,38,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,38,3092,304,2919,1.5088919179979712
+p0009,sequential,39,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,39,3174,312,3000,1.5451468150131404
+p0009,sequential,40,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,40,3256,320,3081,1.5823901140247472
+p0009,sequential,41,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,41,3338,328,3162,1.61773647001246
+p0009,sequential,42,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,42,3420,336,3243,1.6532354280061554
+p0009,sequential,43,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,43,3502,344,3324,1.6909183420066256
+p0009,sequential,44,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,44,3584,352,3405,1.7263880600221455
+p0009,sequential,45,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,45,3666,360,3486,1.7609571970242541
+p0009,sequential,46,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,46,3748,368,3567,1.798665021022316
+p0009,sequential,47,True,False,5,1160070190,-5097,-3888,False,FINAL: -3888,47,3830,376,3648,1.833518642000854
+p0009,sequential,48,True,True,5,1160070190,-5097,-3888,False,FINAL: -3888,48,3912,384,3729,1.8679405480215792
+p0010,sequential,1,True,False,1,558735920,5000,5000,True,Final: 5000,1,59,8,0,0.14919333398574963
+p0010,sequential,2,True,False,1,558735920,5000,5000,True,Final: 5000,2,142,16,3,0.21005345397861674
+p0010,sequential,3,True,False,1,558735920,5000,5000,True,Final: 5000,3,225,24,85,0.2454668610007502
+p0010,sequential,4,True,False,1,558735920,5000,5000,True,Final: 5000,4,308,32,167,0.28206565100117587
+p0010,sequential,5,True,False,1,558735920,5000,5000,True,Final: 5000,5,391,40,249,0.31805110498680733
+p0010,sequential,6,True,False,1,558735920,5000,5000,True,Final: 5000,6,474,48,331,0.35421828099060804
+p0010,sequential,7,True,False,1,558735920,5000,5000,True,Final: 5000,7,557,56,413,0.3897372779902071
+p0010,sequential,8,True,False,1,558735920,5000,5000,True,Final: 5000,8,640,64,495,0.42612972599454224
+p0010,sequential,9,True,False,1,558735920,5000,5000,True,Final: 5000,9,723,72,577,0.46282791800331324
+p0010,sequential,10,True,False,1,558735920,5000,5000,True,Final: 5000,10,806,80,659,0.49946616898523644
+p0010,sequential,11,True,False,1,558735920,5000,5000,True,Final: 5000,11,889,88,741,0.5348592959926464
+p0010,sequential,12,True,False,1,558735920,5000,5000,True,Final: 5000,12,972,96,823,0.5713366349809803
+p0010,sequential,13,True,False,1,558735920,5000,5000,True,Final: 5000,13,1055,104,905,0.6075468710041605
+p0010,sequential,14,True,False,1,558735920,5000,5000,True,Final: 5000,14,1138,112,987,0.6428738959948532
+p0010,sequential,15,True,False,1,558735920,5000,5000,True,Final: 5000,15,1221,120,1069,0.678290282987291
+p0010,sequential,16,True,False,1,558735920,5000,5000,True,Final: 5000,16,1304,128,1151,0.7148167029954493
+p0010,sequential,17,True,False,1,558735920,5000,5000,True,Final: 5000,17,1387,136,1233,0.7505966140015516
+p0010,sequential,18,True,False,1,558735920,5000,5000,True,Final: 5000,18,1470,144,1315,0.7855325049895328
+p0010,sequential,19,True,False,1,558735920,5000,5000,True,Final: 5000,19,1553,152,1397,0.8204762270033825
+p0010,sequential,20,True,False,1,558735920,5000,5000,True,Final: 5000,20,1636,160,1479,0.8561357559810858
+p0010,sequential,21,True,False,1,558735920,5000,5000,True,Final: 5000,21,1719,168,1561,0.8919890079996549
+p0010,sequential,22,True,False,1,558735920,5000,5000,True,Final: 5000,22,1802,176,1643,0.9269390599802136
+p0010,sequential,23,True,False,1,558735920,5000,5000,True,Final: 5000,23,1885,184,1725,0.9624520179932006
+p0010,sequential,24,True,False,1,558735920,5000,5000,True,Final: 5000,24,1968,192,1807,0.99817767800414
+p0010,sequential,25,True,False,1,558735920,5000,5000,True,Final: 5000,25,2051,200,1889,1.0336390959855635
+p0010,sequential,26,True,False,1,558735920,5000,5000,True,FINAL: 5000,26,2134,208,1971,1.0683733439946081
+p0010,sequential,27,True,False,1,558735920,5000,5000,True,FINAL: 5000,27,2217,216,2008,1.118090256000869
+p0010,sequential,28,True,False,1,558735920,5000,5000,True,FINAL: 5000,28,2300,224,2090,1.1531776789925061
+p0010,sequential,29,True,False,1,558735920,5000,5000,True,FINAL: 5000,29,2383,232,2172,1.1880522689898498
+p0010,sequential,30,True,False,1,558735920,5000,5000,True,FINAL: 5000,30,2466,240,2254,1.222757527983049
+p0010,sequential,31,True,False,1,558735920,5000,5000,True,FINAL: 5000,31,2549,248,2336,1.2570965719933156
+p0010,sequential,32,True,False,1,558735920,5000,5000,True,FINAL: 5000,32,2632,256,2418,1.292730341985589
+p0010,sequential,33,True,False,1,558735920,5000,5000,True,FINAL: 5000,33,2715,264,2500,1.3271694669965655
+p0010,sequential,34,True,False,1,558735920,5000,5000,True,FINAL: 5000,34,2798,272,2582,1.3619268469919916
+p0010,sequential,35,True,False,1,558735920,5000,5000,True,FINAL: 5000,35,2881,280,2664,1.397090571001172
+p0010,sequential,36,True,False,1,558735920,5000,5000,True,FINAL: 5000,36,2964,288,2746,1.4322300239873584
+p0010,sequential,37,True,False,1,558735920,5000,5000,True,FINAL: 5000,37,3047,296,2828,1.468100345984567
+p0010,sequential,38,True,False,1,558735920,5000,5000,True,FINAL: 5000,38,3130,304,2910,1.5029302859911695
+p0010,sequential,39,True,False,1,558735920,5000,5000,True,FINAL: 5000,39,3213,312,2992,1.5378206470049918
+p0010,sequential,40,True,False,1,558735920,5000,5000,True,FINAL: 5000,40,3296,320,3074,1.5739251810009591
+p0010,sequential,41,True,False,1,558735920,5000,5000,True,FINAL: 5000,41,3379,328,3156,1.6100580460042693
+p0010,sequential,42,True,False,1,558735920,5000,5000,True,FINAL: 5000,42,3462,336,3238,1.6454239029844757
+p0010,sequential,43,True,False,1,558735920,5000,5000,True,FINAL: 5000,43,3545,344,3320,1.6800526999868453
+p0010,sequential,44,True,False,1,558735920,5000,5000,True,FINAL: 5000,44,3628,352,3402,1.7169769239844754
+p0010,sequential,45,True,False,1,558735920,5000,5000,True,FINAL: 5000,45,3711,360,3484,1.7534840529842768
+p0010,sequential,46,True,False,1,558735920,5000,5000,True,FINAL: 5000,46,3794,368,3566,1.788824378978461
+p0010,sequential,47,True,False,1,558735920,5000,5000,True,FINAL: 5000,47,3877,376,3648,1.8234688169904985
+p0010,sequential,48,True,True,1,558735920,5000,5000,True,FINAL: 5000,48,3960,384,3730,1.8583966580044944
+p0010,evolutionary,1,True,False,2,558735920,5000,5000,True,Final: 5000,6,618,224,411,1.078627395996591
+p0010,evolutionary,2,True,False,2,558735920,5000,5000,True,Final: 5000,11,1201,444,910,2.05362073899596
+p0010,evolutionary,3,True,False,2,558735920,5000,5000,True,Final: 5000,16,1784,664,1488,3.0219479110091925
+p0010,evolutionary,4,True,False,2,558735920,5000,5000,True,Final: 5000,21,2367,884,2066,3.9492650800093543
+p0010,evolutionary,5,True,False,2,558735920,5000,5000,True,Final: 5000,26,2950,1104,2644,4.883883158996468
+p0010,evolutionary,6,True,False,2,558735920,5000,5000,True,Final: 5000,31,3533,1309,3136,5.807105173007585
+p0010,evolutionary,7,True,False,2,558735920,5000,5000,True,Final: 5000,36,4116,1485,3714,6.598905610007932
+p0010,evolutionary,8,True,False,2,558735920,5000,5000,True,Final: 5000,41,4699,1661,4292,7.371136689995183
+p0010,evolutionary,9,True,False,2,558735920,5000,5000,True,Final: 5000,46,5282,1837,4870,8.155431065009907
+p0010,evolutionary,10,False,True,2,558735920,5000,5000,True,Final: 5000,48,5424,1853,5010,8.237303592002718
+p0010,scouts_d,1,True,False,3,558735920,5000,5000,True,Final: 5000,2,206,72,3,0.44589104800252244
+p0010,scouts_d,2,True,False,3,558735920,5000,5000,True,Final: 5000,18,3080,1410,189,6.523151023982791
+p0010,scouts_d,3,True,False,3,558735920,5000,5000,True,Final: 5000,42,7490,3501,1174,15.874349905003328
+p0010,scouts_d,4,False,True,3,558735920,5000,5000,True,Final: 5000,48,8523,3925,1511,17.805769411992515
+p0010,direct,1,True,True,4,558735920,5000,5000,True,Final: 5000,1,59,8,0,0.14509501800057478
+p0010,scouts_local,1,True,False,5,558735920,5000,5000,True,Final: 5000,2,206,72,3,0.46221605499158613
+p0010,scouts_local,2,True,False,5,558735920,5000,5000,True,Final: 5000,18,3080,1410,189,6.5454902589845005
+p0010,scouts_local,3,True,True,5,558735920,5000,5000,True,Final: 5000,34,6053,2818,856,12.865686520002782

@@ -1,0 +1,36 @@
+{
+  "problems": 10,
+  "generator": "arithmetic",
+  "seed": 42,
+  "generations": 3,
+  "population": 3,
+  "max_calls": 16,
+  "max_output_tokens": 4096,
+  "num_predict": 256,
+  "num_ctx": 4096,
+  "temperature": 0.7,
+  "url": "http://192.168.1.32:11434/api/generate",
+  "model": "qwen3:1.7b",
+  "timeout": 120,
+  "output": "benchmark_results/initial",
+  "verbose": false,
+  "reuse_model": false,
+  "headless": true,
+  "no_plot": false,
+  "ollama_version": "0.40.2",
+  "model_digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "python_version": "3.12.3",
+  "started_utc": "2026-12-27T08:51:09.207087+00:00",
+  "think": false,
+  "algorithm_names": [
+    "direct",
+    "sequential",
+    "evolutionary"
+  ],
+  "answer_format": "\nFor the final line, write FINAL: <signed integer> with no other text on that line.",
+  "source_sha256": {
+    "reasoning.py": "469b6888251244c94bb0a40f7506131cb4e8dc9f3ab4ccff87dba8dbb5a69e62",
+    "benchmark.py": "f583bb69a0827525b37b2526908274608c8e9e66d77c1e31640ec7e781107004"
+  },
+  "completed_utc": "2026-12-27T08:52:27.680661+00:00"
+}

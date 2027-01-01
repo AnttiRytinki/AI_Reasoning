@@ -1,0 +1,11 @@
+id,question,expected,llm_seed,algorithm_order
+p0001,Calculate 83 - 16 * 5 exactly.,3,2019811977,direct sequential evolutionary
+p0002,Calculate (33 + 30) * 19 exactly.,1197,1177256140,direct evolutionary sequential
+p0003,Calculate (88 + 96) * 71 exactly.,13064,1036003306,sequential evolutionary direct
+p0004,Calculate (77 + 56) * 6 exactly.,798,1855149785,evolutionary sequential direct
+p0005,Calculate (13 + 29) * 31 exactly.,1302,1596454516,direct sequential evolutionary
+p0006,Calculate (73 - 27) * 93 exactly.,4278,1980865225,sequential direct evolutionary
+p0007,Calculate 30 - 59 * 77 exactly.,-4513,1383595628,direct sequential evolutionary
+p0008,Calculate (2 - 99) * 22 exactly.,-2134,1985120024,evolutionary sequential direct
+p0009,Calculate 45 * 37 - 21 exactly.,1644,1811142560,evolutionary sequential direct
+p0010,Calculate (99 + 45) * 15 exactly.,2160,774513281,evolutionary direct sequential

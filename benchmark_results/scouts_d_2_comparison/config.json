@@ -1,0 +1,96 @@
+{
+  "problems": 10,
+  "generator": "arithmetic",
+  "seed": 43,
+  "generations": 48,
+  "population": 3,
+  "max_calls": 48,
+  "max_output_tokens": 4096,
+  "num_predict": 256,
+  "num_ctx": 4096,
+  "temperature": 0.7,
+  "url": "http://192.168.1.32:11434/api/generate",
+  "model": "qwen3:1.7b",
+  "models": null,
+  "algorithms": [
+    "direct",
+    "scouts_d",
+    "scouts_d_2"
+  ],
+  "timeout": 120,
+  "output": "benchmark_results/scouts_d_2_comparison",
+  "verbose": false,
+  "reuse_model": false,
+  "headless": true,
+  "no_plot": false,
+  "ollama_version": "0.40.2",
+  "model_digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "model_size_bytes": 1359293444,
+  "model_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen3",
+    "families": [
+      "qwen3"
+    ],
+    "parameter_size": "2.0B",
+    "quantization_level": "Q4_K_M",
+    "context_length": 40960,
+    "embedding_length": 2048,
+    "runner": "ggml"
+  },
+  "python_version": "3.12.3",
+  "started_utc": "2026-12-29T01:49:00.448368+00:00",
+  "think": false,
+  "algorithm_names": [
+    "direct",
+    "scouts_d",
+    "scouts_d_2"
+  ],
+  "answer_format": "\nFor the final line, write FINAL: <signed integer> with no other text on that line.",
+  "judge_format": {
+    "type": "object",
+    "properties": {
+      "check": {
+        "type": "string"
+      },
+      "score": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100
+      }
+    },
+    "required": [
+      "check",
+      "score"
+    ],
+    "additionalProperties": false
+  },
+  "judge_num_predict": 128,
+  "source_sha256": {
+    "reasoning.py": "c0e77d36ce12220d937ea06ce9f9e920198899cf0ed0fdbebf1c31404580e866",
+    "benchmark.py": "e5fd28d34b8bb75e9cd14ff137613e2d7ffc0296c39a71e68f0437a70c29bb92",
+    "scouts_d_2.py": "ee9fe73cb37fa0a9b8dda056167fe8106eb01279ec1362a013a0c7ed4a9caab2"
+  },
+  "loaded_model": {
+    "name": "qwen3:1.7b",
+    "model": "qwen3:1.7b",
+    "size": 1702593821,
+    "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "2.0B",
+      "quantization_level": "Q4_K_M"
+    },
+    "expires_at": "2026-12-29T02:54:02.29832582+01:00",
+    "size_vram": 1702593821,
+    "context_length": 4096,
+    "runner": "llamacpp"
+  },
+  "completed_utc": "2026-12-29T01:55:19.496599+00:00"
+}

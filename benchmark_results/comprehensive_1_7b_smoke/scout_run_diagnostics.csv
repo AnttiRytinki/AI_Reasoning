@@ -1,0 +1,10 @@
+tier,family,difficulty,seed,problem_id,algorithm,formal_mode,formal_fallback,formulation_attempts,dimension_discovery,dimensions,semantic_evaluations,valid_judgments,correct_judgments,incorrect_judgments,correct_score_total,incorrect_score_total,judge_rank_accuracy,numeric_point_evaluations,numeric_model_feasible,numeric_true_optimal_found,formal_result_true_feasible,formal_result_objective_matches,formal_result_true_optimal,cache_hits,local_moves,scope_reductions,valleys_recorded,ridge_crossings,restarts,correct_candidate_found,missed_correct_candidate
+small,arithmetic,standard,999,arithmetic-999-01,scouts_d_3,False,True,1,True,2,2,2,0,2,0,200,,0,0,False,,,,0,0,0,0,0,0,False,False
+small,arithmetic,standard,999,arithmetic-999-01,scouts_d_2,False,False,0,True,3,2,2,2,0,200,0,,0,0,False,,,,0,0,0,0,0,0,True,False
+small,arithmetic,standard,999,arithmetic-999-01,scouts_d,False,False,0,False,0,5,5,5,0,500,0,,0,0,False,,,,0,0,0,0,0,0,True,False
+small,logic,standard,999,logic-999-01,scouts_d_3,False,True,2,True,2,0,0,0,0,0,0,,0,0,False,,,,0,0,0,0,0,0,False,False
+small,logic,standard,999,logic-999-01,scouts_d_2,False,False,0,True,2,2,2,2,0,200,0,,0,0,False,,,,0,0,0,0,0,0,True,False
+small,logic,standard,999,logic-999-01,scouts_d,False,False,0,False,0,3,2,1,1,100,100,0.5,0,0,False,,,,0,0,0,0,0,0,True,True
+small,optimization,standard,999,optimization-999-01,scouts_d_3,True,False,1,False,0,0,0,0,0,0,0,,25,19,True,True,True,True,48,15,0,3,1,1,True,False
+small,optimization,standard,999,optimization-999-01,scouts_d_2,False,False,0,True,3,1,1,0,1,0,40,,0,0,False,,,,0,0,0,0,0,0,False,False
+small,optimization,standard,999,optimization-999-01,scouts_d,False,False,0,False,0,1,0,0,0,0,0,,0,0,False,,,,0,0,0,0,0,0,False,False

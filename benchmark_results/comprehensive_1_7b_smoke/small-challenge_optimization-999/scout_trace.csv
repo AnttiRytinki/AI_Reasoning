@@ -1,0 +1,296 @@
+problem_id,algorithm,generation,phase,action,scope,direction,score,judge_valid,check,detail,current_score,best_score,answer,calls,output_tokens,position,origin_position,step_sizes,distance,dimensions,dimensions_raw,formulation,validation,feasible,objective_value,constraint_values,point_evaluations,expected,parsed,correct
+optimization-999-01,scouts_d_3,1,formal,formulate_attempt,formal,,,,,Attempt 1,,,,1,142,,,,,,,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""x"",
+    ""y""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""material"",
+      ""coefficients"": [2, 5],
+      ""relation"": ""<="",
+      ""rhs"": 24
+    },
+    {
+      ""name"": ""work"",
+      ""coefficients"": [5, 3],
+      ""relation"": ""<="",
+      ""rhs"": 22
+    }
+  ],
+  ""objective"": {
+    ""name"": ""profit"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [15, 25]
+  }
+}",,,,,0,130,,False
+optimization-999-01,scouts_d_3,1,formal,validate_formulation,formal,,,,,accepted,,,,2,236,,,,,,,,"{
+  ""valid"": true,
+  ""reason"": ""The formulation correctly matches the original problem: it uses the correct variable names (x, y), has the correct coefficients for material and work (2, 5 for x; 5, 3 for y), uses the correct relation (<=) for constraints, and the objective is to maximize profit with coefficients [15, 25]. All restrictions (nonnegative integers) are respected.""
+}",,,,0,130,,False
+optimization-999-01,scouts_d_3,1,formal,formulate,formal,,,,,,,,,2,236,,,"{""x"": 0.25, ""y"": 0.25}",,,,"{""kind"": ""linear_integer"", ""variables"": [""x"", ""y""], ""bounds"": {""x"": [0, 4], ""y"": [0, 4]}, ""constraints"": [{""name"": ""material"", ""coefficients"": [2, 5], ""relation"": ""<="", ""rhs"": 24}, {""name"": ""work"", ""coefficients"": [5, 3], ""relation"": ""<="", ""rhs"": 22}], ""objective"": {""name"": ""profit"", ""sense"": ""maximize"", ""coefficients"": [15, 25]}}",,,,,0,130,,False
+optimization-999-01,scouts_d_3,1,initial,evaluate,formal,,0,,,,,0,,2,236,"{""x"": 0, ""y"": 0}",,"{""x"": 0.25, ""y"": 0.25}",,,,,,True,0,"[{""name"": ""material"", ""lhs"": 0, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 0, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",1,130,,False
+optimization-999-01,scouts_d_3,2,local,evaluate,formal,x: 0 -> 1,15,,,,0,15,,2,236,"{""x"": 1, ""y"": 0}","{""x"": 0, ""y"": 0}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,15,"[{""name"": ""material"", ""lhs"": 2, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 5, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",2,130,,False
+optimization-999-01,scouts_d_3,2,local,move,formal,x: 0 -> 1,15,,,,15,15,,2,236,"{""x"": 1, ""y"": 0}","{""x"": 0, ""y"": 0}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,15,"[{""name"": ""material"", ""lhs"": 2, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 5, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",2,130,,False
+optimization-999-01,scouts_d_3,3,local,evaluate,formal,x: 1 -> 2,30,,,,15,30,,2,236,"{""x"": 2, ""y"": 0}","{""x"": 1, ""y"": 0}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,30,"[{""name"": ""material"", ""lhs"": 4, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 10, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",3,130,,False
+optimization-999-01,scouts_d_3,3,local,move,formal,x: 1 -> 2,30,,,,30,30,,2,236,"{""x"": 2, ""y"": 0}","{""x"": 1, ""y"": 0}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,30,"[{""name"": ""material"", ""lhs"": 4, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 10, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",3,130,,False
+optimization-999-01,scouts_d_3,4,local,evaluate,formal,x: 2 -> 3,45,,,,30,45,,2,236,"{""x"": 3, ""y"": 0}","{""x"": 2, ""y"": 0}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,45,"[{""name"": ""material"", ""lhs"": 6, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 15, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",4,130,,False
+optimization-999-01,scouts_d_3,4,local,move,formal,x: 2 -> 3,45,,,,45,45,,2,236,"{""x"": 3, ""y"": 0}","{""x"": 2, ""y"": 0}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,45,"[{""name"": ""material"", ""lhs"": 6, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 15, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",4,130,,False
+optimization-999-01,scouts_d_3,5,local,evaluate,formal,x: 3 -> 4,60,,,,45,60,,2,236,"{""x"": 4, ""y"": 0}","{""x"": 3, ""y"": 0}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,60,"[{""name"": ""material"", ""lhs"": 8, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 20, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",5,130,,False
+optimization-999-01,scouts_d_3,5,local,move,formal,x: 3 -> 4,60,,,,60,60,,2,236,"{""x"": 4, ""y"": 0}","{""x"": 3, ""y"": 0}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,60,"[{""name"": ""material"", ""lhs"": 8, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 20, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",5,130,,False
+optimization-999-01,scouts_d_3,6,local,cache_hit,formal,x: 4 -> 3,45,,,,60,60,,2,236,"{""x"": 3, ""y"": 0}","{""x"": 4, ""y"": 0}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,45,"[{""name"": ""material"", ""lhs"": 6, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 15, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",5,130,,False
+optimization-999-01,scouts_d_3,6,local,evaluate,formal,y: 0 -> 1,,,,,60,60,,2,236,"{""x"": 4, ""y"": 1}","{""x"": 4, ""y"": 0}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,False,85,"[{""name"": ""material"", ""lhs"": 13, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 23, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",6,130,,False
+optimization-999-01,scouts_d_3,6,local,evaluate,formal,x: 4 -> 3; y: 0 -> 1,70,,,,60,70,,2,236,"{""x"": 3, ""y"": 1}","{""x"": 4, ""y"": 0}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,70,"[{""name"": ""material"", ""lhs"": 11, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 18, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",7,130,,False
+optimization-999-01,scouts_d_3,6,local,move,formal,x: 4 -> 3; y: 0 -> 1,70,,,,70,70,,2,236,"{""x"": 3, ""y"": 1}","{""x"": 4, ""y"": 0}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,70,"[{""name"": ""material"", ""lhs"": 11, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 18, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",7,130,,False
+optimization-999-01,scouts_d_3,7,local,evaluate,formal,x: 3 -> 2,55,,,,70,70,,2,236,"{""x"": 2, ""y"": 1}","{""x"": 3, ""y"": 1}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,55,"[{""name"": ""material"", ""lhs"": 9, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 13, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",8,130,,False
+optimization-999-01,scouts_d_3,7,local,cache_hit,formal,x: 3 -> 4,,,,,70,70,,2,236,"{""x"": 4, ""y"": 1}","{""x"": 3, ""y"": 1}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,False,85,"[{""name"": ""material"", ""lhs"": 13, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 23, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",8,130,,False
+optimization-999-01,scouts_d_3,7,local,evaluate,formal,y: 1 -> 2,95,,,,70,95,,2,236,"{""x"": 3, ""y"": 2}","{""x"": 3, ""y"": 1}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,95,"[{""name"": ""material"", ""lhs"": 16, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 21, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",9,130,,False
+optimization-999-01,scouts_d_3,7,local,move,formal,y: 1 -> 2,95,,,,95,95,,2,236,"{""x"": 3, ""y"": 2}","{""x"": 3, ""y"": 1}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,95,"[{""name"": ""material"", ""lhs"": 16, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 21, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",9,130,,False
+optimization-999-01,scouts_d_3,8,local,evaluate,formal,y: 2 -> 3,,,,,95,95,,2,236,"{""x"": 3, ""y"": 3}","{""x"": 3, ""y"": 2}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,False,120,"[{""name"": ""material"", ""lhs"": 21, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",10,130,,False
+optimization-999-01,scouts_d_3,8,local,cache_hit,formal,y: 2 -> 1,70,,,,95,95,,2,236,"{""x"": 3, ""y"": 1}","{""x"": 3, ""y"": 2}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,70,"[{""name"": ""material"", ""lhs"": 11, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 18, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",10,130,,False
+optimization-999-01,scouts_d_3,8,local,evaluate,formal,x: 3 -> 4,,,,,95,95,,2,236,"{""x"": 4, ""y"": 2}","{""x"": 3, ""y"": 2}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,False,110,"[{""name"": ""material"", ""lhs"": 18, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 26, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",11,130,,False
+optimization-999-01,scouts_d_3,8,local,evaluate,formal,x: 3 -> 2,80,,,,95,95,,2,236,"{""x"": 2, ""y"": 2}","{""x"": 3, ""y"": 2}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,80,"[{""name"": ""material"", ""lhs"": 14, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 16, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",12,130,,False
+optimization-999-01,scouts_d_3,8,local,evaluate,formal,y: 2 -> 3; x: 3 -> 4,,,,,95,95,,2,236,"{""x"": 4, ""y"": 3}","{""x"": 3, ""y"": 2}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,False,135,"[{""name"": ""material"", ""lhs"": 23, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 29, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",13,130,,False
+optimization-999-01,scouts_d_3,8,local,evaluate,formal,y: 2 -> 3; x: 3 -> 2,105,,,,95,105,,2,236,"{""x"": 2, ""y"": 3}","{""x"": 3, ""y"": 2}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,105,"[{""name"": ""material"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",14,130,,False
+optimization-999-01,scouts_d_3,8,local,move,formal,y: 2 -> 3; x: 3 -> 2,105,,,,105,105,,2,236,"{""x"": 2, ""y"": 3}","{""x"": 3, ""y"": 2}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,105,"[{""name"": ""material"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",14,130,,False
+optimization-999-01,scouts_d_3,9,local,evaluate,formal,y: 3 -> 4,130,,,,105,130,,2,236,"{""x"": 2, ""y"": 4}","{""x"": 2, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,130,"[{""name"": ""material"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",15,130,,False
+optimization-999-01,scouts_d_3,9,local,move,formal,y: 3 -> 4,130,,,,130,130,,2,236,"{""x"": 2, ""y"": 4}","{""x"": 2, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,130,"[{""name"": ""material"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",15,130,,False
+optimization-999-01,scouts_d_3,10,local,cache_hit,formal,y: 4 -> 3,105,,,,130,130,,2,236,"{""x"": 2, ""y"": 3}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,105,"[{""name"": ""material"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",15,130,,False
+optimization-999-01,scouts_d_3,10,local,evaluate,formal,x: 2 -> 3,,,,,130,130,,2,236,"{""x"": 3, ""y"": 4}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,False,145,"[{""name"": ""material"", ""lhs"": 26, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": false}, {""name"": ""work"", ""lhs"": 27, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",16,130,,False
+optimization-999-01,scouts_d_3,10,local,evaluate,formal,x: 2 -> 1,115,,,,130,130,,2,236,"{""x"": 1, ""y"": 4}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,115,"[{""name"": ""material"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 17, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",17,130,,False
+optimization-999-01,scouts_d_3,10,local,cache_hit,formal,y: 4 -> 3; x: 2 -> 3,,,,,130,130,,2,236,"{""x"": 3, ""y"": 3}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,False,120,"[{""name"": ""material"", ""lhs"": 21, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",17,130,,False
+optimization-999-01,scouts_d_3,10,local,evaluate,formal,y: 4 -> 3; x: 2 -> 1,90,,,,130,130,,2,236,"{""x"": 1, ""y"": 3}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,90,"[{""name"": ""material"", ""lhs"": 17, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 14, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",18,130,,False
+optimization-999-01,scouts_d_3,10,escape,remember_valley,formal,,130,,,new,130,130,,2,236,"{""x"": 2, ""y"": 4}",,"{""x"": 0.25, ""y"": 0.25}",,,,,,True,130,"[{""name"": ""material"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",18,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,y: 4 -> 3,105,,,,130,130,,2,236,"{""x"": 2, ""y"": 3}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,105,"[{""name"": ""material"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",18,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,y: 3 -> 2,80,,,,130,130,,2,236,"{""x"": 2, ""y"": 2}","{""x"": 2, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,80,"[{""name"": ""material"", ""lhs"": 14, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 16, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",18,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,x: 2 -> 3,,,,,130,130,,2,236,"{""x"": 3, ""y"": 3}","{""x"": 2, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,False,120,"[{""name"": ""material"", ""lhs"": 21, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",18,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,x: 2 -> 1,90,,,,130,130,,2,236,"{""x"": 1, ""y"": 3}","{""x"": 2, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,90,"[{""name"": ""material"", ""lhs"": 17, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 14, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",18,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,y: 3 -> 4; x: 2 -> 3,,,,,130,130,,2,236,"{""x"": 3, ""y"": 4}","{""x"": 2, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,False,145,"[{""name"": ""material"", ""lhs"": 26, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": false}, {""name"": ""work"", ""lhs"": 27, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",18,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,y: 3 -> 4; x: 2 -> 1,115,,,,130,130,,2,236,"{""x"": 1, ""y"": 4}","{""x"": 2, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,115,"[{""name"": ""material"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 17, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",18,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,y: 3 -> 2; x: 2 -> 3,95,,,,130,130,,2,236,"{""x"": 3, ""y"": 2}","{""x"": 2, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,95,"[{""name"": ""material"", ""lhs"": 16, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 21, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",18,130,,False
+optimization-999-01,scouts_d_3,10,ridge,evaluate,formal,y: 3 -> 2; x: 2 -> 1,65,,,,130,130,,2,236,"{""x"": 1, ""y"": 2}","{""x"": 2, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,65,"[{""name"": ""material"", ""lhs"": 12, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 11, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",19,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,x: 2 -> 3,,,,,130,130,,2,236,"{""x"": 3, ""y"": 4}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,False,145,"[{""name"": ""material"", ""lhs"": 26, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": false}, {""name"": ""work"", ""lhs"": 27, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",19,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,x: 2 -> 1,115,,,,130,130,,2,236,"{""x"": 1, ""y"": 4}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,115,"[{""name"": ""material"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 17, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",19,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,y: 4 -> 3,90,,,,130,130,,2,236,"{""x"": 1, ""y"": 3}","{""x"": 1, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,90,"[{""name"": ""material"", ""lhs"": 17, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 14, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",19,130,,False
+optimization-999-01,scouts_d_3,10,ridge,evaluate,formal,x: 1 -> 0,100,,,,130,130,,2,236,"{""x"": 0, ""y"": 4}","{""x"": 1, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,100,"[{""name"": ""material"", ""lhs"": 20, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 12, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",20,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,y: 4 -> 3; x: 1 -> 2,105,,,,130,130,,2,236,"{""x"": 2, ""y"": 3}","{""x"": 1, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,105,"[{""name"": ""material"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",20,130,,False
+optimization-999-01,scouts_d_3,10,ridge,evaluate,formal,y: 4 -> 3; x: 1 -> 0,75,,,,130,130,,2,236,"{""x"": 0, ""y"": 3}","{""x"": 1, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,75,"[{""name"": ""material"", ""lhs"": 15, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 9, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",21,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,y: 4 -> 3; x: 2 -> 3,,,,,130,130,,2,236,"{""x"": 3, ""y"": 3}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,False,120,"[{""name"": ""material"", ""lhs"": 21, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",21,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,y: 4 -> 3; x: 2 -> 1,90,,,,130,130,,2,236,"{""x"": 1, ""y"": 3}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,90,"[{""name"": ""material"", ""lhs"": 17, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 14, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",21,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,y: 3 -> 4,115,,,,130,130,,2,236,"{""x"": 1, ""y"": 4}","{""x"": 1, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,115,"[{""name"": ""material"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 17, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",21,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,y: 3 -> 2,65,,,,130,130,,2,236,"{""x"": 1, ""y"": 2}","{""x"": 1, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,65,"[{""name"": ""material"", ""lhs"": 12, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 11, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",21,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,x: 1 -> 2,105,,,,130,130,,2,236,"{""x"": 2, ""y"": 3}","{""x"": 1, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,105,"[{""name"": ""material"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",21,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,x: 1 -> 0,75,,,,130,130,,2,236,"{""x"": 0, ""y"": 3}","{""x"": 1, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,75,"[{""name"": ""material"", ""lhs"": 15, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 9, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",21,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,y: 3 -> 4; x: 1 -> 0,100,,,,130,130,,2,236,"{""x"": 0, ""y"": 4}","{""x"": 1, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,100,"[{""name"": ""material"", ""lhs"": 20, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 12, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",21,130,,False
+optimization-999-01,scouts_d_3,10,ridge,cache_hit,formal,y: 3 -> 2; x: 1 -> 2,80,,,,130,130,,2,236,"{""x"": 2, ""y"": 2}","{""x"": 1, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,80,"[{""name"": ""material"", ""lhs"": 14, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 16, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",21,130,,False
+optimization-999-01,scouts_d_3,10,ridge,evaluate,formal,y: 3 -> 2; x: 1 -> 0,50,,,,130,130,,2,236,"{""x"": 0, ""y"": 2}","{""x"": 1, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,50,"[{""name"": ""material"", ""lhs"": 10, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 6, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",22,130,,False
+optimization-999-01,scouts_d_3,10,escape,cross_crest,formal,y: 4 -> 3,105,,,,105,130,,2,236,"{""x"": 2, ""y"": 3}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,105,"[{""name"": ""material"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",22,130,,False
+optimization-999-01,scouts_d_3,10,escape,cross_exit,formal,y: 3 -> 4; x: 2 -> 1,115,,,,115,130,,2,236,"{""x"": 1, ""y"": 4}","{""x"": 2, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,115,"[{""name"": ""material"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 17, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",22,130,,False
+optimization-999-01,scouts_d_3,11,local,cache_hit,formal,y: 4 -> 3,90,,,,115,130,,2,236,"{""x"": 1, ""y"": 3}","{""x"": 1, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,90,"[{""name"": ""material"", ""lhs"": 17, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 14, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",22,130,,False
+optimization-999-01,scouts_d_3,11,local,cache_hit,formal,x: 1 -> 2,130,,,,115,130,,2,236,"{""x"": 2, ""y"": 4}","{""x"": 1, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,130,"[{""name"": ""material"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",22,130,,False
+optimization-999-01,scouts_d_3,11,local,move,formal,x: 1 -> 2,130,,,,130,130,,2,236,"{""x"": 2, ""y"": 4}","{""x"": 1, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,130,"[{""name"": ""material"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",22,130,,False
+optimization-999-01,scouts_d_3,12,local,cache_hit,formal,x: 2 -> 3,,,,,130,130,,2,236,"{""x"": 3, ""y"": 4}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,False,145,"[{""name"": ""material"", ""lhs"": 26, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": false}, {""name"": ""work"", ""lhs"": 27, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",22,130,,False
+optimization-999-01,scouts_d_3,12,local,cache_hit,formal,x: 2 -> 1,115,,,,130,130,,2,236,"{""x"": 1, ""y"": 4}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,115,"[{""name"": ""material"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 17, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",22,130,,False
+optimization-999-01,scouts_d_3,12,local,cache_hit,formal,y: 4 -> 3,105,,,,130,130,,2,236,"{""x"": 2, ""y"": 3}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,105,"[{""name"": ""material"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",22,130,,False
+optimization-999-01,scouts_d_3,12,local,cache_hit,formal,x: 2 -> 3; y: 4 -> 3,,,,,130,130,,2,236,"{""x"": 3, ""y"": 3}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,False,120,"[{""name"": ""material"", ""lhs"": 21, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",22,130,,False
+optimization-999-01,scouts_d_3,12,local,cache_hit,formal,x: 2 -> 1; y: 4 -> 3,90,,,,130,130,,2,236,"{""x"": 1, ""y"": 3}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,90,"[{""name"": ""material"", ""lhs"": 17, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 14, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",22,130,,False
+optimization-999-01,scouts_d_3,12,escape,remember_valley,formal,,130,,,repeated,130,130,,2,236,"{""x"": 2, ""y"": 4}",,"{""x"": 0.25, ""y"": 0.25}",,,,,,True,130,"[{""name"": ""material"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",22,130,,False
+optimization-999-01,scouts_d_3,12,restart,evaluate,formal,,25,,,,130,130,,2,236,"{""x"": 0, ""y"": 1}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.625,,,,,True,25,"[{""name"": ""material"", ""lhs"": 5, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 3, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",23,130,,False
+optimization-999-01,scouts_d_3,12,restart,restart,formal,,25,,,,25,130,,2,236,"{""x"": 0, ""y"": 1}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.625,,,,,True,25,"[{""name"": ""material"", ""lhs"": 5, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 3, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",23,130,,False
+optimization-999-01,scouts_d_3,13,local,evaluate,formal,x: 0 -> 1,40,,,,25,130,,2,236,"{""x"": 1, ""y"": 1}","{""x"": 0, ""y"": 1}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,40,"[{""name"": ""material"", ""lhs"": 7, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 8, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,13,local,move,formal,x: 0 -> 1,40,,,,40,130,,2,236,"{""x"": 1, ""y"": 1}","{""x"": 0, ""y"": 1}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,40,"[{""name"": ""material"", ""lhs"": 7, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 8, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,14,local,cache_hit,formal,x: 1 -> 2,55,,,,40,130,,2,236,"{""x"": 2, ""y"": 1}","{""x"": 1, ""y"": 1}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,55,"[{""name"": ""material"", ""lhs"": 9, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 13, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,14,local,move,formal,x: 1 -> 2,55,,,,55,130,,2,236,"{""x"": 2, ""y"": 1}","{""x"": 1, ""y"": 1}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,55,"[{""name"": ""material"", ""lhs"": 9, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 13, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,15,local,cache_hit,formal,x: 2 -> 3,70,,,,55,130,,2,236,"{""x"": 3, ""y"": 1}","{""x"": 2, ""y"": 1}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,70,"[{""name"": ""material"", ""lhs"": 11, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 18, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,15,local,move,formal,x: 2 -> 3,70,,,,70,130,,2,236,"{""x"": 3, ""y"": 1}","{""x"": 2, ""y"": 1}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,70,"[{""name"": ""material"", ""lhs"": 11, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 18, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,16,local,cache_hit,formal,x: 3 -> 4,,,,,70,130,,2,236,"{""x"": 4, ""y"": 1}","{""x"": 3, ""y"": 1}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,False,85,"[{""name"": ""material"", ""lhs"": 13, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 23, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",24,130,,False
+optimization-999-01,scouts_d_3,16,local,cache_hit,formal,x: 3 -> 2,55,,,,70,130,,2,236,"{""x"": 2, ""y"": 1}","{""x"": 3, ""y"": 1}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,55,"[{""name"": ""material"", ""lhs"": 9, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 13, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,16,local,cache_hit,formal,y: 1 -> 2,95,,,,70,130,,2,236,"{""x"": 3, ""y"": 2}","{""x"": 3, ""y"": 1}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,95,"[{""name"": ""material"", ""lhs"": 16, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 21, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,16,local,move,formal,y: 1 -> 2,95,,,,95,130,,2,236,"{""x"": 3, ""y"": 2}","{""x"": 3, ""y"": 1}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,95,"[{""name"": ""material"", ""lhs"": 16, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 21, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,17,local,cache_hit,formal,y: 2 -> 3,,,,,95,130,,2,236,"{""x"": 3, ""y"": 3}","{""x"": 3, ""y"": 2}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,False,120,"[{""name"": ""material"", ""lhs"": 21, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",24,130,,False
+optimization-999-01,scouts_d_3,17,local,cache_hit,formal,y: 2 -> 1,70,,,,95,130,,2,236,"{""x"": 3, ""y"": 1}","{""x"": 3, ""y"": 2}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,70,"[{""name"": ""material"", ""lhs"": 11, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 18, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,17,local,cache_hit,formal,x: 3 -> 4,,,,,95,130,,2,236,"{""x"": 4, ""y"": 2}","{""x"": 3, ""y"": 2}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,False,110,"[{""name"": ""material"", ""lhs"": 18, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 26, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",24,130,,False
+optimization-999-01,scouts_d_3,17,local,cache_hit,formal,x: 3 -> 2,80,,,,95,130,,2,236,"{""x"": 2, ""y"": 2}","{""x"": 3, ""y"": 2}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,80,"[{""name"": ""material"", ""lhs"": 14, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 16, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,17,local,cache_hit,formal,y: 2 -> 3; x: 3 -> 4,,,,,95,130,,2,236,"{""x"": 4, ""y"": 3}","{""x"": 3, ""y"": 2}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,False,135,"[{""name"": ""material"", ""lhs"": 23, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 29, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",24,130,,False
+optimization-999-01,scouts_d_3,17,local,cache_hit,formal,y: 2 -> 3; x: 3 -> 2,105,,,,95,130,,2,236,"{""x"": 2, ""y"": 3}","{""x"": 3, ""y"": 2}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,105,"[{""name"": ""material"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,17,local,move,formal,y: 2 -> 3; x: 3 -> 2,105,,,,105,130,,2,236,"{""x"": 2, ""y"": 3}","{""x"": 3, ""y"": 2}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,105,"[{""name"": ""material"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,18,local,cache_hit,formal,y: 3 -> 4,130,,,,105,130,,2,236,"{""x"": 2, ""y"": 4}","{""x"": 2, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,130,"[{""name"": ""material"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,18,local,move,formal,y: 3 -> 4,130,,,,130,130,,2,236,"{""x"": 2, ""y"": 4}","{""x"": 2, ""y"": 3}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,130,"[{""name"": ""material"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,19,local,cache_hit,formal,y: 4 -> 3,105,,,,130,130,,2,236,"{""x"": 2, ""y"": 3}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,105,"[{""name"": ""material"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 19, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,19,local,cache_hit,formal,x: 2 -> 3,,,,,130,130,,2,236,"{""x"": 3, ""y"": 4}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,False,145,"[{""name"": ""material"", ""lhs"": 26, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": false}, {""name"": ""work"", ""lhs"": 27, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",24,130,,False
+optimization-999-01,scouts_d_3,19,local,cache_hit,formal,x: 2 -> 1,115,,,,130,130,,2,236,"{""x"": 1, ""y"": 4}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.125,,,,,True,115,"[{""name"": ""material"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 17, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,19,local,cache_hit,formal,y: 4 -> 3; x: 2 -> 3,,,,,130,130,,2,236,"{""x"": 3, ""y"": 3}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,False,120,"[{""name"": ""material"", ""lhs"": 21, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",24,130,,False
+optimization-999-01,scouts_d_3,19,local,cache_hit,formal,y: 4 -> 3; x: 2 -> 1,90,,,,130,130,,2,236,"{""x"": 1, ""y"": 3}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,True,90,"[{""name"": ""material"", ""lhs"": 17, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 14, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,19,escape,remember_valley,formal,,130,,,repeated,130,130,,2,236,"{""x"": 2, ""y"": 4}",,"{""x"": 0.25, ""y"": 0.25}",,,,,,True,130,"[{""name"": ""material"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",24,130,,False
+optimization-999-01,scouts_d_3,19,restart,evaluate,formal,,,,,,130,130,,2,236,"{""x"": 4, ""y"": 4}","{""x"": 2, ""y"": 4}","{""x"": 0.25, ""y"": 0.25}",0.25,,,,,False,160,"[{""name"": ""material"", ""lhs"": 28, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": false}, {""name"": ""work"", ""lhs"": 32, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": false}]",25,130,,False
+optimization-999-01,scouts_d_3,19,escape,stop,formal,,130,,,No sampled unseen feasible restart outside known valleys,130,130,,2,236,"{""x"": 2, ""y"": 4}",,"{""x"": 0.25, ""y"": 0.25}",,,,,,True,130,"[{""name"": ""material"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",25,130,,False
+optimization-999-01,scouts_d_3,19,final,explanation,formal,,130,,,matching structured values,130,130,,3,317,"{""x"": 2, ""y"": 4}",,"{""x"": 0.25, ""y"": 0.25}",,,,,"{
+  ""values"": [2, 4],
+  ""objective"": ""130"",
+  ""explanation"": ""The optimal solution is x = 2, y = 4, which uses exactly 24 units of material and 22 hours of work. This results in a total profit of 130, which is the maximum achievable under the given constraints.""
+}",True,130,"[{""name"": ""material"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",25,130,,False
+optimization-999-01,scouts_d_3,19,final,result,formal,,130,,,,130,130,"Globally optimal for the formulated model (all grid positions checked): x = 2, y = 4.
+profit (maximize): 130.
+Constraint checks:
+- material: 24 <= 24 (satisfied)
+- work: 22 <= 22 (satisfied)
+
+Model explanation: The optimal solution is x = 2, y = 4, which uses exactly 24 units of material and 22 hours of work. This results in a total profit of 130, which is the maximum achievable under the given constraints.
+
+FINAL: 130",3,317,"{""x"": 2, ""y"": 4}",,"{""x"": 0.25, ""y"": 0.25}",,,,,,True,130,"[{""name"": ""material"", ""lhs"": 24, ""relation"": ""<="", ""rhs"": 24, ""satisfied"": true}, {""name"": ""work"", ""lhs"": 22, ""relation"": ""<="", ""rhs"": 22, ""satisfied"": true}]",25,130,130,True
+optimization-999-01,scouts_d_2,1,space,discover,coordinate,,,,,,,,,1,189,"{""material usage"": 0.0, ""work hours"": 0.0, ""profit"": 0.0}",,"{""material usage"": 0.25, ""work hours"": 0.25, ""profit"": 0.25}",,"[{""name"": ""material usage"", ""meaning"": ""Controls the total amount of material used in production"", ""kind"": ""continuous"", ""values"": [""0"", ""24""], ""initial"": 0.0, ""weight"": 2, ""grid_intervals"": 16}, {""name"": ""work hours"", ""meaning"": ""Controls the total amount of work time used in production"", ""kind"": ""continuous"", ""values"": [""0"", ""22""], ""initial"": 0.0, ""weight"": 2, ""grid_intervals"": 16}, {""name"": ""profit"", ""meaning"": ""Controls the total profit from producing items x and y"", ""kind"": ""continuous"", ""values"": [""0"", ""150""], ""initial"": 0.0, ""weight"": 3, ""grid_intervals"": 16}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""material usage"",
+      ""meaning"": ""Controls the total amount of material used in production"",
+      ""kind"": ""continuous"",
+      ""values"": [""0"", ""24""],
+      ""initial"": ""0"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""work hours"",
+      ""meaning"": ""Controls the total amount of work time used in production"",
+      ""kind"": ""continuous"",
+      ""values"": [""0"", ""22""],
+      ""initial"": ""0"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""profit"",
+      ""meaning"": ""Controls the total profit from producing items x and y"",
+      ""kind"": ""continuous"",
+      ""values"": [""0"", ""150""],
+      ""initial"": ""0"",
+      ""weight"": 3
+    }
+  ]
+}",,,,,,,130,,False
+optimization-999-01,scouts_d_2,1,initial,evaluate,coordinate,,40,True,"The problem is a linear programming problem with integer constraints. The constraints are correctly formulated: material and work time limits, and nonnegativity. The objective function is correctly maximized. The solution method is correct, but the proposed solution is incomplete and does not provide the final integer objective value. The feasible integer points are tested, but the final result is not computed.",,,40,"We are given a linear programming problem with the following variables:
+
+- $ x $: number of units of item $ x $ (nonnegative whole number)
+- $ y $: number of units of item $ y $ (nonnegative whole number)
+
+**Constraints:**
+
+1. Material constraint:  
+   Each unit of $ x $ uses 2 units of material, and each unit of $ y $ uses 5 units of material.  
+   Total material used ≤ 24  
+   $ 2x + 5y \leq 24 $
+
+2. Work time constraint:  
+   Each unit of $ x $ uses 5 hours of work, and each unit of $ y $ uses 3 hours of work.  
+   Total work time used ≤ 22  
+   $ 5x + 3y \leq 22 $
+
+3. Nonnegativity:  
+   $ x \geq 0 $, $ y \geq 0 $, and $ x, y $ are integers.
+
+**Objective function:**  
+Maximize profit:  
+$$ P = 15x + 25y $$
+
+---
+
+### Step 1: Generate feasible integer points
+
+We will test integer values of $ x $ and $ y $ that satisfy the constraints.
+
+Start with $ x = 0 $:
+
+- From $ 5x + 3y \leq 22 $, when $ x = 0 $:  
+  $ 3y \leq 22 \Rightarrow y \leq 7 $  
+  So $ y = 0, 1, 2, ..., 7 $
+
+- From $ 2x + 5y \leq 24 $:  
+  $ 5y \leq 24 \Rightarrow y \leq 4.8 $  
+  So $ y = 0, 1, 2, 3, 4 $
+
+Thus, for $ x = 0 $, possible $ y $ values are $ 0, 1, 2, 3, 4 $
+
+Now test these values and calculate profit for each:
+
+| $ y $ | Profit $ 15x + 25y $ | Material $ 2x + 5y $ | Work Time $ 5x + 3y $ |
+|--------|------------------------|------------------------|-------------------------|
+| 0      | 0                      | 0                      | 0",3,790,"{""material usage"": 0.0, ""work hours"": 0.0, ""profit"": 0.0}",,"{""material usage"": 0.25, ""work hours"": 0.25, ""profit"": 0.25}",,,,,,,,,,130,,False
+optimization-999-01,scouts_d_2,2,local,unscored,coordinate,profit: 0.0 -> 37.5,,,,,40,40,"We are given a linear programming problem with the following variables:
+
+- $ x $: number of units of item $ x $ (nonnegative integer)
+- $ y $: number of units of item $ y $ (nonnegative integer)
+
+**Constraints:**
+- Material constraint: $ 2x + 5y \leq 24 $
+- Work time constraint: $ 3x + 5y \leq 22 $
+- Nonnegativity: $ x \geq 0 $, $ y \geq 0 $
+
+**Objective:**
+Maximize profit: $ P = 15x + 25y $
+
+---
+
+### Step 1: List feasible integer points
+
+We will evaluate the objective function at all integer points satisfying the constraints.
+
+Let’s iterate over possible values of $ x $ and $ y $ that satisfy the constraints.
+
+---
+
+### Step 2: Evaluate the objective function
+
+We will evaluate $ P = 15x + 25y $ at integer points $ (x, y) $ satisfying:
+- $ 2x + 5y \leq 24 $
+-",4,1024,"{""material usage"": 0.0, ""work hours"": 0.0, ""profit"": 37.5}","{""material usage"": 0.0, ""work hours"": 0.0, ""profit"": 0.0}","{""material usage"": 0.25, ""work hours"": 0.25, ""profit"": 0.25}",0.10714285714285714,,,,,,,,,130,,False
+optimization-999-01,scouts_d,1,initial,evaluate,0,,0,False,"{
+  ""check"": ""The problem is a linear programming problem with two variables and two constraints. The feasible region is bounded by the constraints $ 2x + 5y \neq 24 $, $ 3x + 5y \neq 22 $, and $ x, y \neq 0 $. The vertices of the feasible region are calculated by solving the intersection of the constraints. The optimal solution occurs at the intersection of the two constraints, which gives $ x = 2 $, $ y = 2 $, and the maximum profit is $ 15(2) +",,,0,"To solve this problem, we need to maximize the profit from producing items $ x $ and $ y $ under the given constraints.
+
+### Problem Summary:
+- **Objective:** Maximize profit $ P = 15x + 25y $
+- **Constraints:**
+  - $ 2x + 5y \leq 24 $ (material constraint)
+  - $ 3x + 5y \leq 22 $ (work constraint)
+  - $ x, y \geq 0 $ (nonnegative quantities)
+
+---
+
+### Step 1: Use the **two-variable simplex method** or **graphical approach**.
+
+We can use the **graphical method** for this problem since there are two variables and two constraints.
+
+---
+
+### Step 2: Plot the constraints
+
+#### Material constraint:
+$$
+2x + 5y \leq 24
+$$
+- At $ x = 0 $: $ 5y \leq 24 \Rightarrow y \leq 4.8 $
+- At $ y = 0 $: $ 2x \leq 24 \Rightarrow x \leq 12 $
+
+#### Work constraint:
+$$
+3x + 5y \leq 22
+$$
+- At $ x = 0 $: $ 5y \leq 22 \Rightarrow y \leq 4.4 $
+- At $ y = 0 $: $ 3x \leq 22 \Rightarrow x \leq 7.33 $
+
+So the feasible region is bounded by:
+- $ x = 0 $, $ y = 0 $
+- $ x = 12 $, $ y = 0 $
+- $ y = 4.8 $, $ x = 0 $
+- $ y = 4.4 $, $ x = 0 $
+- $ x = 7.33 $, $ y = 0 $
+- $ x = 0 $, $ y = 4.4 $
+- $ 3x + 5y = 22 $ and $ 2x + 5y = 24 $
+
+---
+
+### Step 3: Evaluate the objective function at the vertices of the feasible region.
+
+We evaluate the profit function at the **corner points** of the feasible region.
+
+#### Vertex 1: $ (0, 0) $
+$$
+P = 15",2,640,,,,,,,,,,,,,130,,False

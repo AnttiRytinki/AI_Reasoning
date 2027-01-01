@@ -1,0 +1,864 @@
+problem_id,algorithm,generation,generation_complete,final,execution_order,llm_seed,expected,parsed,correct,answer,calls,input_tokens,output_tokens,cached_input_tokens,seconds
+logic-999-01,scouts_d_3,1,False,True,1,484805173,3,,False,"We are given the following facts:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a unique position from 1 to 4 (left to right).
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+We are to determine **which numbered position does Ben occupy?**
+
+---
+
+### Step-by-step reasoning:
+
+From fact 4:  
+**Cora occupies position 2.**
+
+From fact 3:  
+**Cora is immediately before Ben**, so Ben must be in position 3.
+
+So far, we have:
+- Position 2: Cora
+- Position 3: Ben
+
+From fact 5:  
+**Cora is somewhere before Dan**.",4,940,1024,243,4.2861154259881005
+logic-999-01,self_consistency,1,True,False,2,484805173,3,,False,"We are given the following constraints:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+Let’s use these constraints to determine the position of Ben.
+
+---
+
+### Step 1: Fix the known position
+
+- Cora is in **position 2**.
+
+---
+
+### Step 2: Cora is immediately before Ben
+
+So Ben must be in the position **immediately after** Cora, i.e., position 3.
+
+So far, we have:
+
+- Position 2: Cora  
+- Position 3: Ben
+
+---
+
+### Step 3: Cora is before Dan
+
+Since Cora is in position 2, Dan must be in a position **after** 2.
+
+So Dan can be in position 3 or 4.
+
+But position 3 is already taken by Ben. So Dan must be in **position 4**.
+
+---
+
+### Step 4: Determine the positions
+
+We now have:
+
+- Position 1: Ada (unknown)  
+- Position 2: Cora  
+- Position 3: Ben  
+- Position 4: Dan
+
+So the only person left is **Ada**, and she must be in position 1.
+
+---
+
+### Final Position of Ben
+
+Ben is in **position 3**.
+
+---
+
+### Final Answer:
+
+```
+FINAL: 3
+```",1,114,316,0,1.3047193749807775
+logic-999-01,self_consistency,2,True,False,2,484805173,3,3,True,"We are given the following constraints:
+
+1. **There are 4 people**: Ada, Ben, Cora, Dan.
+2. **They are in a line from position 1 to 4**, with each in a different position.
+3. **Cora is immediately before Ben**.
+4. **Cora occupies position 2**.
+5. **Cora is somewhere before Dan**.
+
+---
+
+### Step-by-step deduction:
+
+- From constraint (4): **Cora is in position 2**.
+- From constraint (3): **Cora is immediately before Ben**, so **Ben must be in position 3**.
+- So far, we have:
+  - Position 2: Cora
+  - Position 3: Ben
+
+- From constraint (5): **Cora is before Dan**, so **Dan must be in a position after 2**.
+
+The only positions left are 1 and 4. Since Ben is in position 3, and Cora is in 2, the only remaining positions are 1 and 4.
+
+- **Dan cannot be in position 1** (because Cora is in 2 and Ben in 3, and Dan must be after Cora).
+- So, **Dan must be in position 4**.
+
+---
+
+### Final positions:
+
+- Position 1: Ada (only person left)
+- Position 2: Cora
+- Position 3: Ben
+- Position 4: Dan
+
+---
+
+### Final Answer:
+
+**FINAL: 3**",2,228,628,113,2.5347321849840228
+logic-999-01,self_consistency,3,True,False,2,484805173,3,3,True,"We are given the following constraints:
+
+1. **There are 4 people**: Ada, Ben, Cora, Dan.
+2. **They are in a line from position 1 to 4**, with each in a different position.
+3. **Cora is immediately before Ben**.
+4. **Cora occupies position 2**.
+5. **Cora is somewhere before Dan**.
+
+---
+
+### Step-by-step deduction:
+
+- From constraint (4): **Cora is in position 2**.
+- From constraint (3): **Cora is immediately before Ben**, so **Ben must be in position 3**.
+- So far, we have:
+  - Position 2: Cora
+  - Position 3: Ben
+
+- From constraint (5): **Cora is before Dan**, so **Dan must be in a position after 2**.
+
+The only positions left are 1 and 4. Since Ben is in position 3, and Cora is in 2, the only remaining positions are 1 and 4.
+
+- **Dan cannot be in position 1** (because Cora is in 2 and Ben in 3, and Dan must be after Cora).
+- So, **Dan must be in position 4**.
+
+---
+
+### Final positions:
+
+- Position 1: Ada (only person left)
+- Position 2: Cora
+- Position 3: Ben
+- Position 4: Dan
+
+---
+
+### Final Answer:
+
+**FINAL: 3**",3,342,853,226,3.408609862002777
+logic-999-01,self_consistency,4,True,True,2,484805173,3,3,True,"We are given the following constraints:
+
+1. **There are 4 people**: Ada, Ben, Cora, Dan.
+2. **They are in a line from position 1 to 4**, with each in a different position.
+3. **Cora is immediately before Ben**.
+4. **Cora occupies position 2**.
+5. **Cora is somewhere before Dan**.
+
+---
+
+### Step-by-step deduction:
+
+- From constraint (4): **Cora is in position 2**.
+- From constraint (3): **Cora is immediately before Ben**, so **Ben must be in position 3**.
+- So far, we have:
+  - Position 2: Cora
+  - Position 3: Ben
+
+- From constraint (5): **Cora is before Dan**, so **Dan must be in a position after 2**.
+
+The only positions left are 1 and 4. Since Ben is in position 3, and Cora is in 2, the only remaining positions are 1 and 4.
+
+- **Dan cannot be in position 1** (because Cora is in 2 and Ben in 3, and Dan must be after Cora).
+- So, **Dan must be in position 4**.
+
+---
+
+### Final positions:
+
+- Position 1: Ada (only person left)
+- Position 2: Cora
+- Position 3: Ben
+- Position 4: Dan
+
+---
+
+### Final Answer:
+
+**FINAL: 3**",4,456,1024,339,4.083856846002163
+logic-999-01,direct,1,True,True,3,484805173,3,,False,"We are given the following constraints:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+Let’s use these constraints to determine the position of Ben.
+
+---
+
+### Step 1: Fix the known position
+
+- Cora is in **position 2**.
+
+---
+
+### Step 2: Cora is immediately before Ben
+
+So Ben must be in the position **immediately after** Cora, i.e., position 3.
+
+So far, we have:
+
+- Position 2: Cora  
+- Position 3: Ben
+
+---
+
+### Step 3: Cora is before Dan
+
+Since Cora is in position 2, Dan must be in a position **after** 2.
+
+So Dan can be in position 3 or 4.
+
+But position 3 is already taken by Ben. So Dan must be in **position 4**.
+
+---
+
+### Step 4: Determine the positions
+
+We now have:
+
+- Position 1: Ada (unknown)  
+- Position 2: Cora  
+- Position 3: Ben  
+- Position 4: Dan
+
+So the only person left is **Ada**, and she must be in position 1.
+
+---
+
+### Final Position of Ben
+
+Ben is in **position 3**.
+
+---
+
+### Final Answer:
+
+```
+FINAL: 3
+```",1,114,316,0,1.2942358620057348
+logic-999-01,beam_search,1,True,False,4,484805173,3,,False,"We are given the following constraints:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+Let’s use these constraints to determine the position of Ben.
+
+---
+
+### Step 1: Fix the known position
+
+- Cora is in **position 2**.
+
+---
+
+### Step 2: Cora is immediately before Ben
+
+So Ben must be in the position **immediately after** Cora, i.e., position 3.
+
+So far, we have:
+
+- Position 2: Cora  
+- Position 3: Ben
+
+---
+
+### Step 3: Cora is before Dan
+
+Since Cora is in position 2, Dan must be in a position **after** 2.
+
+So Dan can be in position 3 or 4.
+
+But position 3 is already taken by Ben. So Dan must be in **position 4**.
+
+---
+
+### Step 4: Determine the positions
+
+We now have:
+
+- Position 1: Ada (unknown)  
+- Position 2: Cora  
+- Position 3: Ben  
+- Position 4: Dan
+
+So the only person left is **Ada**, and she must be in position 1.
+
+---
+
+### Final Position of Ben
+
+Ben is in **position 3**.
+
+---
+
+### Final Answer:
+
+```
+FINAL: 3
+```",2,624,387,3,1.678266700997483
+logic-999-01,beam_search,2,True,True,4,484805173,3,,False,"We are given the following constraints:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+Let’s use these constraints to determine the position of Ben.
+
+---
+
+### Step 1: Fix the known position
+
+- Cora is in **position 2**.
+
+---
+
+### Step 2: Cora is immediately before Ben
+
+So Ben must be in the position **immediately after** Cora, i.e., position 3.
+
+So far, we have:
+
+- Position 2: Cora  
+- Position 3: Ben
+
+---
+
+### Step 3: Cora is before Dan
+
+Since Cora is in position 2, Dan must be in a position **after** 2.
+
+So Dan can be in position 3 or 4.
+
+But position 3 is already taken by Ben. So Dan must be in **position 4**.
+
+---
+
+### Step 4: Determine the positions
+
+We now have:
+
+- Position 1: Ada (unknown)  
+- Position 2: Cora  
+- Position 3: Ben  
+- Position 4: Dan
+
+So the only person left is **Ada**, and she must be in position 1.
+
+---
+
+### Final Position of Ben
+
+Ben is in **position 3**.
+
+---
+
+### Final Answer:
+
+```
+FINAL: 3
+```",6,2427,1024,15,4.516833066008985
+logic-999-01,scouts_d_2,1,True,False,5,484805173,3,3,True,"We are given the following facts:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4, numbered left to right.
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+We are to determine **which numbered position does Ben occupy?**
+
+---
+
+### Step-by-step reasoning:
+
+- From fact 4: **Cora is in position 2**.
+- From fact 3: **Cora is immediately before Ben**, so **Ben is in position 3**.
+- From fact 5: **Cora is before Dan**, so **Dan must be in position 4** (since Cora is in position 2 and Dan must be after her).
+
+Now we have:
+
+- Position 1: Ada (only person left)
+- Position 2: Cora
+- Position 3: Ben
+- Position 4: Dan
+
+This satisfies all the constraints:
+
+- Cora is immediately before Ben → Position 2 and 3 ✅
+- Cora is in position 2 ✅
+- Cora is before Dan → Cora in 2, Dan in 4 ✅
+
+---
+
+### Final Answer:
+
+FINAL: **3**",3,891,525,6,2.2790070659830235
+logic-999-01,scouts_d_2,2,False,True,5,484805173,3,3,True,"We are given the following facts:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4, numbered left to right.
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+We are to determine **which numbered position does Ben occupy?**
+
+---
+
+### Step-by-step reasoning:
+
+- From fact 4: **Cora is in position 2**.
+- From fact 3: **Cora is immediately before Ben**, so **Ben is in position 3**.
+- From fact 5: **Cora is before Dan**, so **Dan must be in position 4** (since Cora is in position 2 and Dan must be after her).
+
+Now we have:
+
+- Position 1: Ada (only person left)
+- Position 2: Cora
+- Position 3: Ben
+- Position 4: Dan
+
+This satisfies all the constraints:
+
+- Cora is immediately before Ben → Position 2 and 3 ✅
+- Cora is in position 2 ✅
+- Cora is before Dan → Cora in 2, Dan in 4 ✅
+
+---
+
+### Final Answer:
+
+FINAL: **3**",6,1746,1024,157,4.373695598973427
+logic-999-01,native_thinking,1,True,True,6,484805173,3,,False,"To determine the position of Ben, let's analyze the given constraints step by step:
+
+---
+
+### Given:
+- There are 4 people: **Ada, Ben, Cora, Dan**
+- They are arranged in positions 1 to 4, each in a unique position.
+- **Cora is immediately before Ben.**
+- **Cora occupies position 2.**
+- **Cora is somewhere before Dan.**
+
+---
+
+### Step-by-step deduction:
+
+1. **Cora is in position 2** (fixed from the second condition).
+2. Since **Cora is immediately before Ben**, Ben must be in position **3**.
+   - So, position 2 = Cora, position 3 = Ben.
+
+3. **Cora is somewhere before Dan**, and since Cora is in position 2, Dan must be in a position **after 2**.
+   - Available positions: 1, 3, 4
+   - Position 3 is already taken by Ben, so Dan cannot be in 3.
+   - Therefore, Dan must be in **position 4**.
+
+4. The only position left is **position 1**, which must be occupied by **Ada**.
+
+---
+
+### Final arrangement:
+- Position 1: **Ada**
+- Position 2: **Cora**
+- Position 3: **Ben**
+- Position 4: **Dan**
+
+---
+
+### Conclusion:
+Ben is in position **3**.
+
+---
+
+### Final Answer:
+```
+FINAL: 3
+```",1,108,896,0,3.5994576730008703
+logic-999-01,scouts_d,1,True,False,7,484805173,3,,False,"We are given the following constraints:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+Let’s use these constraints to determine the position of Ben.
+
+---
+
+### Step 1: Fix the known position
+
+- Cora is in **position 2**.
+
+---
+
+### Step 2: Cora is immediately before Ben
+
+So Ben must be in the position **immediately after** Cora, i.e., position 3.
+
+So far, we have:
+
+- Position 2: Cora  
+- Position 3: Ben
+
+---
+
+### Step 3: Cora is before Dan
+
+Since Cora is in position 2, Dan must be in a position **after** 2.
+
+So Dan can be in position 3 or 4.
+
+But position 3 is already taken by Ben. So Dan must be in **position 4**.
+
+---
+
+### Step 4: Determine the positions
+
+We now have:
+
+- Position 1: Ada (unknown)  
+- Position 2: Cora  
+- Position 3: Ben  
+- Position 4: Dan
+
+So the only person left is **Ada**, and she must be in position 1.
+
+---
+
+### Final Position of Ben
+
+Ben is in **position 3**.
+
+---
+
+### Final Answer:
+
+```
+FINAL: 3
+```",2,624,387,3,1.7322571520053316
+logic-999-01,scouts_d,2,False,True,7,484805173,3,,False,"We are given the following constraints:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+Let’s use these constraints to determine the position of Ben.
+
+---
+
+### Step 1: Fix the known position
+
+- Cora is in **position 2**.
+
+---
+
+### Step 2: Cora is immediately before Ben
+
+So Ben must be in the position **immediately after** Cora, i.e., position 3.
+
+So far, we have:
+
+- Position 2: Cora  
+- Position 3: Ben
+
+---
+
+### Step 3: Cora is before Dan
+
+Since Cora is in position 2, Dan must be in a position **after** 2.
+
+So Dan can be in position 3 or 4.
+
+But position 3 is already taken by Ben. So Dan must be in **position 4**.
+
+---
+
+### Step 4: Determine the positions
+
+We now have:
+
+- Position 1: Ada (unknown)  
+- Position 2: Cora  
+- Position 3: Ben  
+- Position 4: Dan
+
+So the only person left is **Ada**, and she must be in position 1.
+
+---
+
+### Final Position of Ben
+
+Ben is in **position 3**.
+
+---
+
+### Final Answer:
+
+```
+FINAL: 3
+```",6,2499,1024,418,4.595955041993875
+logic-999-01,sequential,1,True,False,8,484805173,3,,False,"We are given the following constraints:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+Let’s use these constraints to determine the position of Ben.
+
+---
+
+### Step 1: Fix the known position
+
+- Cora is in **position 2**.
+
+---
+
+### Step 2: Cora is immediately before Ben
+
+So Ben must be in the position **immediately after** Cora, i.e., position 3.
+
+So far, we have:
+
+- Position 2: Cora  
+- Position 3: Ben
+
+---
+
+### Step 3: Cora is before Dan
+
+Since Cora is in position 2, Dan must be in a position **after** 2.
+
+So Dan can be in position 3 or 4.
+
+But position 3 is already taken by Ben. So Dan must be in **position 4**.
+
+---
+
+### Step 4: Determine the positions
+
+We now have:
+
+- Position 1: Ada (unknown)  
+- Position 2: Cora  
+- Position 3: Ben  
+- Position 4: Dan
+
+So the only person left is **Ada**, and she must be in position 1.
+
+---
+
+### Final Position of Ben
+
+Ben is in **position 3**.
+
+---
+
+### Final Answer:
+
+```
+FINAL: 3
+```",1,114,316,0,1.3762053060054313
+logic-999-01,sequential,2,True,False,8,484805173,3,3,True,FINAL: 3,2,560,321,3,1.4729836170154158
+logic-999-01,sequential,3,True,False,8,484805173,3,3,True,FINAL: 3,3,695,326,95,1.536804420989938
+logic-999-01,sequential,4,True,False,8,484805173,3,3,True,FINAL: 3,4,830,331,229,1.561221211013617
+logic-999-01,sequential,5,True,False,8,484805173,3,3,True,"FINAL: 3
+
+**Explanation of corrections:**
+
+The original solution stated that **Ben occupies position 3**, which is correct based on the given constraints.
+
+Let's verify the constraints again:
+
+1. **Cora is immediately before Ben** → So Cora must be directly to the left of Ben.
+2. **Cora occupies position 2** → So Cora is in position 2.
+3. **Cora is somewhere before Dan** → So Dan must be in a position to the right of Cora (i.e., position 3 or 4).
+
+From constraint 2, Cora is in position 2.  
+From constraint 1, Ben must be in position 3.
+
+Now check constraint 3: Cora (position 2) is before Dan → Dan must be in position 4.
+
+So the full arrangement is:
+
+- Position 1: Ada  
+- Position 2: Cora  
+- Position 3: Ben  
+- Position 4: Dan
+
+All constraints are satisfied.
+
+**Final Answer: 3**",5,965,548,363,2.3765081420133356
+logic-999-01,sequential,6,True,False,8,484805173,3,3,True,FINAL: 3,6,1311,553,460,2.446914405998541
+logic-999-01,sequential,7,True,False,8,484805173,3,3,True,FINAL: 3,7,1446,558,594,2.5014256779977586
+logic-999-01,sequential,8,True,False,8,484805173,3,3,True,FINAL: 3,8,1581,563,728,2.5239974230062217
+logic-999-01,sequential,9,True,False,8,484805173,3,,False,"FINAL: 3
+
+**Improved Solution Explanation:**
+
+The problem states:
+
+- There are 4 people: Ada, Ben, Cora, Dan.
+- Each occupies a unique position from 1 to 4 (left to right).
+- Cora is immediately before Ben.
+- Cora is in position 2.
+- Cora is somewhere before Dan.
+
+From the given information:
+
+1. **Cora is in position 2** → So Cora is in position 2.
+2. **Cora is immediately before Ben** → So Ben must be in position 3.
+3. **Cora is before Dan** → Dan must be in position 4.
+
+Thus, the positions are:
+
+- Position 1: Ada
+- Position 2: Cora
+- Position 3: Ben
+- Position 4: Dan
+
+**Final Answer: 3** ✅",9,1716,745,862,3.1959657990082633
+logic-999-01,sequential,10,True,False,8,484805173,3,3,True,FINAL: 3,10,2028,750,959,3.2649219750019256
+logic-999-01,sequential,11,True,False,8,484805173,3,3,True,FINAL: 3,11,2163,755,1093,3.318927717016777
+logic-999-01,sequential,12,True,False,8,484805173,3,,False,"FINAL: 3
+
+**Explanation of the solution:**
+
+We are given:
+1. Cora is in position 2.
+2. Cora is immediately before Ben.
+3. Cora is somewhere before Dan.
+
+From (1) and (2), we know:
+- Cora is in position 2.
+- Ben must be in position 3 (since Cora is immediately before Ben).
+
+From (3), Cora is before Dan. Since Cora is in position 2, Dan must be in position 4.
+
+So the positions are:
+1. ?
+2. Cora
+3. Ben
+4. Dan
+
+The only person left is Ada, who must be in position 1.
+
+**Final Answer: 3** ✅",12,2298,909,1227,3.908057925000321
+logic-999-01,sequential,13,True,False,8,484805173,3,3,True,FINAL: 3,13,2582,914,1324,3.971699051995529
+logic-999-01,sequential,14,True,True,8,484805173,3,,False,"Let's analyze the problem step by step to identify possible errors and correct them.
+
+### Given:
+- There are 4 people: Ada, Ben, Cora, Dan.
+- Each occupies a different position from 1 to 4 (left to right).
+- Cora is immediately before Ben.
+- Cora occupies position 2.
+- Cora is somewhere before Dan.
+
+### Step-by-step deduction:
+
+1. **Cora is in position 2** → So, Cora = 2.
+2. **Cora is immediately before",14,2717,1024,1458,4.438002017006511
+logic-999-01,evolutionary,1,True,True,9,484805173,3,,False,"We are given the following constraints:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+Let’s use these constraints to determine the position of Ben.
+
+---
+
+### Step 1: Fix the known position
+
+- Cora is in **position 2**.
+
+---
+
+### Step 2: Cora is immediately before Ben
+
+So Ben must be in the position **immediately after** Cora, i.e., position 3.
+
+So far, we have:
+
+- Position 2: Cora  
+- Position 3: Ben
+
+---
+
+### Step 3: Cora is before Dan
+
+Since Cora is in position 2, Dan must be in a position **after** 2.
+
+So Dan can be in position 3 or 4.
+
+But position 3 is already taken by Ben. So Dan must be in **position 4**.
+
+---
+
+### Step 4: Determine the positions
+
+We now have:
+
+- Position 1: Ada (unknown)  
+- Position 2: Cora  
+- Position 3: Ben  
+- Position 4: Dan
+
+So the only person left is **Ada**, and she must be in position 1.
+
+---
+
+### Final Position of Ben
+
+Ben is in **position 3**.
+
+---
+
+### Final Answer:
+
+```
+FINAL: 3
+```",6,1775,1024,478,4.305733826011419

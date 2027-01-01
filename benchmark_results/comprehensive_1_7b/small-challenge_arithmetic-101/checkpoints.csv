@@ -1,0 +1,4634 @@
+problem_id,algorithm,generation,generation_complete,final,execution_order,llm_seed,expected,parsed,correct,answer,calls,input_tokens,output_tokens,cached_input_tokens,seconds
+arithmetic-101-01,native_thinking,1,True,True,1,186786925,7242,7242,True,FINAL: 7242,1,53,524,0,2.1356335550080985
+arithmetic-101-01,scouts_d,1,True,False,2,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",2,257,123,3,0.6378861760022119
+arithmetic-101-01,scouts_d,2,False,True,2,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",11,2257,1024,394,4.4950075240049046
+arithmetic-101-01,sequential,1,True,False,3,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",1,59,59,0,0.3298755700234324
+arithmetic-101-01,sequential,2,True,False,3,186786925,7242,7242,True,FINAL: 7242,2,193,67,3,0.3894210720027331
+arithmetic-101-01,sequential,3,True,False,3,186786925,7242,7242,True,FINAL: 7242,3,276,75,40,0.44978531601373106
+arithmetic-101-01,sequential,4,True,False,3,186786925,7242,7242,True,FINAL: 7242,4,359,83,122,0.4837521120207384
+arithmetic-101-01,sequential,5,True,False,3,186786925,7242,7242,True,FINAL: 7242,5,442,91,204,0.5170810280251317
+arithmetic-101-01,sequential,6,True,False,3,186786925,7242,7242,True,FINAL: 7242,6,525,99,286,0.5503500120248646
+arithmetic-101-01,sequential,7,True,False,3,186786925,7242,7242,True,FINAL: 7242,7,608,107,368,0.5845145510102157
+arithmetic-101-01,sequential,8,True,False,3,186786925,7242,7242,True,FINAL: 7242,8,691,115,450,0.6182667740213219
+arithmetic-101-01,sequential,9,True,False,3,186786925,7242,7242,True,FINAL: 7242,9,774,123,532,0.6524199320119806
+arithmetic-101-01,sequential,10,True,False,3,186786925,7242,7242,True,FINAL: 7242,10,857,131,614,0.6871751800063066
+arithmetic-101-01,sequential,11,True,False,3,186786925,7242,7242,True,FINAL: 7242,11,940,139,696,0.7199698880140204
+arithmetic-101-01,sequential,12,True,False,3,186786925,7242,7242,True,FINAL: 7242,12,1023,147,778,0.7534959070035256
+arithmetic-101-01,sequential,13,True,False,3,186786925,7242,7242,True,FINAL: 7242,13,1106,155,860,0.7862275930237956
+arithmetic-101-01,sequential,14,True,False,3,186786925,7242,7242,True,FINAL: 7242,14,1189,163,942,0.8199465150246397
+arithmetic-101-01,sequential,15,True,False,3,186786925,7242,7242,True,FINAL: 7242,15,1272,171,1024,0.8529801770055201
+arithmetic-101-01,sequential,16,True,True,3,186786925,7242,7242,True,FINAL: 7242,16,1355,179,1106,0.8865117860259488
+arithmetic-101-01,direct,1,True,True,4,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",1,59,59,0,0.3366449419991113
+arithmetic-101-01,beam_search,1,True,False,5,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",2,257,123,3,0.6660129920055624
+arithmetic-101-01,beam_search,2,True,False,5,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",6,1021,421,15,1.9745052180078346
+arithmetic-101-01,beam_search,3,False,True,5,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",13,2447,1024,621,4.56690141101717
+arithmetic-101-01,evolutionary,1,True,False,6,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",6,887,498,326,2.149193392979214
+arithmetic-101-01,evolutionary,2,True,False,6,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",11,1681,801,769,3.5111296139948536
+arithmetic-101-01,evolutionary,3,False,True,6,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",15,2219,1024,1303,4.4524823800020386
+arithmetic-101-01,self_consistency,1,True,False,7,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",1,59,59,0,0.33646368997870013
+arithmetic-101-01,self_consistency,2,True,False,7,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",2,118,181,58,0.7944625729869585
+arithmetic-101-01,self_consistency,3,True,False,7,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",3,177,293,116,1.2122009889862966
+arithmetic-101-01,self_consistency,4,True,False,7,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",4,236,352,174,1.4418399249843787
+arithmetic-101-01,self_consistency,5,True,False,7,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",5,295,360,232,1.4769728699757252
+arithmetic-101-01,self_consistency,6,True,False,7,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",6,354,419,290,1.6957664679794107
+arithmetic-101-01,self_consistency,7,True,False,7,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",7,413,478,348,1.913835653977003
+arithmetic-101-01,self_consistency,8,True,False,7,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",8,472,595,406,2.3511838849808555
+arithmetic-101-01,self_consistency,9,True,False,7,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",9,531,708,464,2.7881035049795173
+arithmetic-101-01,self_consistency,10,True,False,7,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",10,590,716,522,2.835983914992539
+arithmetic-101-01,self_consistency,11,True,False,7,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",11,649,829,580,3.25929200698738
+arithmetic-101-01,self_consistency,12,True,False,7,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",12,708,837,638,3.292896708997432
+arithmetic-101-01,self_consistency,13,True,False,7,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",13,767,944,696,3.683192924974719
+arithmetic-101-01,self_consistency,14,True,True,7,186786925,7242,7242,True,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",14,826,1024,754,3.9916554629744496
+arithmetic-101-01,scouts_d_2,1,True,False,8,186786925,7242,7242,True,"We are given the expression:
+
+$$
+(76 + 26) \times 71
+$$
+
+### Step 1: Perform the addition inside the parentheses
+$$
+76 + 26 = 102
+$$
+
+### Step 2: Multiply the result by 71
+$$
+102 \times 71
+$$
+
+### Step 3: Perform the multiplication
+We can compute this using the distributive property:
+
+$$
+102 \times 71 = 102 \times (70 + 1) = (102 \times 70) + (102 \times 1)
+$$
+
+$$
+= 7140 + 102 = 7242
+$$
+
+### Step 4: Verify the result
+We can verify by direct computation:
+
+$$
+102 \times 71 = 7242
+$$
+
+### Final Answer:
+$$
+\boxed{7242}
+$$
+
+FINAL: 7242",3,690,509,6,2.12679078700603
+arithmetic-101-01,scouts_d_2,2,False,True,8,186786925,7242,7242,True,"We are given the expression:
+
+$$
+(76 + 26) \times 71
+$$
+
+### Step 1: Perform the addition inside the parentheses
+$$
+76 + 26 = 102
+$$
+
+### Step 2: Multiply the result by 71
+$$
+102 \times 71
+$$
+
+### Step 3: Perform the multiplication
+We can compute this using the distributive property:
+
+$$
+102 \times 71 = 102 \times (70 + 1) = (102 \times 70) + (102 \times 1)
+$$
+
+$$
+= 7140 + 102 = 7242
+$$
+
+### Step 4: Verify the result
+We can verify by direct computation:
+
+$$
+102 \times 71 = 7242
+$$
+
+### Final Answer:
+$$
+\boxed{7242}
+$$
+
+FINAL: 7242",6,1325,1024,15,4.2590796959993895
+arithmetic-101-01,scouts_d_3,1,True,False,9,186786925,7242,7242,True,"We are given the problem:  
+**Calculate (76 + 26) * 71 exactly.**
+
+### Step 1: Perform the addition inside the parentheses  
+$$
+76 + 26 = 102
+$$
+
+### Step 2: Multiply the result by 71  
+$$
+102 \times 71
+$$
+
+We can compute this directly:
+
+$$
+102 \times 71 = (100 + 2) \times 71 = 100 \times 71 + 2 \times 71 = 7100 + 142 = 7242
+$$
+
+### Step 3: Verify the calculation using another method (direct multiplication)
+
+$$
+102 \times 71 = 7242
+$$
+
+### Step 4: Confirm the result is exact  
+The result is an exact integer.
+
+### Final Answer:
+$$
+\boxed{7242}
+$$  
+FINAL: 7242",4,888,735,9,3.0564589890127536
+arithmetic-101-01,scouts_d_3,2,False,True,9,186786925,7242,7242,True,"We are given the problem:  
+**Calculate (76 + 26) * 71 exactly.**
+
+### Step 1: Perform the addition inside the parentheses  
+$$
+76 + 26 = 102
+$$
+
+### Step 2: Multiply the result by 71  
+$$
+102 \times 71
+$$
+
+We can compute this directly:
+
+$$
+102 \times 71 = (100 + 2) \times 71 = 100 \times 71 + 2 \times 71 = 7100 + 142 = 7242
+$$
+
+### Step 3: Verify the calculation using another method (direct multiplication)
+
+$$
+102 \times 71 = 7242
+$$
+
+### Step 4: Confirm the result is exact  
+The result is an exact integer.
+
+### Final Answer:
+$$
+\boxed{7242}
+$$  
+FINAL: 7242",7,1545,1024,18,4.30674418102717
+arithmetic-101-02,self_consistency,1,True,False,1,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,1,58,30,0,0.23051573199336417
+arithmetic-101-02,self_consistency,2,True,False,1,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,2,116,60,57,0.3523198860057164
+arithmetic-101-02,self_consistency,3,True,False,1,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,3,174,90,114,0.4719633380009327
+arithmetic-101-02,self_consistency,4,True,False,1,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,4,232,120,171,0.5863969319907483
+arithmetic-101-02,self_consistency,5,True,False,1,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,5,290,150,228,0.703644177003298
+arithmetic-101-02,self_consistency,6,True,False,1,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,6,348,180,285,0.8188966730085667
+arithmetic-101-02,self_consistency,7,True,False,1,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,7,406,210,342,0.9316266610112507
+arithmetic-101-02,self_consistency,8,True,False,1,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,8,464,240,399,1.0437887090083677
+arithmetic-101-02,self_consistency,9,True,False,1,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,9,522,270,456,1.155595510994317
+arithmetic-101-02,self_consistency,10,True,False,1,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,10,580,300,513,1.2676157369860448
+arithmetic-101-02,self_consistency,11,True,False,1,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,11,638,330,570,1.3813106779998634
+arithmetic-101-02,self_consistency,12,True,False,1,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,12,696,360,627,1.4937763400084805
+arithmetic-101-02,self_consistency,13,True,False,1,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,13,754,390,684,1.6042599730135407
+arithmetic-101-02,self_consistency,14,True,False,1,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,14,812,420,741,1.7181252370064612
+arithmetic-101-02,self_consistency,15,True,False,1,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,15,870,450,798,1.8340841720055323
+arithmetic-101-02,self_consistency,16,True,True,1,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,16,928,480,855,1.9545943349949084
+arithmetic-101-02,native_thinking,1,True,True,2,2007383800,-1828,-1828,True,FINAL: -1828,1,52,473,0,1.8898787969956174
+arithmetic-101-02,evolutionary,1,True,False,3,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,6,678,385,343,1.726567862991942
+arithmetic-101-02,evolutionary,2,True,False,3,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,11,1322,669,798,2.9678843040019274
+arithmetic-101-02,evolutionary,3,True,True,3,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,16,1966,953,1437,4.179617485002382
+arithmetic-101-02,beam_search,1,True,False,4,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,2,226,131,3,0.6660372089827433
+arithmetic-101-02,beam_search,2,True,False,4,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,6,915,454,15,2.1020218140038196
+arithmetic-101-02,beam_search,3,False,True,4,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,14,2338,1024,610,4.558513046998996
+arithmetic-101-02,sequential,1,True,False,5,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,1,58,30,0,0.23538587300572544
+arithmetic-101-02,sequential,2,True,False,5,2007383800,-1828,-1828,True,FINAL: -1828,2,162,38,3,0.2982104859838728
+arithmetic-101-02,sequential,3,True,False,5,2007383800,-1828,-1828,True,FINAL: -1828,3,244,46,41,0.35081660698051564
+arithmetic-101-02,sequential,4,True,False,5,2007383800,-1828,-1828,True,FINAL: -1828,4,326,54,122,0.38709347500116564
+arithmetic-101-02,sequential,5,True,False,5,2007383800,-1828,-1828,True,FINAL: -1828,5,408,62,203,0.4227411839819979
+arithmetic-101-02,sequential,6,True,False,5,2007383800,-1828,-1828,True,FINAL: -1828,6,490,70,284,0.457761883008061
+arithmetic-101-02,sequential,7,True,False,5,2007383800,-1828,-1828,True,FINAL: -1828,7,572,78,365,0.4946282710006926
+arithmetic-101-02,sequential,8,True,False,5,2007383800,-1828,-1828,True,FINAL: -1828,8,654,86,446,0.5301324180036318
+arithmetic-101-02,sequential,9,True,False,5,2007383800,-1828,-1828,True,FINAL: -1828,9,736,94,527,0.5671145560045261
+arithmetic-101-02,sequential,10,True,False,5,2007383800,-1828,-1828,True,FINAL: -1828,10,818,102,608,0.6025366719986778
+arithmetic-101-02,sequential,11,True,False,5,2007383800,-1828,-1828,True,FINAL: -1828,11,900,110,689,0.6370611040038057
+arithmetic-101-02,sequential,12,True,False,5,2007383800,-1828,-1828,True,FINAL: -1828,12,982,118,770,0.6720594030048233
+arithmetic-101-02,sequential,13,True,False,5,2007383800,-1828,-1828,True,FINAL: -1828,13,1064,126,851,0.7078361639869399
+arithmetic-101-02,sequential,14,True,False,5,2007383800,-1828,-1828,True,FINAL: -1828,14,1146,134,932,0.7437313160044141
+arithmetic-101-02,sequential,15,True,False,5,2007383800,-1828,-1828,True,FINAL: -1828,15,1228,142,1013,0.7794661060033832
+arithmetic-101-02,sequential,16,True,True,5,2007383800,-1828,-1828,True,FINAL: -1828,16,1310,150,1094,0.8133349480049219
+arithmetic-101-02,direct,1,True,True,6,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,1,58,30,0,0.22921461498481221
+arithmetic-101-02,scouts_d_3,1,True,False,7,2007383800,-1828,-1828,True,"We are asked to calculate:  
+**86 - 66 * 29** exactly.
+
+### Step 1: Apply the order of operations (PEMDAS/BODMAS)
+We must perform multiplication before subtraction.
+
+So, we compute:
+$$
+66 \times 29
+$$
+
+### Step 2: Perform the multiplication
+$$
+66 \times 29 = 1914
+$$
+
+### Step 3: Subtract the result from 86
+$$
+86 - 1914 = -1828
+$$
+
+### Step 4: Verify the calculation
+We can double-check the multiplication:
+$$
+66 \times 29 = 1914 \quad \text{(correct)}
+$$
+$$
+86 - 1914 = -1828 \quad \text{(correct)}
+$$
+
+### Final Answer:
+$$
+\boxed{-1828}
+$$
+
+FINAL: -1828",5,1100,951,190,3.9611100369947962
+arithmetic-101-02,scouts_d_3,2,False,True,7,2007383800,-1828,-1828,True,"We are asked to calculate:  
+**86 - 66 * 29** exactly.
+
+### Step 1: Apply the order of operations (PEMDAS/BODMAS)
+We must perform multiplication before subtraction.
+
+So, we compute:
+$$
+66 \times 29
+$$
+
+### Step 2: Perform the multiplication
+$$
+66 \times 29 = 1914
+$$
+
+### Step 3: Subtract the result from 86
+$$
+86 - 1914 = -1828
+$$
+
+### Step 4: Verify the calculation
+We can double-check the multiplication:
+$$
+66 \times 29 = 1914 \quad \text{(correct)}
+$$
+$$
+86 - 1914 = -1828 \quad \text{(correct)}
+$$
+
+### Final Answer:
+$$
+\boxed{-1828}
+$$
+
+FINAL: -1828",6,1262,1024,193,4.281393439014209
+arithmetic-101-02,scouts_d_2,1,True,False,8,2007383800,-1828,-1828,True,"We are asked to calculate $ 86 - 66 \times 29 $ exactly.
+
+### Step 1: Apply the order of operations (PEMDAS/BODMAS)
+We must perform the multiplication before the subtraction.
+
+$$
+66 \times 29 = 1884
+$$
+
+Now, subtract this from 86:
+
+$$
+86 - 1884 = -1800
+$$
+
+### Step 2: Verify the calculation
+We can double-check by computing $ 66 \times 29 $ again:
+
+$$
+66 \times 29 = (60 + 6) \times 29 = 60 \times 29 + 6 \times 29 = 1740 + 174 = 1914
+$$
+
+Wait, there seems to be a discrepancy. Let's recalculate:
+
+$$
+66 \times 29 = (60 + 6) \times 29 = 60 \times 29 + 6 \times 29 = 1740 + 174 = 1914
+$$
+
+So the correct value of $ 66 \times 29 $ is **1914**, not 1884. Therefore, the correct result is:
+
+$$
+86 - 1914 = -1828
+$$
+
+### Step 3: Final Answer
+$$
+\boxed{-1828}
+$$
+
+FINAL: -1828",3,818,617,6,2.629064876004122
+arithmetic-101-02,scouts_d_2,2,False,True,8,2007383800,-1828,-1828,True,"We are asked to calculate $ 86 - 66 \times 29 $ exactly.
+
+### Step 1: Apply the order of operations (PEMDAS/BODMAS)
+We must perform the multiplication before the subtraction.
+
+$$
+66 \times 29 = 1884
+$$
+
+Now, subtract this from 86:
+
+$$
+86 - 1884 = -1800
+$$
+
+### Step 2: Verify the calculation
+We can double-check by computing $ 66 \times 29 $ again:
+
+$$
+66 \times 29 = (60 + 6) \times 29 = 60 \times 29 + 6 \times 29 = 1740 + 174 = 1914
+$$
+
+Wait, there seems to be a discrepancy. Let's recalculate:
+
+$$
+66 \times 29 = (60 + 6) \times 29 = 60 \times 29 + 6 \times 29 = 1740 + 174 = 1914
+$$
+
+So the correct value of $ 66 \times 29 $ is **1914**, not 1884. Therefore, the correct result is:
+
+$$
+86 - 1914 = -1828
+$$
+
+### Step 3: Final Answer
+$$
+\boxed{-1828}
+$$
+
+FINAL: -1828",6,1425,1024,15,4.334879749978427
+arithmetic-101-02,scouts_d,1,True,False,9,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,2,226,131,3,0.6585381210024934
+arithmetic-101-02,scouts_d,2,False,True,9,2007383800,-1828,-1828,True,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,13,2179,1024,280,4.544771731016226
+arithmetic-101-03,evolutionary,1,True,False,1,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",6,730,292,244,1.4169856869848445
+arithmetic-101-03,evolutionary,2,True,False,1,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",11,1537,499,687,2.3796801359858364
+arithmetic-101-03,evolutionary,3,True,True,1,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",16,2405,723,1403,3.370033938990673
+arithmetic-101-03,scouts_d_3,1,True,False,2,1744592404,4466,4466,True,"We are given the problem:  
+**Calculate (64 + 90) * 29 exactly.**
+
+### Step 1: Perform the addition inside the parentheses  
+$$
+64 + 90 = 154
+$$
+
+### Step 2: Multiply the result by 29  
+$$
+154 \times 29
+$$
+
+### Step 3: Perform the multiplication  
+We can break this down for clarity:
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1
+$$
+$$
+= 4620 - 154 = 4466
+$$
+
+### Step 4: Verify the result  
+$$
+154 \times 29 = 4466
+$$
+
+### Final Answer:
+$$
+\boxed{4466}
+$$  
+FINAL: 4466",4,861,719,9,3.005255024996586
+arithmetic-101-03,scouts_d_3,2,False,True,2,1744592404,4466,4466,True,"We are given the problem:  
+**Calculate (64 + 90) * 29 exactly.**
+
+### Step 1: Perform the addition inside the parentheses  
+$$
+64 + 90 = 154
+$$
+
+### Step 2: Multiply the result by 29  
+$$
+154 \times 29
+$$
+
+### Step 3: Perform the multiplication  
+We can break this down for clarity:
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1
+$$
+$$
+= 4620 - 154 = 4466
+$$
+
+### Step 4: Verify the result  
+$$
+154 \times 29 = 4466
+$$
+
+### Final Answer:
+$$
+\boxed{4466}
+$$  
+FINAL: 4466",6,1400,1024,15,4.286080849007703
+arithmetic-101-03,direct,1,True,True,3,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",1,59,120,0,0.5550350649864413
+arithmetic-101-03,beam_search,1,True,False,4,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",2,318,154,3,0.7349350309814326
+arithmetic-101-03,beam_search,2,True,False,4,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",6,1297,571,120,2.5468725029786583
+arithmetic-101-03,beam_search,3,False,True,4,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",10,2322,1024,633,4.456935035996139
+arithmetic-101-03,self_consistency,1,True,False,5,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",1,59,120,0,0.5482566680002492
+arithmetic-101-03,self_consistency,2,True,False,5,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",2,118,128,58,0.5936972720082849
+arithmetic-101-03,self_consistency,3,True,False,5,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",3,177,136,116,0.6297329099907074
+arithmetic-101-03,self_consistency,4,True,False,5,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",4,236,271,174,1.128391231992282
+arithmetic-101-03,self_consistency,5,True,False,5,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",5,295,340,232,1.4100586609856691
+arithmetic-101-03,self_consistency,6,True,False,5,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",6,354,409,290,1.6932689329842106
+arithmetic-101-03,self_consistency,7,True,False,5,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",7,413,478,348,1.9577640850038733
+arithmetic-101-03,self_consistency,8,True,False,5,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",8,472,486,406,1.9932016539969482
+arithmetic-101-03,self_consistency,9,True,False,5,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",9,531,494,464,2.0279472430120222
+arithmetic-101-03,self_consistency,10,True,False,5,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",10,590,563,522,2.2883000639849342
+arithmetic-101-03,self_consistency,11,True,False,5,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",11,649,571,580,2.3232393960061017
+arithmetic-101-03,self_consistency,12,True,False,5,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",12,708,640,638,2.5806945039948914
+arithmetic-101-03,self_consistency,13,True,False,5,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",13,767,709,696,2.842469005001476
+arithmetic-101-03,self_consistency,14,True,False,5,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",14,826,717,754,2.8779742149927188
+arithmetic-101-03,self_consistency,15,True,False,5,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",15,885,725,812,2.91320697098854
+arithmetic-101-03,self_consistency,16,True,True,5,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",16,944,733,870,2.9486127299896907
+arithmetic-101-03,scouts_d,1,True,False,6,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",2,318,154,3,0.742279141995823
+arithmetic-101-03,scouts_d,2,False,True,6,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",9,2128,1024,480,4.472981183993397
+arithmetic-101-03,native_thinking,1,True,True,7,1744592404,4466,4466,True,FINAL: 4466,1,53,765,0,3.0297413200023584
+arithmetic-101-03,sequential,1,True,False,8,1744592404,4466,4466,True,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",1,59,120,0,0.5714489720121492
+arithmetic-101-03,sequential,2,True,False,8,1744592404,4466,4466,True,FINAL: 4466,2,254,128,3,0.638177432003431
+arithmetic-101-03,sequential,3,True,False,8,1744592404,4466,4466,True,FINAL: 4466,3,337,136,40,0.7055386599968188
+arithmetic-101-03,sequential,4,True,False,8,1744592404,4466,4466,True,FINAL: 4466,4,420,144,122,0.7428389410197269
+arithmetic-101-03,sequential,5,True,False,8,1744592404,4466,4466,True,FINAL: 4466,5,503,152,204,0.7799675200076308
+arithmetic-101-03,sequential,6,True,False,8,1744592404,4466,4466,True,FINAL: 4466,6,586,160,286,0.8174484230112284
+arithmetic-101-03,sequential,7,True,False,8,1744592404,4466,4466,True,FINAL: 4466,7,669,168,368,0.8541476649988908
+arithmetic-101-03,sequential,8,True,False,8,1744592404,4466,4466,True,FINAL: 4466,8,752,176,450,0.8914883960096631
+arithmetic-101-03,sequential,9,True,False,8,1744592404,4466,4466,True,FINAL: 4466,9,835,184,532,0.9286026240151841
+arithmetic-101-03,sequential,10,True,False,8,1744592404,4466,4466,True,FINAL: 4466,10,918,192,614,0.9660170160059351
+arithmetic-101-03,sequential,11,True,False,8,1744592404,4466,4466,True,FINAL: 4466,11,1001,200,696,1.0030961930169724
+arithmetic-101-03,sequential,12,True,False,8,1744592404,4466,4466,True,FINAL: 4466,12,1084,208,778,1.0397520450060256
+arithmetic-101-03,sequential,13,True,False,8,1744592404,4466,4466,True,FINAL: 4466,13,1167,216,860,1.076767351012677
+arithmetic-101-03,sequential,14,True,False,8,1744592404,4466,4466,True,FINAL: 4466,14,1250,224,942,1.1135325740033295
+arithmetic-101-03,sequential,15,True,False,8,1744592404,4466,4466,True,FINAL: 4466,15,1333,232,1024,1.150961666018702
+arithmetic-101-03,sequential,16,True,True,8,1744592404,4466,4466,True,FINAL: 4466,16,1416,240,1106,1.1877259790198877
+arithmetic-101-03,scouts_d_2,1,True,False,9,1744592404,4466,4466,True,"We are asked to calculate $(64 + 90) \times 29$ exactly.
+
+### Step 1: Perform the addition
+$$
+64 + 90 = 154
+$$
+
+### Step 2: Multiply the result by 29
+$$
+154 \times 29
+$$
+
+We can break this multiplication into simpler parts:
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1
+$$
+
+Calculate each term:
+$$
+154 \times 30 = 4620
+$$
+$$
+154 \times 1 = 154
+$$
+
+Subtract:
+$$
+4620 - 154 = 4466
+$$
+
+### Step 3: Verify the calculation
+We can also directly compute:
+$$
+154 \times 29 = 4466
+$$
+
+### Final Answer:
+$$
+\boxed{4466}
+$$
+
+FINAL: 4466",3,700,559,6,2.4526447039970662
+arithmetic-101-03,scouts_d_2,2,False,True,9,1744592404,4466,4466,True,"We are asked to calculate $(64 + 90) \times 29$ exactly.
+
+### Step 1: Perform the addition
+$$
+64 + 90 = 154
+$$
+
+### Step 2: Multiply the result by 29
+$$
+154 \times 29
+$$
+
+We can break this multiplication into simpler parts:
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1
+$$
+
+Calculate each term:
+$$
+154 \times 30 = 4620
+$$
+$$
+154 \times 1 = 154
+$$
+
+Subtract:
+$$
+4620 - 154 = 4466
+$$
+
+### Step 3: Verify the calculation
+We can also directly compute:
+$$
+154 \times 29 = 4466
+$$
+
+### Final Answer:
+$$
+\boxed{4466}
+$$
+
+FINAL: 4466",6,1379,1024,15,4.383370620023925
+arithmetic-101-04,scouts_d_2,1,True,False,1,1574854900,-538,-538,True,"We are given the problem:  
+**Calculate 34 - 26 * 22 exactly.**
+
+### Step 1: Apply the Order of Operations (PEMDAS/BODMAS)
+
+We must perform multiplication before subtraction.
+
+$$
+34 - (26 \times 22)
+$$
+
+### Step 2: Perform the Multiplication
+
+$$
+26 \times 22 = 572
+$$
+
+### Step 3: Perform the Subtraction
+
+$$
+34 - 572 = -538
+$$
+
+### Step 4: Verify the Calculation
+
+We can check the multiplication again:
+
+$$
+26 \times 22 = (20 + 6) \times 22 = 20 \times 22 + 6 \times 22 = 440 + 132 = 572
+$$
+
+So the multiplication is correct.
+
+Now, subtract:
+
+$$
+34 - 572 = -538
+$$
+
+### Step 5: Ensure the Result is an Exact Integer
+
+The result is an exact integer:  
+$$
+\boxed{-538}
+$$
+
+### Final Answer:
+
+FINAL: -538",3,743,538,6,2.3172924060199875
+arithmetic-101-04,scouts_d_2,2,False,True,1,1574854900,-538,-538,True,"We are given the problem:  
+**Calculate 34 - 26 * 22 exactly.**
+
+### Step 1: Apply the Order of Operations (PEMDAS/BODMAS)
+
+We must perform multiplication before subtraction.
+
+$$
+34 - (26 \times 22)
+$$
+
+### Step 2: Perform the Multiplication
+
+$$
+26 \times 22 = 572
+$$
+
+### Step 3: Perform the Subtraction
+
+$$
+34 - 572 = -538
+$$
+
+### Step 4: Verify the Calculation
+
+We can check the multiplication again:
+
+$$
+26 \times 22 = (20 + 6) \times 22 = 20 \times 22 + 6 \times 22 = 440 + 132 = 572
+$$
+
+So the multiplication is correct.
+
+Now, subtract:
+
+$$
+34 - 572 = -538
+$$
+
+### Step 5: Ensure the Result is an Exact Integer
+
+The result is an exact integer:  
+$$
+\boxed{-538}
+$$
+
+### Final Answer:
+
+FINAL: -538",6,1459,1024,15,4.341786672011949
+arithmetic-101-04,native_thinking,1,True,True,2,1574854900,-538,-538,True,FINAL: -538,1,52,379,0,1.5558159860083833
+arithmetic-101-04,beam_search,1,True,False,3,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,2,224,95,3,0.5221544369996991
+arithmetic-101-04,beam_search,2,True,False,3,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,6,910,377,71,1.7814288729859982
+arithmetic-101-04,beam_search,3,False,True,3,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,15,2545,1024,740,4.560499960993184
+arithmetic-101-04,evolutionary,1,True,False,4,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,6,672,286,341,1.3261706310149748
+arithmetic-101-04,evolutionary,2,True,False,4,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,11,1330,543,896,2.4047878269921057
+arithmetic-101-04,evolutionary,3,True,True,4,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,16,1988,800,1549,3.505781386018498
+arithmetic-101-04,scouts_d,1,True,False,5,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,2,224,95,3,0.5098280379897915
+arithmetic-101-04,scouts_d,2,False,True,5,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,13,2230,1024,269,4.550221999990754
+arithmetic-101-04,sequential,1,True,False,6,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,1,58,28,0,0.2210959210060537
+arithmetic-101-04,sequential,2,True,False,6,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,2,160,56,3,0.3600685010023881
+arithmetic-101-04,sequential,3,True,False,6,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,3,262,84,104,0.4698800260084681
+arithmetic-101-04,sequential,4,True,False,6,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,4,364,112,205,0.580328719021054
+arithmetic-101-04,sequential,5,True,False,6,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,5,466,140,306,0.6894894739962183
+arithmetic-101-04,sequential,6,True,False,6,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,6,568,168,407,0.7975504140194971
+arithmetic-101-04,sequential,7,True,False,6,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,7,670,196,508,0.9051848980016075
+arithmetic-101-04,sequential,8,True,False,6,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,8,772,224,609,1.0139610379992519
+arithmetic-101-04,sequential,9,True,False,6,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,9,874,252,710,1.1262611370184459
+arithmetic-101-04,sequential,10,True,False,6,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,10,976,280,811,1.2358478179958183
+arithmetic-101-04,sequential,11,True,False,6,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,11,1078,308,912,1.3470540010021068
+arithmetic-101-04,sequential,12,True,False,6,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,12,1180,336,1013,1.4544183010002598
+arithmetic-101-04,sequential,13,True,False,6,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,13,1282,364,1114,1.565173078008229
+arithmetic-101-04,sequential,14,True,False,6,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,14,1384,392,1215,1.67551982801524
+arithmetic-101-04,sequential,15,True,False,6,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,15,1486,420,1316,1.7822928790119477
+arithmetic-101-04,sequential,16,True,True,6,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,16,1588,448,1417,1.887734812014969
+arithmetic-101-04,scouts_d_3,1,True,False,7,1574854900,-538,-538,True,"We are given the problem:  
+**Calculate 34 - 26 * 22 exactly.**
+
+### Step 1: Understand the problem
+We need to compute the expression:  
+**34 - (26 × 22)**  
+This involves multiplication and subtraction.
+
+### Step 2: Apply the order of operations (PEMDAS)
+We must perform the multiplication **before** the subtraction, as multiplication has higher precedence than addition or subtraction.
+
+### Step 3: Perform the multiplication
+26 × 22  
+We can compute this as:  
+26 × 22 = (20 + 6) × 22 = 20×22 + 6×22 = 440 + 132 = **572**
+
+### Step 4: Perform the subtraction
+34 - 572 = **-538**
+
+### Step 5: Verify the result
+- The multiplication was done correctly: 26 × 22 = 572  
+- The subtraction was performed correctly: 34 - 572 = -538  
+- The result is an exact integer.
+
+### Final Answer:
+FINAL: -538",5,1144,872,190,3.6279845649842173
+arithmetic-101-04,scouts_d_3,2,False,True,7,1574854900,-538,-538,True,"We are given the problem:  
+**Calculate 34 - 26 * 22 exactly.**
+
+### Step 1: Understand the problem
+We need to compute the expression:  
+**34 - (26 × 22)**  
+This involves multiplication and subtraction.
+
+### Step 2: Apply the order of operations (PEMDAS)
+We must perform the multiplication **before** the subtraction, as multiplication has higher precedence than addition or subtraction.
+
+### Step 3: Perform the multiplication
+26 × 22  
+We can compute this as:  
+26 × 22 = (20 + 6) × 22 = 20×22 + 6×22 = 440 + 132 = **572**
+
+### Step 4: Perform the subtraction
+34 - 572 = **-538**
+
+### Step 5: Verify the result
+- The multiplication was done correctly: 26 × 22 = 572  
+- The subtraction was performed correctly: 34 - 572 = -538  
+- The result is an exact integer.
+
+### Final Answer:
+FINAL: -538",6,1304,1024,193,4.248085764993448
+arithmetic-101-04,direct,1,True,True,8,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,1,58,28,0,0.21650570799829438
+arithmetic-101-04,self_consistency,1,True,False,9,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,1,58,28,0,0.21741571600432508
+arithmetic-101-04,self_consistency,2,True,False,9,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,2,116,56,57,0.3263043870101683
+arithmetic-101-04,self_consistency,3,True,False,9,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,3,174,84,114,0.43716815501102246
+arithmetic-101-04,self_consistency,4,True,False,9,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,4,232,112,171,0.5497334669926204
+arithmetic-101-04,self_consistency,5,True,False,9,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,5,290,140,228,0.6593813179933932
+arithmetic-101-04,self_consistency,6,True,False,9,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,6,348,168,285,0.7712342690210789
+arithmetic-101-04,self_consistency,7,True,False,9,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,7,406,196,342,0.8825546830194071
+arithmetic-101-04,self_consistency,8,True,False,9,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,8,464,224,399,0.9947543480084278
+arithmetic-101-04,self_consistency,9,True,False,9,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,9,522,252,456,1.1050843080156483
+arithmetic-101-04,self_consistency,10,True,False,9,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,10,580,280,513,1.2172335630166344
+arithmetic-101-04,self_consistency,11,True,False,9,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,11,638,308,570,1.328778349008644
+arithmetic-101-04,self_consistency,12,True,False,9,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,12,696,336,627,1.4379600429965649
+arithmetic-101-04,self_consistency,13,True,False,9,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,13,754,364,684,1.5489898230007384
+arithmetic-101-04,self_consistency,14,True,False,9,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,14,812,392,741,1.6554281589924358
+arithmetic-101-04,self_consistency,15,True,False,9,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,15,870,420,798,1.7642486169934273
+arithmetic-101-04,self_consistency,16,True,True,9,1574854900,-538,-538,True,FINAL: 34 - 26 * 22 = 34 - 572 = -538,16,928,448,855,1.8694267650134861
+arithmetic-101-05,beam_search,1,True,False,1,478597058,-1548,-186,False,Final: -186,2,205,38,3,0.3225144539901521
+arithmetic-101-05,beam_search,2,True,False,1,478597058,-1548,-186,False,Final: -186,6,831,320,72,1.5579095339926425
+arithmetic-101-05,beam_search,3,False,True,1,478597058,-1548,-186,False,Final: -186,16,2564,979,532,4.483892768010264
+arithmetic-101-05,self_consistency,1,True,False,2,478597058,-1548,-186,False,Final: -186,1,59,7,0,0.14519477798603475
+arithmetic-101-05,self_consistency,2,True,False,2,478597058,-1548,-186,False,Final: -186,2,118,15,58,0.178897509991657
+arithmetic-101-05,self_consistency,3,True,False,2,478597058,-1548,-186,False,Final: -186,3,177,23,116,0.2144219870097004
+arithmetic-101-05,self_consistency,4,True,False,2,478597058,-1548,-186,False,Final: -186,4,236,59,174,0.3503378079913091
+arithmetic-101-05,self_consistency,5,True,False,2,478597058,-1548,-186,False,Final: -186,5,295,66,232,0.3806155929923989
+arithmetic-101-05,self_consistency,6,True,False,2,478597058,-1548,-120,False,Final: -120,6,354,73,290,0.4099137639859691
+arithmetic-101-05,self_consistency,7,True,False,2,478597058,-1548,-1548,True,"(26 - 62) * 43 = (-36) * 43 = -1548
+
+FINAL: -1548",7,413,109,348,0.5467089570011012
+arithmetic-101-05,self_consistency,8,True,False,2,478597058,-1548,-120,False,Final: -120,8,472,116,406,0.5765569659997709
+arithmetic-101-05,self_consistency,9,True,False,2,478597058,-1548,-120,False,Final: -120,9,531,124,464,0.610337977996096
+arithmetic-101-05,self_consistency,10,True,False,2,478597058,-1548,-120,False,Final: -120,10,590,131,522,0.6415689160057809
+arithmetic-101-05,self_consistency,11,True,False,2,478597058,-1548,-120,False,Final: -120,11,649,167,580,0.7843113199924119
+arithmetic-101-05,self_consistency,12,True,False,2,478597058,-1548,-120,False,Final: -120,12,708,175,638,0.8205666159919929
+arithmetic-101-05,self_consistency,13,True,False,2,478597058,-1548,-120,False,Final: -120,13,767,183,696,0.8550852889893577
+arithmetic-101-05,self_consistency,14,True,False,2,478597058,-1548,-120,False,Final: -120,14,826,191,754,0.8887616299907677
+arithmetic-101-05,self_consistency,15,True,False,2,478597058,-1548,-1548,True,"(26 - 62) * 43 = (-36) * 43 = -1548
+
+FINAL: -1548",15,885,227,812,1.0327722110087052
+arithmetic-101-05,self_consistency,16,True,True,2,478597058,-1548,-120,False,Final: -120,16,944,234,870,1.0634425609896425
+arithmetic-101-05,scouts_d_2,1,True,False,3,478597058,-1548,-1548,True,"We are asked to calculate $(26 - 62) \times 43$ exactly.
+
+### Step-by-step calculation:
+
+1. Compute the difference inside the parentheses:
+   $$
+   26 - 62 = -36
+   $$
+
+2. Multiply the result by 43:
+   $$
+   -36 \times 43
+   $$
+
+3. Perform the multiplication:
+   $$
+   -36 \times 43 = -1548
+   $$
+
+### Final Answer:
+FINAL: -1548",3,570,367,6,1.626634707004996
+arithmetic-101-05,scouts_d_2,2,False,True,3,478597058,-1548,-1548,True,"We are asked to calculate $(26 - 62) \times 43$ exactly.
+
+### Step-by-step calculation:
+
+1. Compute the difference inside the parentheses:
+   $$
+   26 - 62 = -36
+   $$
+
+2. Multiply the result by 43:
+   $$
+   -36 \times 43
+   $$
+
+3. Perform the multiplication:
+   $$
+   -36 \times 43 = -1548
+   $$
+
+### Final Answer:
+FINAL: -1548",8,1706,1024,226,4.367975956003647
+arithmetic-101-05,sequential,1,True,False,4,478597058,-1548,-186,False,Final: -186,1,59,7,0,0.13842171500436962
+arithmetic-101-05,sequential,2,True,False,4,478597058,-1548,-186,False,Final: -186,2,141,14,3,0.19439056699047796
+arithmetic-101-05,sequential,3,True,False,4,478597058,-1548,-186,False,Final: -186,3,223,21,84,0.22491000199806876
+arithmetic-101-05,sequential,4,True,False,4,478597058,-1548,-186,False,Final: -186,4,305,28,165,0.2564262709929608
+arithmetic-101-05,sequential,5,True,False,4,478597058,-1548,-186,False,Final: -186,5,387,35,246,0.287144680012716
+arithmetic-101-05,sequential,6,True,False,4,478597058,-1548,-186,False,Final: -186,6,469,42,327,0.31679102301131934
+arithmetic-101-05,sequential,7,True,False,4,478597058,-1548,-186,False,Final: -186,7,551,49,408,0.3481540599896107
+arithmetic-101-05,sequential,8,True,False,4,478597058,-1548,-186,False,Final: -186,8,633,56,489,0.3784012919932138
+arithmetic-101-05,sequential,9,True,False,4,478597058,-1548,-186,False,Final: -186,9,715,63,570,0.4077215910074301
+arithmetic-101-05,sequential,10,True,False,4,478597058,-1548,-186,False,Final: -186,10,797,70,651,0.4365038530086167
+arithmetic-101-05,sequential,11,True,False,4,478597058,-1548,-186,False,Final: -186,11,879,77,732,0.4658275120018516
+arithmetic-101-05,sequential,12,True,False,4,478597058,-1548,-186,False,Final: -186,12,961,84,813,0.4956356080074329
+arithmetic-101-05,sequential,13,True,False,4,478597058,-1548,-186,False,Final: -186,13,1043,91,894,0.5266433499928098
+arithmetic-101-05,sequential,14,True,False,4,478597058,-1548,-186,False,Final: -186,14,1125,98,975,0.5576144520018715
+arithmetic-101-05,sequential,15,True,False,4,478597058,-1548,-186,False,Final: -186,15,1207,105,1056,0.5885246020043269
+arithmetic-101-05,sequential,16,True,True,4,478597058,-1548,-186,False,Final: -186,16,1289,112,1137,0.6194993139943108
+arithmetic-101-05,evolutionary,1,True,False,5,478597058,-1548,-186,False,Final: -186,6,617,183,247,0.971617157018045
+arithmetic-101-05,evolutionary,2,True,False,5,478597058,-1548,-186,False,Final: -186,11,1196,367,579,1.8254172660235781
+arithmetic-101-05,evolutionary,3,True,True,5,478597058,-1548,-186,False,Final: -186,16,1776,526,1072,2.5539244490209967
+arithmetic-101-05,scouts_d_3,1,True,False,6,478597058,-1548,-1548,True,"We are given the expression:
+
+$$
+(26 - 62) \times 43
+$$
+
+### Step 1: Perform the subtraction inside the parentheses
+$$
+26 - 62 = -36
+$$
+
+### Step 2: Multiply the result by 43
+$$
+-36 \times 43
+$$
+
+### Step 3: Perform the multiplication
+$$
+-36 \times 43 = -1548
+$$
+
+### Final Answer:
+$$
+\boxed{-1548}
+$$
+
+FINAL: -1548",5,998,754,191,3.165694652008824
+arithmetic-101-05,scouts_d_3,2,False,True,6,478597058,-1548,-1548,True,"We are given the expression:
+
+$$
+(26 - 62) \times 43
+$$
+
+### Step 1: Perform the subtraction inside the parentheses
+$$
+26 - 62 = -36
+$$
+
+### Step 2: Multiply the result by 43
+$$
+-36 \times 43
+$$
+
+### Step 3: Perform the multiplication
+$$
+-36 \times 43 = -1548
+$$
+
+### Final Answer:
+$$
+\boxed{-1548}
+$$
+
+FINAL: -1548",7,1530,1024,197,4.330824664008105
+arithmetic-101-05,scouts_d,1,True,False,7,478597058,-1548,-186,False,Final: -186,2,205,38,3,0.31518588701146655
+arithmetic-101-05,scouts_d,2,False,True,7,478597058,-1548,-186,False,Final: -186,11,1924,1024,87,4.412605150020681
+arithmetic-101-05,direct,1,True,True,8,478597058,-1548,-186,False,Final: -186,1,59,7,0,0.1431105459923856
+arithmetic-101-05,native_thinking,1,True,True,9,478597058,-1548,-1548,True,FINAL: -1548,1,53,451,0,1.8306693699851166
+arithmetic-101-06,native_thinking,1,True,True,1,1753688062,183844,183844,True,FINAL: 183844,1,62,957,0,3.746736853994662
+arithmetic-101-06,sequential,1,True,False,2,1753688062,183844,183844,True,"First, calculate each part of the expression step by step.
+
+1. Calculate $ 56 \times 28 $:
+$$
+56 \times 28 = 1568
+$$
+
+2. Subtract 10:
+$$
+1568 - 10 = 1558
+$$
+
+3. Calculate $ 57 + 61 $:
+$$
+57 + 61 = 118
+$$
+
+4. Multiply the results:
+$$
+1558 \times 118
+$$
+
+Now compute $ 1558 \times 118 $:
+
+Break it down:
+$$
+1558 \times 118 = 1558 \times (100 + 18) = 1558 \times 100 + 1558 \times 18
+$$
+$$
+= 155800 + (1558 \times 18)
+$$
+
+Calculate $ 1558 \times 18 $:
+$$
+1558 \times 18 = 28044
+$$
+
+Add:
+$$
+155800 + 28044 = 183844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",1,68,309,0,1.2780668360064737
+arithmetic-101-06,sequential,2,True,False,2,1753688062,183844,183844,True,"Improved solution:
+
+First, calculate each part of the expression step by step.
+
+1. Calculate $ 56 \times 28 $:
+$$
+56 \times 28 = 1568
+$$
+
+2. Subtract 10:
+$$
+1568 - 10 = 1558
+$$
+
+3. Calculate $ 57 + 61 $:
+$$
+57 + 61 = 118
+$$
+
+4. Multiply the results:
+$$
+1558 \times 118
+$$
+
+Break it down:
+$$
+1558 \times 118 = 1558 \times (100 + 18) = 1558 \times 100 + 1558 \times 18
+$$
+$$
+= 155800 + (1558 \times 18)
+$$
+
+Calculate $ 1558 \times 18 $:
+$$
+1558 \times 18 = 28044
+$$
+
+Add:
+$$
+155800 + 28044 = 183844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",2,461,605,3,2.4584762059967034
+arithmetic-101-06,sequential,3,True,False,2,1753688062,183844,183844,True,Final: 183844,3,841,615,49,2.573195446981117
+arithmetic-101-06,sequential,4,True,False,2,1753688062,183844,183844,True,FINAL: 183844,4,935,625,95,2.6483694709895644
+arithmetic-101-06,sequential,5,True,False,2,1753688062,183844,183844,True,FINAL: 183844,5,1029,635,141,2.704313136986457
+arithmetic-101-06,sequential,6,True,False,2,1753688062,183844,183844,True,FINAL: 183844,6,1123,645,234,2.746499059983762
+arithmetic-101-06,sequential,7,True,False,2,1753688062,183844,183844,True,FINAL: 183844,7,1217,655,327,2.787522017984884
+arithmetic-101-06,sequential,8,True,False,2,1753688062,183844,183844,True,FINAL: 183844,8,1311,665,420,2.828020168002695
+arithmetic-101-06,sequential,9,True,False,2,1753688062,183844,183844,True,FINAL: 183844,9,1405,675,513,2.8684645679895766
+arithmetic-101-06,sequential,10,True,False,2,1753688062,183844,183844,True,FINAL: 183844,10,1499,685,606,2.9093919139995705
+arithmetic-101-06,sequential,11,True,False,2,1753688062,183844,183844,True,FINAL: 183844,11,1593,695,699,2.9513429339858703
+arithmetic-101-06,sequential,12,True,False,2,1753688062,183844,183844,True,FINAL: 183844,12,1687,705,792,2.9923873619991355
+arithmetic-101-06,sequential,13,True,False,2,1753688062,183844,183844,True,FINAL: 183844,13,1781,715,885,3.0327834310010076
+arithmetic-101-06,sequential,14,True,False,2,1753688062,183844,183844,True,FINAL: 183844,14,1875,725,978,3.0736888670071494
+arithmetic-101-06,sequential,15,True,False,2,1753688062,183844,183844,True,FINAL: 183844,15,1969,735,1071,3.1153697230038233
+arithmetic-101-06,sequential,16,True,True,2,1753688062,183844,183844,True,FINAL: 183844,16,2063,745,1164,3.1557188110018615
+arithmetic-101-06,evolutionary,1,True,False,3,1753688062,183844,183844,True,"First, calculate each part of the expression step by step.
+
+1. Calculate $ 56 \times 28 $:
+$$
+56 \times 28 = 1568
+$$
+
+2. Subtract 10:
+$$
+1568 - 10 = 1558
+$$
+
+3. Calculate $ 57 + 61 $:
+$$
+57 + 61 = 118
+$$
+
+4. Multiply the results:
+$$
+1558 \times 118
+$$
+
+Now compute $ 1558 \times 118 $:
+
+Break it down:
+$$
+1558 \times 118 = 1558 \times (100 + 18) = 1558 \times 100 + 1558 \times 18
+$$
+$$
+= 155800 + (1558 \times 18)
+$$
+
+Calculate $ 1558 \times 18 $:
+$$
+1558 \times 18 = 28044
+$$
+
+Add:
+$$
+155800 + 28044 = 183844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",6,1320,911,281,3.8007202389999293
+arithmetic-101-06,evolutionary,2,False,True,3,1753688062,183844,183844,True,"First, calculate each part of the expression step by step.
+
+1. Calculate $ 56 \times 28 $:
+$$
+56 \times 28 = 1568
+$$
+
+2. Subtract 10:
+$$
+1568 - 10 = 1558
+$$
+
+3. Calculate $ 57 + 61 $:
+$$
+57 + 61 = 118
+$$
+
+4. Multiply the results:
+$$
+1558 \times 118
+$$
+
+Now compute $ 1558 \times 118 $:
+
+Break it down:
+$$
+1558 \times 118 = 1558 \times (100 + 18) = 1558 \times 100 + 1558 \times 18
+$$
+$$
+= 155800 + (1558 \times 18)
+$$
+
+Calculate $ 1558 \times 18 $:
+$$
+1558 \times 18 = 28044
+$$
+
+Add:
+$$
+155800 + 28044 = 183844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",7,1713,1024,284,4.2954305880120955
+arithmetic-101-06,self_consistency,1,True,False,4,1753688062,183844,183844,True,"First, calculate each part of the expression step by step.
+
+1. Calculate $ 56 \times 28 $:
+$$
+56 \times 28 = 1568
+$$
+
+2. Subtract 10:
+$$
+1568 - 10 = 1558
+$$
+
+3. Calculate $ 57 + 61 $:
+$$
+57 + 61 = 118
+$$
+
+4. Multiply the results:
+$$
+1558 \times 118
+$$
+
+Now compute $ 1558 \times 118 $:
+
+Break it down:
+$$
+1558 \times 118 = 1558 \times (100 + 18) = 1558 \times 100 + 1558 \times 18
+$$
+$$
+= 155800 + (1558 \times 18)
+$$
+
+Calculate $ 1558 \times 18 $:
+$$
+1558 \times 18 = 28044
+$$
+
+Add:
+$$
+155800 + 28044 = 183844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",1,68,309,0,1.2627287220093422
+arithmetic-101-06,self_consistency,2,True,False,4,1753688062,183844,183844,True,"First, calculate each part of the expression step by step.
+
+1. Calculate $ 56 \times 28 $:
+$$
+56 \times 28 = 1568
+$$
+
+2. Subtract 10:
+$$
+1568 - 10 = 1558
+$$
+
+3. Calculate $ 57 + 61 $:
+$$
+57 + 61 = 118
+$$
+
+4. Multiply the results:
+$$
+1558 \times 118
+$$
+
+Now compute $ 1558 \times 118 $:
+
+Break it down:
+$$
+1558 \times 118 = 1558 \times (100 + 18) = 1558 \times 100 + 1558 \times 18
+$$
+$$
+= 155800 + (1558 \times 18)
+$$
+
+Calculate $ 1558 \times 18 $:
+$$
+1558 \times 18 = 28044
+$$
+
+Add:
+$$
+155800 + 28044 = 183844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",2,136,495,67,1.9914273300091736
+arithmetic-101-06,self_consistency,3,True,False,4,1753688062,183844,183844,True,"First, calculate each part of the expression step by step.
+
+1. Calculate $ 56 \times 28 $:
+$$
+56 \times 28 = 1568
+$$
+
+2. Subtract 10:
+$$
+1568 - 10 = 1558
+$$
+
+3. Calculate $ 57 + 61 $:
+$$
+57 + 61 = 118
+$$
+
+4. Multiply the results:
+$$
+1558 \times 118
+$$
+
+Now compute $ 1558 \times 118 $:
+
+Break it down:
+$$
+1558 \times 118 = 1558 \times (100 + 18) = 1558 \times 100 + 1558 \times 18
+$$
+$$
+= 155800 + (1558 \times 18)
+$$
+
+Calculate $ 1558 \times 18 $:
+$$
+1558 \times 18 = 28044
+$$
+
+Add:
+$$
+155800 + 28044 = 183844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",3,204,672,134,2.6686351200041827
+arithmetic-101-06,self_consistency,4,True,False,4,1753688062,183844,183844,True,"First, calculate each part of the expression step by step.
+
+1. Calculate $ 56 \times 28 $:
+$$
+56 \times 28 = 1568
+$$
+
+2. Subtract 10:
+$$
+1568 - 10 = 1558
+$$
+
+3. Calculate $ 57 + 61 $:
+$$
+57 + 61 = 118
+$$
+
+4. Multiply the results:
+$$
+1558 \times 118
+$$
+
+Now compute $ 1558 \times 118 $:
+
+Break it down:
+$$
+1558 \times 118 = 1558 \times (100 + 18) = 1558 \times 100 + 1558 \times 18
+$$
+$$
+= 155800 + (1558 \times 18)
+$$
+
+Calculate $ 1558 \times 18 $:
+$$
+1558 \times 18 = 28044
+$$
+
+Add:
+$$
+155800 + 28044 = 183844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",4,272,883,201,3.4643747190129943
+arithmetic-101-06,self_consistency,5,True,False,4,1753688062,183844,183844,True,"First, calculate each part of the expression step by step.
+
+1. Calculate $ 56 \times 28 $:
+$$
+56 \times 28 = 1568
+$$
+
+2. Subtract 10:
+$$
+1568 - 10 = 1558
+$$
+
+3. Calculate $ 57 + 61 $:
+$$
+57 + 61 = 118
+$$
+
+4. Multiply the results:
+$$
+1558 \times 118
+$$
+
+Now compute $ 1558 \times 118 $:
+
+Break it down:
+$$
+1558 \times 118 = 1558 \times (100 + 18) = 1558 \times 100 + 1558 \times 18
+$$
+$$
+= 155800 + (1558 \times 18)
+$$
+
+Calculate $ 1558 \times 18 $:
+$$
+1558 \times 18 = 28044
+$$
+
+Add:
+$$
+155800 + 28044 = 183844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",5,340,1006,268,3.9362666530068964
+arithmetic-101-06,self_consistency,6,True,True,4,1753688062,183844,183844,True,"First, calculate each part of the expression step by step.
+
+1. Calculate $ 56 \times 28 $:
+$$
+56 \times 28 = 1568
+$$
+
+2. Subtract 10:
+$$
+1568 - 10 = 1558
+$$
+
+3. Calculate $ 57 + 61 $:
+$$
+57 + 61 = 118
+$$
+
+4. Multiply the results:
+$$
+1558 \times 118
+$$
+
+Now compute $ 1558 \times 118 $:
+
+Break it down:
+$$
+1558 \times 118 = 1558 \times (100 + 18) = 1558 \times 100 + 1558 \times 18
+$$
+$$
+= 155800 + (1558 \times 18)
+$$
+
+Calculate $ 1558 \times 18 $:
+$$
+1558 \times 18 = 28044
+$$
+
+Add:
+$$
+155800 + 28044 = 183844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",6,408,1024,335,4.0195838660001755
+arithmetic-101-06,scouts_d_2,1,True,False,5,1753688062,183844,183844,True,"We are given the expression:
+
+$$
+(56 \times 28 - 10) \times (57 + 61)
+$$
+
+### Step 1: Compute the first part of the expression
+$$
+56 \times 28 = 1568
+$$
+$$
+1568 - 10 = 1558
+$$
+
+### Step 2: Compute the second part of the expression
+$$
+57 + 61 = 118
+$$
+
+### Step 3: Multiply the results from Step 1 and Step 2
+$$
+1558 \times 118
+$$
+
+We can compute this step-by-step:
+
+$$
+1558 \times 100 = 155800
+$$
+$$
+1558 \times 18 = 28044
+$$
+$$
+155800 + 28044 = 183844
+$$
+
+### Final Answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",3,739,531,6,2.292808921978576
+arithmetic-101-06,scouts_d_2,2,False,True,5,1753688062,183844,183844,True,"We are given the expression:
+
+$$
+(56 \times 28 - 10) \times (57 + 61)
+$$
+
+### Step 1: Compute the first part of the expression
+$$
+56 \times 28 = 1568
+$$
+$$
+1568 - 10 = 1558
+$$
+
+### Step 2: Compute the second part of the expression
+$$
+57 + 61 = 118
+$$
+
+### Step 3: Multiply the results from Step 1 and Step 2
+$$
+1558 \times 118
+$$
+
+We can compute this step-by-step:
+
+$$
+1558 \times 100 = 155800
+$$
+$$
+1558 \times 18 = 28044
+$$
+$$
+155800 + 28044 = 183844
+$$
+
+### Final Answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",6,1564,1024,15,4.36570381099591
+arithmetic-101-06,scouts_d_3,1,True,False,6,1753688062,183844,183844,True,"### Problem:
+Calculate $(56 \times 28 - 10) \times (57 + 61)$ exactly.
+
+---
+
+### Reasoning Settings:
+- **Verification depth: medium**  
+  We will check the calculation step-by-step and verify the final result.
+- **Calculation steps: sequential**  
+  We will break the problem into smaller steps and compute them in order.
+- **Mathematical rules: basic arithmetic**  
+  We will apply basic arithmetic operations (multiplication, subtraction, addition) and follow the order of operations.
+
+---
+
+### Step-by-Step Solution:
+
+1. **Compute $56 \times 28$:**  
+   $$
+   56 \times 28 = 1568
+   $$
+
+2. **Subtract 10 from the result:**  
+   $$
+   1568 - 10 = 1558
+   $$
+
+3. **Compute $57 + 61$:**  
+   $$
+   57 + 61 = 118
+   $$
+
+4. **Multiply the two results:**  
+   $$
+   1558 \times 118
+   $$
+
+   To compute this, we can break it down:
+   $$
+   1558 \times 118 = 1558 \times (120 - 2) = (1558 \times 120) - (1558 \times 2)
+   $$
+
+   - $1558 \times 120 = 186,960$
+   - $1558 \times 2 = 3116$
+
+   So,
+   $$
+   186,960 - 3,116 = 183,844
+   $$
+
+---
+
+### Final Answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",4,1125,879,9,3.725046104984358
+arithmetic-101-06,scouts_d_3,2,False,True,6,1753688062,183844,183844,True,"### Problem:
+Calculate $(56 \times 28 - 10) \times (57 + 61)$ exactly.
+
+---
+
+### Reasoning Settings:
+- **Verification depth: medium**  
+  We will check the calculation step-by-step and verify the final result.
+- **Calculation steps: sequential**  
+  We will break the problem into smaller steps and compute them in order.
+- **Mathematical rules: basic arithmetic**  
+  We will apply basic arithmetic operations (multiplication, subtraction, addition) and follow the order of operations.
+
+---
+
+### Step-by-Step Solution:
+
+1. **Compute $56 \times 28$:**  
+   $$
+   56 \times 28 = 1568
+   $$
+
+2. **Subtract 10 from the result:**  
+   $$
+   1568 - 10 = 1558
+   $$
+
+3. **Compute $57 + 61$:**  
+   $$
+   57 + 61 = 118
+   $$
+
+4. **Multiply the two results:**  
+   $$
+   1558 \times 118
+   $$
+
+   To compute this, we can break it down:
+   $$
+   1558 \times 118 = 1558 \times (120 - 2) = (1558 \times 120) - (1558 \times 2)
+   $$
+
+   - $1558 \times 120 = 186,960$
+   - $1558 \times 2 = 3116$
+
+   So,
+   $$
+   186,960 - 3,116 = 183,844
+   $$
+
+---
+
+### Final Answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",5,1275,1024,12,4.34643119899556
+arithmetic-101-06,beam_search,1,True,False,7,1753688062,183844,183844,True,"First, calculate each part of the expression step by step.
+
+1. Calculate $ 56 \times 28 $:
+$$
+56 \times 28 = 1568
+$$
+
+2. Subtract 10:
+$$
+1568 - 10 = 1558
+$$
+
+3. Calculate $ 57 + 61 $:
+$$
+57 + 61 = 118
+$$
+
+4. Multiply the results:
+$$
+1558 \times 118
+$$
+
+Now compute $ 1558 \times 118 $:
+
+Break it down:
+$$
+1558 \times 118 = 1558 \times (100 + 18) = 1558 \times 100 + 1558 \times 18
+$$
+$$
+= 155800 + (1558 \times 18)
+$$
+
+Calculate $ 1558 \times 18 $:
+$$
+1558 \times 18 = 28044
+$$
+
+Add:
+$$
+155800 + 28044 = 183844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",2,525,376,3,1.6496475430030841
+arithmetic-101-06,beam_search,2,True,True,7,1753688062,183844,183844,True,"First, calculate each part of the expression step by step.
+
+1. Calculate $ 56 \times 28 $:
+$$
+56 \times 28 = 1568
+$$
+
+2. Subtract 10:
+$$
+1568 - 10 = 1558
+$$
+
+3. Calculate $ 57 + 61 $:
+$$
+57 + 61 = 118
+$$
+
+4. Multiply the results:
+$$
+1558 \times 118
+$$
+
+Now compute $ 1558 \times 118 $:
+
+Break it down:
+$$
+1558 \times 118 = 1558 \times (100 + 18) = 1558 \times 100 + 1558 \times 18
+$$
+$$
+= 155800 + (1558 \times 18)
+$$
+
+Calculate $ 1558 \times 18 $:
+$$
+1558 \times 18 = 28044
+$$
+
+Add:
+$$
+155800 + 28044 = 183844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",6,2126,1024,15,4.438167035987135
+arithmetic-101-06,scouts_d,1,True,False,8,1753688062,183844,183844,True,"First, calculate each part of the expression step by step.
+
+1. Calculate $ 56 \times 28 $:
+$$
+56 \times 28 = 1568
+$$
+
+2. Subtract 10:
+$$
+1568 - 10 = 1558
+$$
+
+3. Calculate $ 57 + 61 $:
+$$
+57 + 61 = 118
+$$
+
+4. Multiply the results:
+$$
+1558 \times 118
+$$
+
+Now compute $ 1558 \times 118 $:
+
+Break it down:
+$$
+1558 \times 118 = 1558 \times (100 + 18) = 1558 \times 100 + 1558 \times 18
+$$
+$$
+= 155800 + (1558 \times 18)
+$$
+
+Calculate $ 1558 \times 18 $:
+$$
+1558 \times 18 = 28044
+$$
+
+Add:
+$$
+155800 + 28044 = 183844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",2,525,376,3,1.6485803709947504
+arithmetic-101-06,scouts_d,2,False,True,8,1753688062,183844,183844,True,"First, calculate each part of the expression step by step.
+
+1. Calculate $ 56 \times 28 $:
+$$
+56 \times 28 = 1568
+$$
+
+2. Subtract 10:
+$$
+1568 - 10 = 1558
+$$
+
+3. Calculate $ 57 + 61 $:
+$$
+57 + 61 = 118
+$$
+
+4. Multiply the results:
+$$
+1558 \times 118
+$$
+
+Now compute $ 1558 \times 118 $:
+
+Break it down:
+$$
+1558 \times 118 = 1558 \times (100 + 18) = 1558 \times 100 + 1558 \times 18
+$$
+$$
+= 155800 + (1558 \times 18)
+$$
+
+Calculate $ 1558 \times 18 $:
+$$
+1558 \times 18 = 28044
+$$
+
+Add:
+$$
+155800 + 28044 = 183844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",6,2211,1024,365,4.467645241005812
+arithmetic-101-06,direct,1,True,True,9,1753688062,183844,183844,True,"First, calculate each part of the expression step by step.
+
+1. Calculate $ 56 \times 28 $:
+$$
+56 \times 28 = 1568
+$$
+
+2. Subtract 10:
+$$
+1568 - 10 = 1558
+$$
+
+3. Calculate $ 57 + 61 $:
+$$
+57 + 61 = 118
+$$
+
+4. Multiply the results:
+$$
+1558 \times 118
+$$
+
+Now compute $ 1558 \times 118 $:
+
+Break it down:
+$$
+1558 \times 118 = 1558 \times (100 + 18) = 1558 \times 100 + 1558 \times 18
+$$
+$$
+= 155800 + (1558 \times 18)
+$$
+
+Calculate $ 1558 \times 18 $:
+$$
+1558 \times 18 = 28044
+$$
+
+Add:
+$$
+155800 + 28044 = 183844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",1,68,309,0,1.2851138169935439
+arithmetic-101-07,self_consistency,1,True,False,1,181571379,64430,64430,True,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",1,68,171,0,0.7593725449987687
+arithmetic-101-07,self_consistency,2,True,False,1,181571379,64430,64430,True,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",2,136,263,67,1.1203401029924862
+arithmetic-101-07,self_consistency,3,True,False,1,181571379,64430,64430,True,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",3,204,415,134,1.7013610810099635
+arithmetic-101-07,self_consistency,4,True,False,1,181571379,64430,64430,True,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",4,272,570,201,2.2810100200003944
+arithmetic-101-07,self_consistency,5,True,False,1,181571379,64430,64430,True,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",5,340,741,268,2.9421842560113873
+arithmetic-101-07,self_consistency,6,True,False,1,181571379,64430,64430,True,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",6,408,896,335,3.530544001987437
+arithmetic-101-07,self_consistency,7,True,False,1,181571379,64430,64430,True,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",7,476,988,402,3.8680405580089428
+arithmetic-101-07,self_consistency,8,True,True,1,181571379,64430,64430,True,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",8,544,1024,469,4.020123774011154
+arithmetic-101-07,scouts_d,1,True,False,2,181571379,64430,64430,True,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",2,387,229,3,1.047236055979738
+arithmetic-101-07,scouts_d,2,False,True,2,181571379,64430,64430,True,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",7,2011,1024,442,4.3828399179910775
+arithmetic-101-07,scouts_d_2,1,True,False,3,181571379,64430,64430,True,"We are given the expression:
+
+$$
+(29 \times 16 - 85) \times (81 + 89)
+$$
+
+---
+
+### Step 1: Calculate the first part
+
+$$
+29 \times 16 = 464
+$$
+
+$$
+464 - 85 = 379
+$$
+
+---
+
+### Step 2: Calculate the second part
+
+$$
+81 + 89 = 170
+$$
+
+---
+
+### Step 3: Multiply the two results
+
+$$
+379 \times 170
+$$
+
+We can compute this as:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+---
+
+### Final Answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",3,692,486,6,2.062827601999743
+arithmetic-101-07,scouts_d_2,2,False,True,3,181571379,64430,64430,True,"We are given the expression:
+
+$$
+(29 \times 16 - 85) \times (81 + 89)
+$$
+
+---
+
+### Step 1: Calculate the first part
+
+$$
+29 \times 16 = 464
+$$
+
+$$
+464 - 85 = 379
+$$
+
+---
+
+### Step 2: Calculate the second part
+
+$$
+81 + 89 = 170
+$$
+
+---
+
+### Step 3: Multiply the two results
+
+$$
+379 \times 170
+$$
+
+We can compute this as:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+---
+
+### Final Answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",6,1360,1024,15,4.275007381016621
+arithmetic-101-07,beam_search,1,True,False,4,181571379,64430,64430,True,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",2,387,229,3,1.0351754389994312
+arithmetic-101-07,beam_search,2,True,False,4,181571379,64430,64430,True,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",6,1599,749,15,3.2600832319876645
+arithmetic-101-07,beam_search,3,False,True,4,181571379,64430,64430,True,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",9,2458,1024,542,4.450528693996603
+arithmetic-101-07,sequential,1,True,False,5,181571379,64430,64430,True,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",1,68,171,0,0.7402470970118884
+arithmetic-101-07,sequential,2,True,False,5,181571379,64430,64430,True,"Improved solution:
+
+1. Calculate $ 29 \times 16 = 464 $
+2. Subtract $ 85 $: $ 464 - 85 = 379 $
+3. Add $ 81 + 89 = 170 $
+4. Multiply: $ 379 \times 170 = 64430 $
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",2,323,281,3,1.1968266399926506
+arithmetic-101-07,sequential,3,True,False,5,181571379,64430,64430,True,"Improved solution:
+
+1. Calculate $ 29 \times 16 = 464 $
+2. Subtract $ 85 $: $ 464 - 85 = 379 $
+3. Add $ 81 + 89 = 170 $
+4. Multiply: $ 379 \times 170 = 64430 $
+
+FINAL: 64430",3,517,375,49,1.5962681169912685
+arithmetic-101-07,sequential,4,True,False,5,181571379,64430,64430,True,FINAL: 64430,4,695,384,180,1.6631622049899306
+arithmetic-101-07,sequential,5,True,False,5,181571379,64430,,False,"FINAL: 64430
+
+**Identified errors in the previous solution:**
+
+1. **Calculation of (29 * 16 - 85):**  
+   - 29 * 16 = 464  
+   - 464 - 85 = 379  
+   - **Correct value: 379**
+
+2. **Calculation of (81 + 89):**  
+   - 81 + 89 = 170  
+   - **Correct value: 170**
+
+3. **Final multiplication:**  
+   - 379 * 170 = 64430  
+   - **Correct value: 64430**
+
+**Conclusion:** The previous solution was correct. No errors were found.",5,788,561,226,2.361749069998041
+arithmetic-101-07,sequential,6,True,False,5,181571379,64430,64430,True,FINAL: 64430,6,1048,570,281,2.43862445600098
+arithmetic-101-07,sequential,7,True,False,5,181571379,64430,64430,True,FINAL: 64430,7,1141,579,373,2.5058771279873326
+arithmetic-101-07,sequential,8,True,False,5,181571379,64430,64430,True,"FINAL: 64430
+
+**Error Identification and Correction:**
+
+The original solution is correct, but the explanation is lacking. Here's the improved version with clear identification of possible errors and corrections:
+
+**Improved Solution:**
+
+1. **Error:** The expression is correctly calculated as `(29 * 16 - 85) * (81 + 89)`.
+2. **Calculation Steps:**
+   - $ 29 \times 16 = 464 $
+   - $ 464 - 85 = 379 $
+   - $ 81 + 89 = 170 $
+   - $ 379 \times 170 = 64430 $
+
+3. **Final Answer:**  
+   **FINAL: 64430**",8,1234,757,465,3.1758137609867845
+arithmetic-101-07,sequential,9,True,False,5,181571379,64430,64430,True,FINAL: 64430,9,1495,766,520,3.2557705270010047
+arithmetic-101-07,sequential,10,True,False,5,181571379,64430,64430,True,FINAL: 64430,10,1588,775,612,3.3211145249952096
+arithmetic-101-07,sequential,11,True,False,5,181571379,64430,64430,True,FINAL: 64430,11,1681,784,704,3.3585556450125296
+arithmetic-101-07,sequential,12,True,False,5,181571379,64430,,False,"FINAL: 64430
+
+**Identified errors in the previous solution:**
+
+1. **Calculation of (29 * 16 - 85):**  
+   - 29 * 16 = 464  
+   - 464 - 85 = 379  
+   - **Correct value: 379**
+
+2. **Calculation of (81 + 89):**  
+   - 81 + 89 = 170  
+   - **Correct value: 170**
+
+3. **Final multiplication:**  
+   - 379 * 170 = 64430  
+   - **Correct value: 64430**
+
+**No errors found in the final result.**  
+Thus, the solution is correct.",12,1774,965,796,4.026347845996497
+arithmetic-101-07,sequential,13,True,False,5,181571379,64430,64430,True,FINAL: 64430,13,2038,974,1005,4.098149135999847
+arithmetic-101-07,sequential,14,True,False,5,181571379,64430,64430,True,FINAL: 64430,14,2131,983,1097,4.164387124998029
+arithmetic-101-07,sequential,15,True,False,5,181571379,64430,64430,True,FINAL: 64430,15,2224,992,1189,4.203248603007523
+arithmetic-101-07,sequential,16,True,True,5,181571379,64430,64430,True,FINAL: 64430,16,2317,1001,1281,4.241094478988089
+arithmetic-101-07,scouts_d_3,1,True,False,6,181571379,64430,64430,True,"We are given the expression:
+
+$$
+(29 \times 16 - 85) \times (81 + 89)
+$$
+
+### Step 1: Compute the values inside the parentheses
+
+First, compute $29 \times 16$:
+
+$$
+29 \times 16 = 464
+$$
+
+Now subtract 85:
+
+$$
+464 - 85 = 379
+$$
+
+Next, compute $81 + 89$:
+
+$$
+81 + 89 = 170
+$$
+
+### Step 2: Multiply the results
+
+Now multiply the two results:
+
+$$
+379 \times 170
+$$
+
+Break it down:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = (379 \times 100) + (379 \times 70)
+$$
+
+Compute each part:
+
+$$
+379 \times 100 = 37900
+$$
+$$
+379 \times 70 = 26530
+$$
+
+Add them together:
+
+$$
+37900 + 26530 = 64430
+$$
+
+### Final Answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",4,991,848,9,3.6353921209811233
+arithmetic-101-07,scouts_d_3,2,False,True,6,181571379,64430,64430,True,"We are given the expression:
+
+$$
+(29 \times 16 - 85) \times (81 + 89)
+$$
+
+### Step 1: Compute the values inside the parentheses
+
+First, compute $29 \times 16$:
+
+$$
+29 \times 16 = 464
+$$
+
+Now subtract 85:
+
+$$
+464 - 85 = 379
+$$
+
+Next, compute $81 + 89$:
+
+$$
+81 + 89 = 170
+$$
+
+### Step 2: Multiply the results
+
+Now multiply the two results:
+
+$$
+379 \times 170
+$$
+
+Break it down:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = (379 \times 100) + (379 \times 70)
+$$
+
+Compute each part:
+
+$$
+379 \times 100 = 37900
+$$
+$$
+379 \times 70 = 26530
+$$
+
+Add them together:
+
+$$
+37900 + 26530 = 64430
+$$
+
+### Final Answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",5,1129,1024,12,4.354237505001947
+arithmetic-101-07,native_thinking,1,True,True,7,181571379,64430,64430,True,FINAL: 64430,1,62,1011,0,3.979994594992604
+arithmetic-101-07,evolutionary,1,True,False,8,181571379,64430,64430,True,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",6,1063,627,281,2.6874373859900516
+arithmetic-101-07,evolutionary,2,False,True,8,181571379,64430,64430,True,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",10,2050,1024,738,4.375437303009676
+arithmetic-101-07,direct,1,True,True,9,181571379,64430,64430,True,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",1,68,171,0,0.7693938050069846
+arithmetic-101-08,scouts_d_2,1,True,False,1,1404660313,-3554,-3554,True,"We are given the expression:
+
+$$
+87 - 36 \times (52 + 50) + 31
+$$
+
+### Step 1: Apply the order of operations (PEMDAS/BODMAS)
+- Parentheses: $ 52 + 50 = 102 $
+- Multiplication: $ 36 \times 102 = 3672 $
+- Substitution: $ 87 - 3672 + 31 $
+
+### Step 2: Perform the arithmetic
+- $ 87 - 3672 = -3585 $
+- $ -3585 + 31 = -3554 $
+
+### Step 3: Verify the calculation
+- The expression was evaluated using proper order of operations.
+- The result is an exact integer: $ -3554 $
+
+### Final Answer:
+FINAL: -3554",3,716,484,6,2.0740373490261845
+arithmetic-101-08,scouts_d_2,2,False,True,1,1404660313,-3554,-3554,True,"We are given the expression:
+
+$$
+87 - 36 \times (52 + 50) + 31
+$$
+
+### Step 1: Apply the order of operations (PEMDAS/BODMAS)
+- Parentheses: $ 52 + 50 = 102 $
+- Multiplication: $ 36 \times 102 = 3672 $
+- Substitution: $ 87 - 3672 + 31 $
+
+### Step 2: Perform the arithmetic
+- $ 87 - 3672 = -3585 $
+- $ -3585 + 31 = -3554 $
+
+### Step 3: Verify the calculation
+- The expression was evaluated using proper order of operations.
+- The result is an exact integer: $ -3554 $
+
+### Final Answer:
+FINAL: -3554",6,1474,1024,116,4.288198310998268
+arithmetic-101-08,self_consistency,1,True,False,2,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",1,67,112,0,0.5352859160047956
+arithmetic-101-08,self_consistency,2,True,False,2,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",2,134,222,66,0.9565280110109597
+arithmetic-101-08,self_consistency,3,True,False,2,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",3,201,336,132,1.4052568319893908
+arithmetic-101-08,self_consistency,4,True,False,2,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",4,268,449,198,1.8558554149931297
+arithmetic-101-08,self_consistency,5,True,False,2,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",5,335,559,264,2.2812423990108073
+arithmetic-101-08,self_consistency,6,True,False,2,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",6,402,672,330,2.6980886939854827
+arithmetic-101-08,self_consistency,7,True,False,2,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",7,469,805,396,3.1972299350018147
+arithmetic-101-08,self_consistency,8,True,False,2,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",8,536,919,462,3.632144806004362
+arithmetic-101-08,self_consistency,9,True,True,2,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",9,603,1024,528,4.018180738989031
+arithmetic-101-08,sequential,1,True,False,3,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",1,67,112,0,0.5446823230013251
+arithmetic-101-08,sequential,2,True,False,3,1404660313,-3554,-3554,True,FINAL: -3554,2,262,120,3,0.6110789890226442
+arithmetic-101-08,sequential,3,True,False,3,1404660313,-3554,-3554,True,FINAL: -3554,3,353,128,48,0.6685732920013834
+arithmetic-101-08,sequential,4,True,False,3,1404660313,-3554,-3554,True,FINAL: -3554,4,444,136,138,0.7039264470222406
+arithmetic-101-08,sequential,5,True,False,3,1404660313,-3554,-3554,True,FINAL: -3554,5,535,144,228,0.736997173022246
+arithmetic-101-08,sequential,6,True,False,3,1404660313,-3554,-3554,True,FINAL: -3554,6,626,152,318,0.7707104870059993
+arithmetic-101-08,sequential,7,True,False,3,1404660313,-3554,-3554,True,FINAL: -3554,7,717,160,408,0.8038313740107697
+arithmetic-101-08,sequential,8,True,False,3,1404660313,-3554,-3554,True,FINAL: -3554,8,808,168,498,0.8367916380229872
+arithmetic-101-08,sequential,9,True,False,3,1404660313,-3554,-3554,True,"The previous solution has an error in the order of operations. The expression is:
+
+**87 - 36 * (52 + 50) + 31**
+
+According to PEMDAS (Parentheses, Exponents, Multiplication and Division, Addition and Subtraction), we should calculate the multiplication first:
+
+1. **Calculate inside the parentheses**:  
+   $ 52 + 50 = 102 $
+
+2. **Multiply**:  
+   $ 36 * 102 = 3672 $
+
+3. **Substitute back into the expression**:  
+   $ 87 - 3672 + 31 $
+
+4. **Perform the addition and subtraction from left to right**:  
+   $ 87 + 31 = 118 $  
+   $ 118 - 3672 = -3554 $
+
+**Corrected solution**:  
+FINAL: -3554",9,899,371,588,1.5945683880127035
+arithmetic-101-08,sequential,10,True,False,3,1404660313,-3554,-3554,True,FINAL: -3554,10,1185,379,633,1.6737364740110934
+arithmetic-101-08,sequential,11,True,False,3,1404660313,-3554,-3554,True,FINAL: -3554,11,1276,387,723,1.7366609750024509
+arithmetic-101-08,sequential,12,True,False,3,1404660313,-3554,-3554,True,FINAL: -3554,12,1367,395,813,1.7736630900180899
+arithmetic-101-08,sequential,13,True,False,3,1404660313,-3554,-3554,True,FINAL: -3554,13,1458,403,903,1.8087124110024888
+arithmetic-101-08,sequential,14,True,False,3,1404660313,-3554,-3554,True,FINAL: -3554,14,1549,411,993,1.8442544880090281
+arithmetic-101-08,sequential,15,True,False,3,1404660313,-3554,-3554,True,"The previous solution is incorrect. Let's identify and correct the errors.
+
+### Problem:
+Calculate:  
+**87 - 36 * (52 + 50) + 31** exactly.
+
+### Error in previous solution:
+The operator precedence was violated. The multiplication **36 * (52 + 50)** was performed **after** the addition, which is incorrect. According to PEMDAS, **multiplication comes before addition**.
+
+### Corrected Solution:
+1. Calculate the parentheses first:  
+   **52 + 50 = 102**
+
+2. Perform the multiplication:  
+   **36 * 102 = 3672**
+
+3. Now perform the full expression:  
+   **87 - 3672 + 31**
+
+4. Perform the subtraction and addition from left to right:  
+   **87 - 3672 = -3585  
+   -3585 + 31 = -3554**
+
+### Final Answer:
+**FINAL: -3554**",15,1640,641,1083,2.7019023380125873
+arithmetic-101-08,sequential,16,True,True,3,1404660313,-3554,-3554,True,FINAL: -3554,16,1952,649,1128,2.7846062480239198
+arithmetic-101-08,native_thinking,1,True,True,4,1404660313,-3554,-3554,True,FINAL: -3554,1,61,862,0,3.389074687001994
+arithmetic-101-08,beam_search,1,True,False,5,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",2,326,170,3,0.82848296299926
+arithmetic-101-08,beam_search,2,True,False,5,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",6,1297,641,15,2.8249780340120196
+arithmetic-101-08,beam_search,3,False,True,5,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",10,2243,1024,787,4.461624774005031
+arithmetic-101-08,direct,1,True,True,6,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",1,67,112,0,0.5495039990055375
+arithmetic-101-08,scouts_d,1,True,False,7,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",2,326,170,3,0.8257456129940692
+arithmetic-101-08,scouts_d,2,False,True,7,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",9,2229,1024,480,4.479370040004142
+arithmetic-101-08,evolutionary,1,True,False,8,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",6,978,504,310,2.2217911899788305
+arithmetic-101-08,evolutionary,2,True,False,8,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",11,1915,775,965,3.438455951982178
+arithmetic-101-08,evolutionary,3,True,True,8,1404660313,-3554,-3554,True,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",16,2855,1024,1705,4.567144972999813
+arithmetic-101-08,scouts_d_3,1,False,True,9,1404660313,-3554,,False,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression inside the parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract",4,685,1024,196,4.298324158007745
+arithmetic-101-09,beam_search,1,True,False,1,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",2,300,164,3,0.8094703989918344
+arithmetic-101-09,beam_search,2,True,False,1,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",6,1177,553,15,2.466335191973485
+arithmetic-101-09,beam_search,3,False,True,1,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",11,2243,1024,581,4.484405131981475
+arithmetic-101-09,native_thinking,1,True,True,2,1271371117,695,695,True,FINAL: 695,1,62,386,0,1.546060625987593
+arithmetic-101-09,self_consistency,1,True,False,3,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",1,68,84,0,0.4350810000032652
+arithmetic-101-09,self_consistency,2,True,False,3,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",2,136,168,67,0.7574275420047343
+arithmetic-101-09,self_consistency,3,True,False,3,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",3,204,253,134,1.0849367780028842
+arithmetic-101-09,self_consistency,4,True,False,3,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",4,272,337,201,1.419099914986873
+arithmetic-101-09,self_consistency,5,True,False,3,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",5,340,421,268,1.7343364889966324
+arithmetic-101-09,self_consistency,6,True,False,3,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",6,408,509,335,2.062425149983028
+arithmetic-101-09,self_consistency,7,True,False,3,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",7,476,595,402,2.399937265989138
+arithmetic-101-09,self_consistency,8,True,False,3,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",8,544,679,469,2.730146491987398
+arithmetic-101-09,self_consistency,9,True,False,3,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",9,612,766,536,3.0599715819989797
+arithmetic-101-09,self_consistency,10,True,False,3,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",10,680,854,603,3.4010066099872347
+arithmetic-101-09,self_consistency,11,True,False,3,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",11,748,941,670,3.726310583006125
+arithmetic-101-09,self_consistency,12,True,False,3,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",12,816,1020,737,4.018203685991466
+arithmetic-101-09,self_consistency,13,True,True,3,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",13,884,1024,804,4.04810083299526
+arithmetic-101-09,sequential,1,True,False,4,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",1,68,84,0,0.4338846510217991
+arithmetic-101-09,sequential,2,True,False,4,1271371117,695,695,True,FINAL: 695,2,236,91,3,0.4929964760085568
+arithmetic-101-09,sequential,3,True,False,4,1271371117,695,695,True,FINAL: 695,3,327,98,49,0.5447243700036779
+arithmetic-101-09,sequential,4,True,False,4,1271371117,695,695,True,FINAL: 695,4,418,105,139,0.5773368200170808
+arithmetic-101-09,sequential,5,True,False,4,1271371117,695,695,True,FINAL: 695,5,509,112,229,0.6086874740140047
+arithmetic-101-09,sequential,6,True,False,4,1271371117,695,695,True,FINAL: 695,6,600,119,319,0.6400565590010956
+arithmetic-101-09,sequential,7,True,False,4,1271371117,695,695,True,FINAL: 695,7,691,126,409,0.671642936009448
+arithmetic-101-09,sequential,8,True,False,4,1271371117,695,695,True,FINAL: 695,8,782,133,499,0.70300537001458
+arithmetic-101-09,sequential,9,True,False,4,1271371117,695,695,True,FINAL: 695,9,873,140,589,0.7340499810234178
+arithmetic-101-09,sequential,10,True,False,4,1271371117,695,695,True,FINAL: 695,10,964,147,679,0.7636806440132204
+arithmetic-101-09,sequential,11,True,False,4,1271371117,695,695,True,FINAL: 695,11,1055,154,769,0.792699720012024
+arithmetic-101-09,sequential,12,True,False,4,1271371117,695,695,True,FINAL: 695,12,1146,161,859,0.8241369650058914
+arithmetic-101-09,sequential,13,True,False,4,1271371117,695,695,True,FINAL: 695,13,1237,168,949,0.8557415120012593
+arithmetic-101-09,sequential,14,True,False,4,1271371117,695,695,True,FINAL: 695,14,1328,175,1039,0.8861450150143355
+arithmetic-101-09,sequential,15,True,False,4,1271371117,695,695,True,FINAL: 695,15,1419,182,1129,0.9173029670200776
+arithmetic-101-09,sequential,16,True,True,4,1271371117,695,695,True,FINAL: 695,16,1510,189,1219,0.9484308090177365
+arithmetic-101-09,scouts_d_2,1,True,False,5,1271371117,695,695,True,"We are given the expression:
+
+$$
+(11 + 53) \times (97 - 87) + 55
+$$
+
+### Step 1: Compute the values inside the parentheses
+
+- $11 + 53 = 64$
+- $97 - 87 = 10$
+
+### Step 2: Multiply the results
+
+$$
+64 \times 10 = 640
+$$
+
+### Step 3: Add 55 to the result
+
+$$
+640 + 55 = 695
+$$
+
+### Final Answer:
+$$
+\boxed{695}
+$$
+
+FINAL: 695",3,640,426,6,1.8289892280008644
+arithmetic-101-09,scouts_d_2,2,False,True,5,1271371117,695,695,True,"We are given the expression:
+
+$$
+(11 + 53) \times (97 - 87) + 55
+$$
+
+### Step 1: Compute the values inside the parentheses
+
+- $11 + 53 = 64$
+- $97 - 87 = 10$
+
+### Step 2: Multiply the results
+
+$$
+64 \times 10 = 640
+$$
+
+### Step 3: Add 55 to the result
+
+$$
+640 + 55 = 695
+$$
+
+### Final Answer:
+$$
+\boxed{695}
+$$
+
+FINAL: 695",9,1995,1024,272,4.399410781014012
+arithmetic-101-09,direct,1,True,True,6,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",1,68,84,0,0.43874386700917967
+arithmetic-101-09,evolutionary,1,True,False,7,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",6,901,493,318,2.1553426760074217
+arithmetic-101-09,evolutionary,2,True,False,7,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",11,1756,785,919,3.4561881909903605
+arithmetic-101-09,evolutionary,3,True,True,7,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",16,2616,1024,1607,4.538164653989952
+arithmetic-101-09,scouts_d_3,1,True,False,8,1271371117,695,695,True,"We are given the expression:
+
+$$
+(11 + 53) \times (97 - 87) + 55
+$$
+
+### Step 1: Apply the setting ""calculation order: parentheses first""
+
+First, evaluate the parentheses:
+
+- $11 + 53 = 64$
+- $97 - 87 = 10$
+
+Now the expression becomes:
+
+$$
+64 \times 10 + 55
+$$
+
+### Step 2: Apply the setting ""exact answer: exact""
+
+Perform the multiplication:
+
+$$
+64 \times 10 = 640
+$$
+
+Now add 55:
+
+$$
+640 + 55 = 695
+$$
+
+### Step 3: Verify with ""verification depth: medium""
+
+We verified the calculation order and ensured the result is exact.
+
+### Final Answer:
+
+$$
+\boxed{695}
+$$
+
+FINAL: 695",4,905,733,9,3.128575921000447
+arithmetic-101-09,scouts_d_3,2,False,True,8,1271371117,695,695,True,"We are given the expression:
+
+$$
+(11 + 53) \times (97 - 87) + 55
+$$
+
+### Step 1: Apply the setting ""calculation order: parentheses first""
+
+First, evaluate the parentheses:
+
+- $11 + 53 = 64$
+- $97 - 87 = 10$
+
+Now the expression becomes:
+
+$$
+64 \times 10 + 55
+$$
+
+### Step 2: Apply the setting ""exact answer: exact""
+
+Perform the multiplication:
+
+$$
+64 \times 10 = 640
+$$
+
+Now add 55:
+
+$$
+640 + 55 = 695
+$$
+
+### Step 3: Verify with ""verification depth: medium""
+
+We verified the calculation order and ensured the result is exact.
+
+### Final Answer:
+
+$$
+\boxed{695}
+$$
+
+FINAL: 695",7,1606,1024,122,4.3914804449887015
+arithmetic-101-09,scouts_d,1,True,False,9,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",2,300,164,3,0.8011684639786836
+arithmetic-101-09,scouts_d,2,False,True,9,1271371117,695,695,True,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",12,2623,1024,533,4.593317872990156
+arithmetic-101-10,scouts_d_3,1,True,False,1,1676471578,5086,5086,True,"We are given the expression:
+
+$$
+(61 + 29) \times (70 - 14) + 46
+$$
+
+### Step 1: Calculate the values inside the parentheses
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+### Step 2: Multiply the results
+
+- $ 90 \times 56 = 5040 $
+
+### Step 3: Add 46 to the result
+
+- $ 5040 + 46 = 5086 $
+
+### Final Answer:
+
+$$
+\boxed{5086}
+$$
+
+FINAL: 5086",4,849,723,9,3.1275263680145144
+arithmetic-101-10,scouts_d_3,2,False,True,1,1676471578,5086,5086,True,"We are given the expression:
+
+$$
+(61 + 29) \times (70 - 14) + 46
+$$
+
+### Step 1: Calculate the values inside the parentheses
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+### Step 2: Multiply the results
+
+- $ 90 \times 56 = 5040 $
+
+### Step 3: Add 46 to the result
+
+- $ 5040 + 46 = 5086 $
+
+### Final Answer:
+
+$$
+\boxed{5086}
+$$
+
+FINAL: 5086",7,1462,1024,198,4.436517308990005
+arithmetic-101-10,native_thinking,1,True,True,2,1676471578,5086,5086,True,FINAL: 5086,1,62,748,0,2.9400243039999623
+arithmetic-101-10,beam_search,1,True,False,3,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",2,301,166,3,0.80097530601779
+arithmetic-101-10,beam_search,2,True,False,3,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",6,1242,621,15,2.7261753620114177
+arithmetic-101-10,beam_search,3,False,True,3,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",10,2163,1024,738,4.422822744003497
+arithmetic-101-10,evolutionary,1,True,False,4,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",6,915,512,283,2.2638556790188886
+arithmetic-101-10,evolutionary,2,True,False,4,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",11,1782,816,723,3.6030603870167397
+arithmetic-101-10,evolutionary,3,False,True,4,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",15,2408,1024,1345,4.52401095800451
+arithmetic-101-10,scouts_d_2,1,True,False,5,1676471578,5086,5086,True,"**Problem:** Calculate $(61 + 29) \times (70 - 14) + 46$ exactly.
+
+---
+
+### Step 1: Calculate the first part of the expression
+$$
+61 + 29 = 90
+$$
+
+$$
+70 - 14 = 56
+$$
+
+---
+
+### Step 2: Multiply the results from Step 1
+$$
+90 \times 56 = 5040
+$$
+
+---
+
+### Step 3: Add 46 to the result from Step 2
+$$
+5040 + 46 = 5086
+$$
+
+---
+
+### Final Answer:
+$$
+\boxed{5086}
+$$
+
+FINAL: 5086",3,660,411,6,1.827482736989623
+arithmetic-101-10,scouts_d_2,2,False,True,5,1676471578,5086,5086,True,"**Problem:** Calculate $(61 + 29) \times (70 - 14) + 46$ exactly.
+
+---
+
+### Step 1: Calculate the first part of the expression
+$$
+61 + 29 = 90
+$$
+
+$$
+70 - 14 = 56
+$$
+
+---
+
+### Step 2: Multiply the results from Step 1
+$$
+90 \times 56 = 5040
+$$
+
+---
+
+### Step 3: Add 46 to the result from Step 2
+$$
+5040 + 46 = 5086
+$$
+
+---
+
+### Final Answer:
+$$
+\boxed{5086}
+$$
+
+FINAL: 5086",8,1805,1024,21,4.416281660989625
+arithmetic-101-10,self_consistency,1,True,False,6,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",1,68,85,0,0.4373272490047384
+arithmetic-101-10,self_consistency,2,True,False,6,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",2,136,174,67,0.7815594050043728
+arithmetic-101-10,self_consistency,3,True,False,6,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",3,204,267,134,1.1565566380158998
+arithmetic-101-10,self_consistency,4,True,False,6,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",4,272,356,201,1.5130546700092964
+arithmetic-101-10,self_consistency,5,True,False,6,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",5,340,445,268,1.8476702900079545
+arithmetic-101-10,self_consistency,6,True,False,6,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",6,408,534,335,2.1890881710278336
+arithmetic-101-10,self_consistency,7,True,False,6,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",7,476,623,402,2.5245064700138755
+arithmetic-101-10,self_consistency,8,True,False,6,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",8,544,716,469,2.8749185760098044
+arithmetic-101-10,self_consistency,9,True,False,6,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",9,612,806,536,3.2188991160073783
+arithmetic-101-10,self_consistency,10,True,False,6,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",10,680,899,603,3.573139837011695
+arithmetic-101-10,self_consistency,11,True,False,6,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",11,748,987,670,3.9040671390248463
+arithmetic-101-10,self_consistency,12,True,True,6,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",12,816,1024,737,4.060784646018874
+arithmetic-101-10,sequential,1,True,False,7,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",1,68,85,0,0.43641253499663435
+arithmetic-101-10,sequential,2,True,False,7,1676471578,5086,5086,True,FINAL: 5086,2,237,93,3,0.5011581860017031
+arithmetic-101-10,sequential,3,True,False,7,1676471578,5086,5086,True,"The previous solution is incorrect. Let's identify and correct the error.
+
+**Problem:**  
+Calculate $(61 + 29) \times (70 - 14) + 46$ exactly.
+
+**Previous Solution:**  
+FINAL: 5086
+
+**Error Analysis:**  
+- The calculation $(61 + 29) = 90$ is correct.  
+- $(70 - 14) = 56$ is correct.  
+- $90 \times 56 = 5040$ (correct).  
+- $5040 + 46 = 5086$ (this is **correct**).  
+
+**Conclusion:**  
+The previous solution is actually **correct**. The final answer is:
+
+**FINAL: 5086**",3,329,266,49,1.1664851329987869
+arithmetic-101-10,sequential,4,True,False,7,1676471578,5086,5086,True,FINAL: 5086,4,585,274,95,1.2438950539799407
+arithmetic-101-10,sequential,5,True,False,7,1676471578,5086,5086,True,FINAL: 5086,5,677,282,186,1.3051415819791146
+arithmetic-101-10,sequential,6,True,False,7,1676471578,5086,5086,True,FINAL: 5086,6,769,290,277,1.3411735809931997
+arithmetic-101-10,sequential,7,True,False,7,1676471578,5086,5086,True,FINAL: 5086,7,861,298,368,1.3772143999813125
+arithmetic-101-10,sequential,8,True,False,7,1676471578,5086,5086,True,FINAL: 5086,8,953,306,459,1.4123077580006793
+arithmetic-101-10,sequential,9,True,False,7,1676471578,5086,5086,True,FINAL: 5086,9,1045,314,550,1.4481733639840968
+arithmetic-101-10,sequential,10,True,False,7,1676471578,5086,5086,True,FINAL: 5086,10,1137,322,641,1.4842213029915001
+arithmetic-101-10,sequential,11,True,False,7,1676471578,5086,5086,True,FINAL: 5086,11,1229,330,732,1.5194102120003663
+arithmetic-101-10,sequential,12,True,False,7,1676471578,5086,5086,True,FINAL: 5086,12,1321,338,823,1.5553443989774678
+arithmetic-101-10,sequential,13,True,False,7,1676471578,5086,5086,True,FINAL: 5086,13,1413,346,914,1.5914081189839635
+arithmetic-101-10,sequential,14,True,False,7,1676471578,5086,5086,True,FINAL: 5086,14,1505,354,1005,1.6268285699770786
+arithmetic-101-10,sequential,15,True,False,7,1676471578,5086,5086,True,FINAL: 5086,15,1597,362,1096,1.6640940029756166
+arithmetic-101-10,sequential,16,True,True,7,1676471578,5086,5086,True,FINAL: 5086,16,1689,370,1187,1.70041051498265
+arithmetic-101-10,direct,1,True,True,8,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",1,68,85,0,0.4405780659872107
+arithmetic-101-10,scouts_d,1,True,False,9,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",2,301,166,3,0.8009507399983704
+arithmetic-101-10,scouts_d,2,False,True,9,1676471578,5086,5086,True,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",10,2320,1024,405,4.515158597001573

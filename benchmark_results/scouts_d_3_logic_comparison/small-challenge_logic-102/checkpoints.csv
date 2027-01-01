@@ -1,0 +1,108 @@
+problem_id,algorithm,generation,generation_complete,final,execution_order,llm_seed,expected,parsed,correct,answer,calls,input_tokens,output_tokens,cached_input_tokens,seconds
+logic-102-01,scouts_d_3_logic,1,True,True,1,1551104199,1,1,True,"Exhaustive constraint search establishes that Ben = 1 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 4, Ben = 1, Cora = 2, Dan = 3.
+Constraint checks:
+- Dan = 3 (satisfied)
+- Cora < Ada (satisfied)
+- Cora = Dan -1 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 1",3,1136,391,381,1.902281853981549
+logic-102-02,scouts_d_3_logic,1,True,True,1,1167126824,4,4,True,"Exhaustive constraint search establishes that Ben = 4 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 1, Ben = 4, Cora = 3, Dan = 2.
+Constraint checks:
+- Cora = Ada +2 (satisfied)
+- Cora = 3 (satisfied)
+- Cora < Ben (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 4",2,741,265,3,1.334347544994671
+logic-102-03,scouts_d_3_logic,1,True,True,1,653535550,3,3,True,"Exhaustive constraint search establishes that Dan = 3 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 4, Ben = 1, Cora = 2, Dan = 3.
+Constraint checks:
+- Ben < Cora (satisfied)
+- Cora = 2 (satisfied)
+- Dan = Ada -1 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 3",2,731,224,3,1.1599828070029616
+logic-102-04,scouts_d_3_logic,1,True,True,1,1138803606,3,3,True,"Exhaustive constraint search establishes that Ben = 3 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 4, Ben = 3, Cora = 1, Dan = 2.
+Constraint checks:
+- Ada = Cora +3 (satisfied)
+- Cora = Dan -1 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 3",2,699,203,3,1.090588958002627
+logic-102-05,scouts_d_3_logic,1,True,True,1,1342484485,1,1,True,"Exhaustive constraint search establishes that Dan = 1 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 2, Ben = 3, Cora = 4, Dan = 1.
+Constraint checks:
+- Dan < Ada (satisfied)
+- Cora = Ada +2 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 1",2,694,212,3,1.1344380649970844
+logic-102-06,scouts_d_3_logic,1,True,True,1,2122098722,5,5,True,"Exhaustive constraint search establishes that Ada = 5 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 5, Ben = 1, Cora = 3, Dan = 4, Eva = 2.
+Constraint checks:
+- Eva < Dan (satisfied)
+- Cora = 3 (satisfied)
+- Eva = 2 (satisfied)
+- Dan = 4 (satisfied)
+- Dan < Ada (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 5] (satisfied)
+
+FINAL: 5",2,816,282,3,1.4162541329860687
+logic-102-07,scouts_d_3_logic,1,True,True,1,1440196651,3,3,True,"Exhaustive constraint search establishes that Cora = 3 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 4, Ben = 1, Cora = 3, Dan = 2, Eva = 5.
+Constraint checks:
+- Eva = Cora +2 (satisfied)
+- Ada = 4 (satisfied)
+- Dan < Ada (satisfied)
+- Dan < Cora (satisfied)
+- Eva = Ben +4 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 5] (satisfied)
+
+FINAL: 3",2,841,314,3,1.5261101390060503
+logic-102-08,scouts_d_3_logic,1,True,True,1,1184231536,1,1,True,"Exhaustive constraint search establishes that Ben = 1 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 2, Ben = 1, Cora = 3, Dan = 4, Eva = 5.
+Constraint checks:
+- Dan = Ben +3 (satisfied)
+- Ada < Cora (satisfied)
+- Dan = Ada +2 (satisfied)
+- Ben < Eva (satisfied)
+- Ada = Cora -1 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 5] (satisfied)
+
+FINAL: 1",2,838,275,3,1.3681499059894122
+logic-102-09,scouts_d_3_logic,1,True,True,1,1648688144,1,1,True,"Exhaustive constraint search establishes that Ada = 1 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 1, Ben = 5, Cora = 3, Dan = 4, Eva = 2.
+Constraint checks:
+- Ben = Ada +4 (satisfied)
+- Cora = Ada +2 (satisfied)
+- Eva < Dan (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 5] (satisfied)
+
+FINAL: 1",2,752,248,3,1.2616154970019124
+logic-102-10,scouts_d_3_logic,1,True,True,1,1938193684,1,1,True,"Exhaustive constraint search establishes that Ben = 1 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 2, Ben = 1, Cora = 3, Dan = 4, Eva = 5.
+Constraint checks:
+- Cora < Eva (satisfied)
+- Ada < Eva (satisfied)
+- Cora = Dan -1 (satisfied)
+- Dan = Eva -1 (satisfied)
+- Ben < Cora (satisfied)
+- Ada = Cora -1 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 5] (satisfied)
+
+FINAL: 1",2,877,327,3,1.6915511210099794

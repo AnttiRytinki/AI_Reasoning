@@ -1,0 +1,4530 @@
+problem_id,algorithm,generation,phase,action,direction,scope,score,judge_valid,check,current_score,best_score,answer,calls,output_tokens,position,origin_position,step_sizes,distance,dimensions,dimensions_raw,detail,formulation,validation,feasible,objective_value,constraint_values,point_evaluations,expected,parsed,correct
+logic-101-01,scouts_d,1,initial,evaluate,,0,100,True,The solution correctly applies the constraints and identifies the only valid configuration where all positions are distinct. Ada is in position 4.,,100,"We are given the following constraints:
+
+1. **Ben is immediately before Cora.**  
+   → So, if Ben is in position $ B $, then Cora is in position $ B+1 $.
+
+2. **Ada is exactly 3 positions after Ben.**  
+   → So, if Ben is in position $ B $, then Ada is in position $ B+3 $.
+
+We are to determine **which position Ada occupies**, given that all four people are in positions 1 to 4, with no repeats.
+
+---
+
+### Step 1: List all possible positions for Ben and Cora
+
+From the first constraint, Ben must be in position $ B $, and Cora must be in $ B+1 $.  
+So possible values for $ B $ are 1, 2, 3 (since $ B+1 \leq 4 $).
+
+---
+
+### Step 2: Use the second constraint
+
+From the second constraint, Ada is 3 positions after Ben.  
+So Ada's position is $ B+3 $.
+
+We now check which values of $ B $ make $ B+3 \leq 4 $, and also that all positions are distinct.
+
+Let’s test possible values of $ B $:
+
+#### Case 1: Ben is in position 1  
+- Cora is in position 2  
+- Ada is in position $ 1+3 = 4 $  
+→ Positions: 1 (Ben), 2 (Cora), 3 (Dan), 4 (Ada)  
+→ All distinct, valid.
+
+#### Case 2: Ben is in position 2  
+- Cora is in position 3  
+- Ada is in position $ 2+3 = 5 $ → Invalid (position exceeds 4)
+
+#### Case 3: Ben is in position 3  
+- Cora is in position 4  
+- Ada is in position $ 3+3 = 6 $ → Invalid
+
+---
+
+### Final Valid Configuration
+
+Only **Case 1** is valid:
+
+- Ben in position 1  
+- Cora in position 2  
+- Ada in position 4  
+- Dan in position 3 (the only remaining position)
+
+---
+
+### Final Answer:
+
+**FINAL: 4**",2,507,,,,,,,,,,,,,,4,4,True
+logic-101-01,scouts_d,2,local,evaluate,continue,0,100,True,"The solution correctly applies the constraints. Ben must be in position 1, Cora in 2, Ada in 4, and Dan in 3. All constraints are satisfied, and the final answer is correct.",100,100,"To determine the position of **Ada**, we analyze the constraints:
+
+1. **Ben is immediately before Cora** → If Ben is in position $ B $, then Cora is in $ B+1 $.
+2. **Ada is exactly 3 positions after Ben** → If Ben is in position $ B $, then Ada is in $ B+3 $.
+
+We are given that all four people are in positions 1 to 4, and no one occupies the same position.
+
+---
+
+### Step 1: Try possible positions for Ben
+
+From constraint 1, Ben must be in position $ B $, and Cora in $ B+1 $. So valid values for $ B $ are 1, 2, or 3 (since $ B+1 \leq 4 $).
+
+Now apply constraint 2: Ada is in $ B+3 $. Check if this position is valid (i.e., $ B+3 \leq 4 $):
+
+- If $ B = 1 $: Ada is in $ 1+3 = 4 $ → Valid.
+- If $ B = 2 $: Ada is in $ 2+3 = 5 $ → Invalid.
+- If $ B = 3 $: Ada is in $ 3+3 = 6 $ → Invalid.
+
+Only **$ B = 1 $** is valid.
+
+---
+
+### Step 2: Construct the full lineup
+
+- Ben is in position 1  
+- Cora is in position 2  
+- Ada is in position 4  
+- Dan is in position 3 (only remaining position)
+
+All positions are unique and valid.
+
+---
+
+### Final Answer:
+
+**FINAL: 4**",4,919,,,,,,,,,,,,,,4,4,True
+logic-101-01,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,187,"{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}",,"{""verification depth"": 0.5, ""solver choice"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 1, ""grid_intervals"": 2}, {""name"": ""solver choice"", ""meaning"": ""Which solver to use"", ""kind"": ""categorical"", ""values"": [""backtracking"", ""constraint satisfaction"", ""recursive search""], ""initial"": ""backtracking"", ""weight"": 2, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""solver choice"",
+      ""meaning"": ""Which solver to use"",
+      ""kind"": ""categorical"",
+      ""values"": [""backtracking"", ""constraint satisfaction"", ""recursive search""],
+      ""initial"": ""backtracking"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""position"",
+      ""meaning"": ""The position Ada occupies"",
+      ""kind"": ""continuous"",
+      ""values"": [""1"", ""2"", ""3"", ""4""],
+      ""initial"": ""3"",
+      ""weight"": 3
+    }
+  ]
+}","Numeric dimensions require two bounds: {""name"": ""position"", ""meaning"": ""The position Ada occupies"", ""kind"": ""continuous"", ""values"": [""1"", ""2"", ""3"", ""4""], ""initial"": ""3"", ""weight"": 3}",,,,,,,4,,False
+logic-101-01,scouts_d_2,1,initial,evaluate,,coordinate,100,True,"The proposed solution is correct. The reasoning is sound and the final answer is logically derived from the constraints. The solution considers all possible positions for Ben and checks the constraints accordingly. The final position of Ada is determined to be position 4, which satisfies all given conditions.",,100,"We are given the following facts:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Ben is immediately before Cora.
+4. Ada is exactly 3 positions after Ben.
+
+We are to determine **which numbered position Ada occupies**.
+
+---
+
+### Step 1: Understand the constraints
+
+Let’s denote the positions as 1 (leftmost) to 4 (rightmost).
+
+From constraint 3:
+- Ben is immediately before Cora → So if Ben is in position $ x $, Cora must be in position $ x+1 $.
+
+From constraint 4:
+- Ada is exactly 3 positions after Ben → So if Ben is in position $ x $, Ada is in position $ x+3 $.
+
+Let’s write the positions for all 4 people as a list: $ [P1, P2, P3, P4] $, where each is one of Ada, Ben, Cora, Dan.
+
+Let’s denote the positions of the people as $ [A, B, C, D] $, where $ A, B, C, D $ are Ada, Ben, Cora, Dan in some order.
+
+From constraint 3:
+- $ B $ is immediately before $ C $ → So $ B < C $, and $ C = B + 1 $
+
+From constraint 4:
+- $ A = B + 3 $
+
+Since there are only 4 positions, and $ A = B + 3 $, the only possible values for $ B $ are 1 or 2 (since $ B + 3 \leq 4 $).
+
+Let’s test both possibilities for $ B $:
+
+---
+
+### Case 1: $ B = 1 $
+
+Then:
+- $ C = B + 1 = 2 $
+- $ A = B + 3 = 4 $
+
+So:
+- Ben is in position 1
+- Cora is in position 2
+- Ada is in position 4
+
+Now we have:
+- Position 1: Ben
+- Position 2: Cora
+- Position 4: Ada
+
+That leaves position 3 for Dan.
+
+So the arrangement is:
+- 1: Ben
+- 2: Cora
+- 3: Dan
+- 4: Ada
+
+This is a valid arrangement satisfying all constraints.
+
+---
+
+### Case 2: $ B = 2 $
+
+Then:",3,770,"{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}",,"{""verification depth"": 0.5, ""solver choice"": 1.0}",,,,,,,,,,,4,,False
+logic-101-01,scouts_d_2,2,local,unscored,solver choice: backtracking -> constraint satisfaction,coordinate,,,,100,100,"We are given the following constraints:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Ben is immediately before Cora.
+4. Ada is exactly 3 positions after Ben.
+
+We need to determine the position of Ada.
+
+---
+
+### Step 1: Understand the constraints
+
+Let’s denote the positions as 1 (leftmost) to 4 (rightmost).
+
+- ""Ben is immediately before Cora"" means that Ben and Cora must be adjacent, with Ben on the left.
+- ""Ada is exactly 3 positions after Ben"" means that Ada is 3 positions to the right of Ben.
+
+Let’s define:
+
+- Let $ B $ be the position of Ben.
+- Then Cora must be at position $ B + 1 $ (since Ben is immediately before Cora).
+- Ada is at position $ B + 3 $ (since she is 3 positions after Ben).
+
+Let’s write the constraints:
+
+- $ B + 3 \leq 4 $ (since Ada cannot be in position 5 or more)
+- $ B + 1 \leq 4 $ (since Cora cannot be in",4,1024,"{""verification depth"": ""medium"", ""solver choice"": ""constraint satisfaction""}","{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}","{""verification depth"": 0.5, ""solver choice"": 1.0}",0.6666666666666666,,,,,,,,,,4,,False
+logic-101-01,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,336,,,,,,,Attempt 1,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ben_before_Cora"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_after_Ben"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 3
+    },
+    {
+      ""name"": ""Unique_positions"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Unique_positions"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Unique_positions"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Unique_positions"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": ""None"",
+    ""sense"": ""minimize"",
+    ""coefficients"": []
+  }
+}",,,,,0,4,,False
+logic-101-01,scouts_d_3,1,formal,formalization_rejected,,formal,,,,,,,1,336,,,,,,,Coefficient count must match variable count,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ben_before_Cora"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_after_Ben"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 3
+    },
+    {
+      ""name"": ""Unique_positions"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Unique_positions"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Unique_positions"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Unique_positions"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": ""None"",
+    ""sense"": ""minimize"",
+    ""coefficients"": []
+  }
+}",,,,,0,4,,False
+logic-101-01,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,2,714,,,,,,,Attempt 2,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ben_before_Cora"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_after_Ben"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 3
+    },
+    {
+      ""name"": ""Unique_positions"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": ""="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ordering"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 4
+    },
+    {
+      ""name"": ""Ordering"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 4
+    },
+    {
+      ""name"": ""Ordering"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": ""<="",
+      ""rhs"": 4
+    },
+    {
+      ""name"": ""Ordering"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": ""<="",
+      ""rhs"": 4
+    }
+  ],
+  ""objective"": {
+    ""name"": ""None"",
+    ""sense"": ""minimize"",
+    ""coefficients"": []
+  }
+}",,,,,0,4,,False
+logic-101-01,scouts_d_3,1,formal,formalization_rejected,,formal,,,,,,,2,714,,,,,,,Coefficient count must match variable count,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ben_before_Cora"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_after_Ben"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 3
+    },
+    {
+      ""name"": ""Unique_positions"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": ""="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ordering"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 4
+    },
+    {
+      ""name"": ""Ordering"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 4
+    },
+    {
+      ""name"": ""Ordering"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": ""<="",
+      ""rhs"": 4
+    },
+    {
+      ""name"": ""Ordering"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": ""<="",
+      ""rhs"": 4
+    }
+  ],
+  ""objective"": {
+    ""name"": ""None"",
+    ""sense"": ""minimize"",
+    ""coefficients"": []
+  }
+}",,,,,0,4,,False
+logic-101-01,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,2,714,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,4,,False
+logic-101-01,scouts_d_3,1,space,discover,,coordinate,,,,,,,3,902,"{""verification depth"": ""medium"", ""solution method"": ""constraint satisfaction""}",,"{""verification depth"": 0.5, ""solution method"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solution method"", ""meaning"": ""Which solving strategy is used"", ""kind"": ""categorical"", ""values"": [""constraint satisfaction"", ""backtracking"", ""recursive search""], ""initial"": ""constraint satisfaction"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solution method"",
+      ""meaning"": ""Which solving strategy is used"",
+      ""kind"": ""categorical"",
+      ""values"": [""constraint satisfaction"", ""backtracking"", ""recursive search""],
+      ""initial"": ""constraint satisfaction"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""position"",
+      ""meaning"": ""The position Ada occupies"",
+      ""kind"": ""continuous"",
+      ""values"": [""1"", ""2"", ""3"", ""4""],
+      ""initial"": ""3"",
+      ""weight"": 1
+    }
+  ]
+}","Numeric dimensions require two bounds: {""name"": ""position"", ""meaning"": ""The position Ada occupies"", ""kind"": ""continuous"", ""values"": [""1"", ""2"", ""3"", ""4""], ""initial"": ""3"", ""weight"": 1}",,,,,,,4,,False
+logic-101-01,scouts_d_3,1,initial,unscored,,coordinate,,,,,,"We are given the following constraints:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Ben is immediately before Cora. (So Ben and Cora are consecutive, with Ben on the left.)
+4. Ada is exactly 3 positions after Ben.
+
+We are to determine **which numbered position Ada occupies**.
+
+---
+
+### Step 1: Understand the constraints
+
+Let’s assign positions 1 to 4 to the people. Let’s denote:
+
+- $ B $ = position of Ben",4,1024,"{""verification depth"": ""medium"", ""solution method"": ""constraint satisfaction""}",,"{""verification depth"": 0.5, ""solution method"": 1.0}",,,,,,,,,,,4,,False
+logic-101-02,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,301,,,,,,,Attempt 1,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ada_before_Dan"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Cora_before_Dan"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_before_Ben"",
+      ""coefficients"": [1, 1, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_before_Cora"",
+      ""coefficients"": [0, 1, 1, 1],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_pos"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Dan_pos"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [1]
+  }
+}",,,,,0,4,,False
+logic-101-02,scouts_d_3,1,formal,formalization_rejected,,formal,,,,,,,1,301,,,,,,,Coefficient count must match variable count,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ada_before_Dan"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Cora_before_Dan"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_before_Ben"",
+      ""coefficients"": [1, 1, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_before_Cora"",
+      ""coefficients"": [0, 1, 1, 1],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_pos"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Dan_pos"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [1]
+  }
+}",,,,,0,4,,False
+logic-101-02,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,2,602,,,,,,,Attempt 2,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ada_before_Dan"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Cora_before_Dan"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_before_Ben"",
+      ""coefficients"": [1, 1, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_before_Cora"",
+      ""coefficients"": [0, 1, 1, 1],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_pos"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Dan_pos"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [1]
+  }
+}",,,,,0,4,,False
+logic-101-02,scouts_d_3,1,formal,formalization_rejected,,formal,,,,,,,2,602,,,,,,,Coefficient count must match variable count,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ada_before_Dan"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Cora_before_Dan"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_before_Ben"",
+      ""coefficients"": [1, 1, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_before_Cora"",
+      ""coefficients"": [0, 1, 1, 1],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_pos"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Dan_pos"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [1]
+  }
+}",,,,,0,4,,False
+logic-101-02,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,2,602,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,4,,False
+logic-101-02,scouts_d_3,1,space,discover,,coordinate,,,,,,,3,790,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium"", ""solution uniqueness"": ""multiple""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5, ""solution uniqueness"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver efficiency"", ""meaning"": ""How quickly the solver can find a solution"", ""kind"": ""ordinal"", ""values"": [""slow"", ""medium"", ""fast""], ""initial"": ""medium"", ""weight"": 3, ""grid_intervals"": 2}, {""name"": ""solution uniqueness"", ""meaning"": ""Whether the solution is unique or not"", ""kind"": ""ordinal"", ""values"": [""unique"", ""multiple""], ""initial"": ""multiple"", ""weight"": 1, ""grid_intervals"": 1}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver efficiency"",
+      ""meaning"": ""How quickly the solver can find a solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""slow"", ""medium"", ""fast""],
+      ""initial"": ""medium"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""solution uniqueness"",
+      ""meaning"": ""Whether the solution is unique or not"",
+      ""kind"": ""ordinal"",
+      ""values"": [""unique"", ""multiple""],
+      ""initial"": ""multiple"",
+      ""weight"": 1
+    }
+  ]
+}",,,,,,,,4,,False
+logic-101-02,scouts_d_3,1,initial,unscored,,coordinate,,,,,,"We are given a set of constraints involving four people: Ada, Ben, Cora, and Dan, each occupying a unique position from 1 to 4 (left to right). We are to determine **which position Dan occupies**.
+
+---
+
+### Given Constraints:
+
+1. **Ada is somewhere before Dan.**
+2. **Cora is immediately before Dan.**
+3. **Ada is somewhere before Ben.**
+4. **Ben is somewhere before Cora.**
+
+We need to determine **Dan's position**.
+
+---
+
+### Step-by-step Reasoning:
+
+Let’s denote the positions as 1 (leftmost) to 4 (rightmost).
+
+We will use logical deduction to narrow down the possible positions of Dan.
+
+---
+
+### Step 1: Use Constraint 2: Cora is immediately before Dan.
+
+This means that **Cora and Dan are consecutive**, with Cora in the earlier position.
+
+So, possible positions for (Cora, Dan) are:
+
+- (1, 2)
+- (2, 3)
+- (3, 4)
+
+---
+
+### Step 2: Use Constraint 4: Ben is somewhere before Cora",4,1024,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium"", ""solution uniqueness"": ""multiple""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5, ""solution uniqueness"": 1.0}",,,,,,,,,,,4,,False
+logic-101-02,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,192,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver efficiency"", ""meaning"": ""How quickly the solver can find a solution"", ""kind"": ""ordinal"", ""values"": [""slow"", ""medium"", ""fast""], ""initial"": ""medium"", ""weight"": 1, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver efficiency"",
+      ""meaning"": ""How quickly the solver can find a solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""slow"", ""medium"", ""fast""],
+      ""initial"": ""medium"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""exact answer"",
+      ""meaning"": ""Whether the answer is exact and matches the required format"",
+      ""kind"": ""continuous"",
+      ""values"": [""exact"", ""inexact""],
+      ""initial"": ""exact"",
+      ""weight"": 3
+    }
+  ]
+}","could not convert string to float: 'exact': {""name"": ""exact answer"", ""meaning"": ""Whether the answer is exact and matches the required format"", ""kind"": ""continuous"", ""values"": [""exact"", ""inexact""], ""initial"": ""exact"", ""weight"": 3}",,,,,,,4,,False
+logic-101-02,scouts_d_2,1,initial,evaluate,,coordinate,0,False,"{
+  ""check"": ""The proposed solution is correct. The reasoning is sound and the constraints are properly analyzed. The only invalid case was Case 1, where Cora and Dan cannot both be in positions 1 and 2 due to the Ada < Dan constraint. The valid case is Case 2: Cora = 2, Dan = 3, and the remaining positions are 1 and 4 for Ada and Ben. The constraints are satisfied: Ada < Dan (Ada in 1), Ada < Ben (Ben in 4), Ben < Cora (Ben in 1 < Cora in 2).",,0,"To solve the problem, we need to determine the position of **Dan** in a line of 4 people: **Ada, Ben, Cora, Dan**, with the following constraints:
+
+1. **Ada is somewhere before Dan.**
+2. **Cora is immediately before Dan.**
+3. **Ada is somewhere before Ben.**
+4. **Ben is somewhere before Cora.**
+
+We will analyze the constraints step by step.
+
+---
+
+### Step 1: Understand the constraints
+
+Let’s denote the positions from left to right as 1 (leftmost) to 4 (rightmost).
+
+We are told:
+
+- **Cora is immediately before Dan** → This implies that Cora is in position $ x $, and Dan is in position $ x+1 $.
+- **Ada is before Dan** → So Ada must be in a position less than Dan’s.
+- **Ada is before Ben** → Ada must be in a position less than Ben’s.
+- **Ben is before Cora** → Ben must be in a position less than Cora’s.
+
+So, the key relationships are:
+
+- Cora → Dan (immediately)
+- Ada < Dan
+- Ada < Ben
+- Ben < Cora
+
+We need to find the position of Dan.
+
+---
+
+### Step 2: Try possible positions for Cora and Dan
+
+Since Cora is immediately before Dan, and there are only 4 positions, the only valid positions for Cora and Dan are:
+
+- Cora in 1, Dan in 2  
+- Cora in 2, Dan in 3  
+- Cora in 3, Dan in 4
+
+Let’s test these possibilities.
+
+---
+
+### Step 3: Test each possibility
+
+#### Case 1: Cora = 1, Dan = 2  
+This would mean Cora is in position 1, Dan in 2.
+
+Now we have:
+
+- Cora = 1, Dan = 2  
+- Remaining people: Ada, Ben  
+- Positions left: 3, 4
+
+From the constraints:
+
+- **Ada < Dan** → Ada < 2 → So Ada must be in position 1 or 2. But position 1 is Cora, and 2 is Dan → So Ada cannot be in 1 or 2 → No valid positions for Ada.  
+→ **Invalid**
+
+#### Case 2: Cora = 2, Dan = 3  
+Now we have:
+
+- Cora = 2, Dan",3,832,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5}",,,,,,,,,,,4,,False
+logic-101-02,scouts_d_2,2,local,unscored,verification depth: medium -> high,coordinate,,,,0,0,"We are given a set of constraints about the positions of four people: Ada, Ben, Cora, and Dan, who are in positions 1 to 4, each in a unique position.
+
+### Constraints:
+1. **Ada is somewhere before Dan.**
+2. **Cora is immediately before Dan.**
+3. **Ada is somewhere before Ben.**
+4. **Ben is somewhere before Cora.**
+
+We need to determine **which numbered position Dan occupies**.
+
+---
+
+### Step-by-step Reasoning:
+
+Let’s denote the positions as 1 (leftmost) to 4 (rightmost).
+
+We will try to find a permutation of the 4 people that satisfies all the constraints.
+
+#### Let’s list the constraints in logical form:
+
+- Ada < Dan (in position order)
+- Cora is immediately before Dan → Cora = Dan - 1
+- Ada < Ben
+- Ben < Cora
+
+Let’s test possible",4,1024,"{""verification depth"": ""high"", ""solver efficiency"": ""medium""}","{""verification depth"": ""medium"", ""solver efficiency"": ""medium""}","{""verification depth"": 0.5, ""solver efficiency"": 0.5}",0.3333333333333333,,,,,,,,,,4,,False
+logic-101-02,scouts_d,1,initial,evaluate,,0,100,True,The proposed solution is correct. The reasoning is sound and the constraints are properly evaluated. The final answer is Dan in position 3.,,100,"We are given the following constraints:
+
+1. **Ada is somewhere before Dan.**
+2. **Cora is immediately before Dan.**
+3. **Ada is somewhere before Ben.**
+4. **Ben is somewhere before Cora.**
+
+We need to determine the **exact position** of **Dan**, given that there are 4 people: Ada, Ben, Cora, Dan, in positions 1 to 4, no two people in the same position.
+
+---
+
+### Step-by-step analysis:
+
+Let’s denote the positions as positions 1 (leftmost) to 4 (rightmost).
+
+We need to find a permutation of [1, 2, 3, 4] such that:
+
+- Ada < Dan (i.e., Ada is to the left of Dan)
+- Cora is immediately before Dan (i.e., Cora is in position $ x $, Dan is in position $ x+1 $)
+- Ada < Ben
+- Ben < Cora
+
+Let’s list all possible valid arrangements that satisfy these constraints.
+
+---
+
+### Step 1: Try all possible arrangements of 4 people.
+
+There are $ 4! = 24 $ permutations.
+
+We'll test the constraints.
+
+---
+
+### Step 2: Try a few possible arrangements.
+
+Let’s try:
+
+**Option 1:**
+- Ada, Ben, Cora, Dan
+
+Check constraints:
+- Ada < Dan ✅
+- Cora is immediately before Dan? No (Cora is position 3, Dan is 4 → OK)
+- Ada < Ben ✅
+- Ben < Cora? No (Ben is 1, Cora is 3 → OK)
+
+So this arrangement **does not satisfy all constraints**.
+
+---
+
+**Option 2:**
+- Ada, Cora, Ben, Dan
+
+Check constraints:
+- Ada < Dan ✅
+- Cora is before Dan? Yes (position 2 vs 4)
+- Ada < Ben ✅
+- Ben < Cora? No (Ben is 3, Cora is 2 → Not valid)
+
+So this also doesn't work.
+
+---
+
+**Option 3:**
+- Ada, Cora, Dan, Ben
+
+Check constraints:
+- Ada < Dan ✅
+- Cora is before Dan? Yes (2 vs 3)
+- Ada < Ben? Yes (1 vs 3)
+- Ben < Cora? No (Ben is 4, Cora is 2)
+
+Still not valid.
+
+---
+
+**Option 4",2,556,,,,,,,,,,,,,,4,,False
+logic-101-03,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,430,,,,,,,Attempt 1,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ben_before_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_before_Ada"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_in_4"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_after_Cora"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_pos"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""Ada_pos"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Cora_pos"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_pos"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Dan_pos"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [1]
+  }
+}",,,,,0,3,,False
+logic-101-03,scouts_d_3,1,formal,formalization_rejected,,formal,,,,,,,1,430,,,,,,,Coefficient count must match variable count,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ben_before_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_before_Ada"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_in_4"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_after_Cora"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_pos"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""Ada_pos"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Cora_pos"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_pos"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Dan_pos"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [1]
+  }
+}",,,,,0,3,,False
+logic-101-03,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,2,741,,,,,,,Attempt 2,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ben_before_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_before_Ada"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_in_4"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_after_Cora"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_before_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Dan_pos"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [0, 0, 0, 0]
+  }
+}",,,,,0,3,,False
+logic-101-03,scouts_d_3,1,formal,formalization_rejected,,formal,,,,,,,2,741,,,,,,,Nonnegative variables cannot satisfy a negative resource bound,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ben_before_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_before_Ada"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_in_4"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_after_Cora"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_before_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Dan_pos"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [0, 0, 0, 0]
+  }
+}",,,,,0,3,,False
+logic-101-03,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,2,741,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,3,,False
+logic-101-03,scouts_d_3,1,space,discover,,coordinate,,,,,,,3,938,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver efficiency"", ""meaning"": ""How quickly the solver can find a solution"", ""kind"": ""ordinal"", ""values"": [""slow"", ""medium"", ""fast""], ""initial"": ""medium"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver efficiency"",
+      ""meaning"": ""How quickly the solver can find a solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""slow"", ""medium"", ""fast""],
+      ""initial"": ""medium"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""exact answer"",
+      ""meaning"": ""Whether the answer is exactly one number"",
+      ""kind"": ""continuous"",
+      ""values"": [""0"", ""1"", ""2"", ""3"", ""4""],
+      ""initial"": ""3"",
+      ""weight"": 1
+    }
+  ]
+}","Numeric dimensions require two bounds: {""name"": ""exact answer"", ""meaning"": ""Whether the answer is exactly one number"", ""kind"": ""continuous"", ""values"": [""0"", ""1"", ""2"", ""3"", ""4""], ""initial"": ""3"", ""weight"": 1}",,,,,,,3,,False
+logic-101-03,scouts_d_3,1,initial,unscored,,coordinate,,,,,,"We are given the following facts:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Ben is immediately before Dan.
+4. Dan is somewhere before Ada.
+5. Ada occupies position 4.
+6. Ada is exactly 3 positions after Cora.
+
+We are to determine **which numbered position does Dan occupy",4,1024,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5}",,,,,,,,,,,3,,False
+logic-101-03,scouts_d,1,initial,evaluate,,0,100,True,The proposed solution is correct.,,100,"We are given the following constraints:
+
+1. **Ben is immediately before Dan.**
+2. **Dan is somewhere before Ada.**
+3. **Ada occupies position 4.**
+4. **Ada is exactly 3 positions after Cora.**
+
+We are to determine **which position Dan occupies**.
+
+---
+
+### Step 1: Use the fourth constraint
+
+> **Ada is exactly 3 positions after Cora.**
+
+Since Ada is in position 4, Cora must be in position **1** (because 4 - 3 = 1).
+
+So:
+
+- **Cora is in position 1.**
+- **Ada is in position 4.**
+
+---
+
+### Step 2: Use the first constraint
+
+> **Ben is immediately before Dan.**
+
+This means Ben and Dan are in consecutive positions, with Ben first.
+
+So possible pairs are:
+
+- (1,2), (2,3), (3,4)
+
+But since Ada is in position 4, Dan cannot be in position 4.
+
+So possible pairs are:
+
+- (1,2), (2,3)
+
+Let’s test these.
+
+---
+
+### Step 3: Use the second constraint
+
+> **Dan is somewhere before Ada.**
+
+Since Ada is in position 4, Dan must be in position 1, 2, or 3.
+
+From the earlier possibilities, we saw:
+
+- If Ben and Dan are in (1,2), then Dan is in position 2.
+- If Ben and Dan are in (2,3), then Dan is in position 3.
+
+So both are valid.
+
+Now we need to test which one is consistent with all constraints.
+
+---
+
+### Step 4: Try both possibilities
+
+#### Case 1:
+- Cora: 1  
+- Ada: 4  
+- Ben and Dan: (1,2) → Dan in 2
+
+So positions would be:
+
+1: Cora  
+2: Ben  
+3: ?  
+4: Ada
+
+Remaining person: **Dan is in 2**, so person in 3 must be **Cora, Ada, or Ben** — but Ben and Cora are already placed, and Ada is in 4. So 3 must be **Dan**? No, Dan is in 2.
+
+Wait! This is a contradiction.
+
+Let’s try another arrangement.
+
+---
+
+#### Case 2:
+- Cora: 1  
+- Ada: 4  
+- Ben and Dan: (2,3) → Dan in 3",2,535,,,,,,,,,,,,,,3,,False
+logic-101-03,scouts_d,2,local,evaluate,continue,0,100,True,"The solution is correct. The constraints are all satisfied: Cora is in 1, Ada in 4, Ben in 2, Dan in 3. Ben is immediately before Dan, Dan is before Ada, and Ada is exactly 3 positions after Cora. All conditions are met.",100,100,"Let's analyze the constraints again and test each possible arrangement systematically.
+
+---
+
+### Given:
+- Ada is in position **4**.
+- Ada is **exactly 3 positions after Cora** → So Cora is in position **1**.
+- Ben is immediately **before** Dan.
+- Dan is **somewhere before Ada** (i.e., Dan is in positions 1, 2, or 3).
+
+---
+
+### Step 1: Fix known positions
+- Cora: 1  
+- Ada: 4  
+
+Remaining positions: 2, 3
+
+---
+
+### Step 2: Consider Ben and Dan placement
+
+We know Ben must be immediately before Dan, so possible placements are:
+
+- Ben in 2, Dan in 3  
+- Ben in 3, Dan in 4 (but Dan cannot be in 4, since Ada is in 4)
+
+So only valid placement is:
+
+- Ben in 2, Dan in 3
+
+---
+
+### Step 3: Check constraints
+
+- Ben is before Dan: ✅  
+- Dan is before Ada: ✅ (Dan is in 3, Ada is in 4)  
+- Cora is before Ada: ✅ (Cora is in 1, Ada is in 4)  
+- Ben is immediately before Dan: ✅  
+
+All constraints are satisfied.
+
+---
+
+### Final Position of Dan
+
+Dan is in **position 3**.
+
+---
+
+### Final Answer:
+**FINAL: 3**",4,917,,,,,,,,,,,,,,3,3,True
+logic-101-03,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,203,"{""verification depth"": ""medium"", ""solver strategy"": ""constraint satisfaction""}",,"{""verification depth"": 0.5, ""solver strategy"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver strategy"", ""meaning"": ""Which solving method to use (e.g., deduction, backtracking, constraint satisfaction)"", ""kind"": ""ordinal"", ""values"": [""deduction"", ""backtracking"", ""constraint satisfaction""], ""initial"": ""constraint satisfaction"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver strategy"",
+      ""meaning"": ""Which solving method to use (e.g., deduction, backtracking, constraint satisfaction)"",
+      ""kind"": ""ordinal"",
+      ""values"": [""deduction"", ""backtracking"", ""constraint satisfaction""],
+      ""initial"": ""constraint satisfaction"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""position"",
+      ""meaning"": ""The exact position Dan occupies"",
+      ""kind"": ""continuous"",
+      ""values"": [""1"", ""2"", ""3"", ""4""],
+      ""initial"": ""3"",
+      ""weight"": 1
+    }
+  ]
+}","Numeric dimensions require two bounds: {""name"": ""position"", ""meaning"": ""The exact position Dan occupies"", ""kind"": ""continuous"", ""values"": [""1"", ""2"", ""3"", ""4""], ""initial"": ""3"", ""weight"": 1}",,,,,,,3,,False
+logic-101-03,scouts_d_2,1,initial,evaluate,,coordinate,100,True,"The solution correctly applies all constraints. It deduces that Cora must be in position 1, Ada in 4, and Dan must be in position 2 (since Ben is in 1, Dan in 2). Ben is in 1, Dan in 2, Cora in 1, Ada in 4 — this satisfies all constraints. Dan is in position 2.",,100,"We are given the following constraints:
+
+1. **Ben is immediately before Dan** → So, if Ben is in position $ x $, Dan is in $ x+1 $.
+2. **Dan is somewhere before Ada** → Dan's position < Ada's position.
+3. **Ada occupies position 4** → Ada = 4.
+4. **Ada is exactly 3 positions after Cora** → Cora = Ada - 3 = 4 - 3 = 1. So Cora is in position 1.
+
+From (4), we know:
+- Cora = 1
+- Ada = 4
+
+From (1), Ben is immediately before Dan → So if Ben is in position $ x $, Dan is in $ x+1 $.
+
+From (2), Dan < Ada → Dan < 4 → So Dan cannot be in position 4.
+
+From (1), Dan must be in position $ x+1 $, so possible positions for Dan are 2, 3.
+
+Let’s test possible placements for Ben and Dan:
+
+### Case 1: Ben = 2, Dan = 3
+- Ben = 2, Dan = 3 (valid)
+- Cora = 1, Ada = 4
+- Remaining positions: 2 (Ben), 3 (Dan), 1 (Cora), 4 (Ada)
+- Remaining person: **Ada is in 4, Ben in 2, Dan in 3, Cora in 1** → Only position left is 5? No, positions are 1 to 4.
+
+So this case is invalid because all positions are filled, and no one is left.
+
+### Case 2: Ben = 1, Dan = 2
+- Ben = 1, Dan = 2 (valid)
+- Cora = 1, Ada = 4
+- So Cora is in position 1, Ben is in position 1 → Conflict! (Cora and Ben cannot both be in position 1)
+
+So this case is invalid.
+
+### Case 3: Ben = 3, Dan = 4
+- Ben = 3, Dan = 4 (valid)
+- Cora = 1, Ada = 4 → Conflict! (Dan and Ada both in 4)
+
+So this case is invalid.
+
+### Case 4: Ben = 2, Dan = 3 (already tried, invalid)
+
+### Only valid case:
+- Cora = 1",3,812,"{""verification depth"": ""medium"", ""solver strategy"": ""constraint satisfaction""}",,"{""verification depth"": 0.5, ""solver strategy"": 0.5}",,,,,,,,,,,3,,False
+logic-101-03,scouts_d_2,2,local,unscored,solver strategy: constraint satisfaction -> backtracking,coordinate,,,,100,100,"We are given the following facts:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Ben is immediately before Dan.
+4. Dan is somewhere before Ada.
+5. Ada occupies position 4.
+6. Ada is exactly 3 positions after Cora.
+
+We are to determine **which numbered position Dan occupies**.
+
+---
+
+### Step-by-step reasoning:
+
+#### Step 1: Use fact 5: Ada is in position 4.
+
+So, Ada is in position 4.
+
+#### Step 2: Use fact 6: Ada is exactly 3 positions after Cora.
+
+This means Cora is 3 positions before Ada.
+
+Since Ada is in position 4, Cora must be in position 1 (4 - 3 = 1).
+
+So, Cora is in position 1.
+
+#### Step 3: Use fact 4: Dan is somewhere before Ada.
+
+Since Ada is in position 4, Dan must",4,1024,"{""verification depth"": ""medium"", ""solver strategy"": ""backtracking""}","{""verification depth"": ""medium"", ""solver strategy"": ""constraint satisfaction""}","{""verification depth"": 0.5, ""solver strategy"": 0.5}",0.3,,,,,,,,,,3,,False
+logic-101-04,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,188,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium"", ""solution uniqueness"": ""multiple""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5, ""solution uniqueness"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver efficiency"", ""meaning"": ""How quickly the solver can find a solution"", ""kind"": ""ordinal"", ""values"": [""slow"", ""medium"", ""fast""], ""initial"": ""medium"", ""weight"": 1, ""grid_intervals"": 2}, {""name"": ""solution uniqueness"", ""meaning"": ""Whether the solution is unique or not"", ""kind"": ""ordinal"", ""values"": [""unique"", ""multiple""], ""initial"": ""multiple"", ""weight"": 1, ""grid_intervals"": 1}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver efficiency"",
+      ""meaning"": ""How quickly the solver can find a solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""slow"", ""medium"", ""fast""],
+      ""initial"": ""medium"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""solution uniqueness"",
+      ""meaning"": ""Whether the solution is unique or not"",
+      ""kind"": ""ordinal"",
+      ""values"": [""unique"", ""multiple""],
+      ""initial"": ""multiple"",
+      ""weight"": 1
+    }
+  ]
+}",,,,,,,,3,,False
+logic-101-04,scouts_d_2,1,initial,evaluate,,coordinate,100,True,"The proposed solution is correct. The reasoning is sound and follows logically. The constraints are applied correctly, and the final conclusion that Dan is in position 3 is valid.",,100,"We are given the following facts:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Cora is exactly 2 positions after Ben.
+4. Ada is somewhere before Ben.
+
+We are to determine **which numbered position Dan occupies**.
+
+---
+
+### Step 1: Understand the constraints
+
+From (3):  
+Cora is exactly 2 positions after Ben.  
+This means:  
+If Ben is in position $ x $, then Cora is in position $ x + 2 $.
+
+Possible values for Ben's position:
+
+- If Ben is in position 1 → Cora is in 3  
+- If Ben is in position 2 → Cora is in 4  
+- If Ben is in position 3 → Cora is in 5 (but 5 is invalid, since only 4 positions exist)  
+So only valid positions for Ben are 1 and 2.
+
+So possible Ben-Cora pairs:
+
+- (Ben: 1, Cora: 3)  
+- (Ben: 2, Cora: 4)
+
+---
+
+### Step 2: Apply the second constraint
+
+From (4): Ada is somewhere before Ben.
+
+So Ada must be in a position less than Ben's position.
+
+Let’s consider both cases.
+
+---
+
+#### Case 1: Ben is in position 1, Cora in 3  
+- Ben: 1  
+- Cora: 3  
+- Ada must be before Ben, so Ada must be in position 1 (but Ben is already there) → Not possible  
+→ **Invalid configuration**
+
+#### Case 2: Ben is in position 2, Cora in 4  
+- Ben: 2  
+- Cora: 4  
+- Ada must be before Ben → So Ada can be in 1 or 2  
+- Ben is in 2 → Ada must be in 1  
+→ So Ada is in 1, Ben in 2, Cora in 4  
+Then Dan must be in position 3 (since 1, 2, 4 are used)  
+→ Dan is in position 3
+
+---
+
+### Step 3: Verify uniqueness
+
+Are there other valid configurations?
+
+Let’s test if Dan could be in position 2 or 1.
+
+- If Dan is in 1: Then Ada must be before Ben. Ben can't be in 1 (already taken by Dan),",3,751,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium"", ""solution uniqueness"": ""multiple""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5, ""solution uniqueness"": 1.0}",,,,,,,,,,,3,,False
+logic-101-04,scouts_d_2,2,local,unscored,verification depth: medium -> high,coordinate,,,,100,100,"We are given the following facts:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4, numbered left to right.
+3. Cora is exactly 2 positions after Ben.
+4. Ada is somewhere before Ben.
+
+We are to determine **exactly which numbered position Dan occupies**.
+
+---
+
+### Step 1: Interpret the constraints
+
+From the first constraint:
+- Cora is exactly 2 positions after Ben.
+
+This means that if Ben is in position $ x $, then Cora is in position $ x + 2 $.
+
+From the second constraint:
+- Ada is somewhere before Ben.
+
+This means that Ada is in a position less than Ben's position.
+
+So, we need to find positions $ x $ and $ x + 2 $ for Ben and Cora, such that Ada is in a position less than $ x $.
+
+Let’s list all possible positions for Ben and Cora:
+
+- If Ben is in position 1, Cora would be in position 3 (1 + 2 = 3).
+- If Ben is in position 2, Cora would be in position 4 (2 + 2 = 4).
+- If Ben is in position 3, Cora would be in position 5,",4,1024,"{""verification depth"": ""high"", ""solver efficiency"": ""medium"", ""solution uniqueness"": ""multiple""}","{""verification depth"": ""medium"", ""solver efficiency"": ""medium"", ""solution uniqueness"": ""multiple""}","{""verification depth"": 0.5, ""solver efficiency"": 0.5, ""solution uniqueness"": 1.0}",0.25,,,,,,,,,,3,,False
+logic-101-04,scouts_d,1,initial,evaluate,,0,100,True,"The proposed solution correctly identifies the only valid configuration where all constraints are satisfied. Ben is in position 2, Cora in 4, and Ada in 1. Dan must be in the remaining position, which is 3. The solution is correct.",,100,"We are given the following constraints:
+
+1. **Cora is exactly 2 positions after Ben.**
+2. **Ada is somewhere before Ben.**
+3. There are 4 people: Ada, Ben, Cora, Dan, each in positions 1 to 4, no repeats.
+
+Let’s analyze step-by-step.
+
+---
+
+### Step 1: Understand the first condition
+
+**Cora is exactly 2 positions after Ben.**
+
+This means:
+
+- If Ben is in position $ x $, then Cora is in position $ x + 2 $.
+
+So possible positions for Ben and Cora:
+
+- Ben in 1 → Cora in 3  
+- Ben in 2 → Cora in 4  
+- Ben in 3 → Cora in 5 (invalid, since there are only 4 positions)  
+- Ben in 4 → Cora in 6 (invalid)
+
+So only two valid combinations:
+
+- (Ben: 1, Cora: 3)  
+- (Ben: 2, Cora: 4)
+
+---
+
+### Step 2: Apply the second condition
+
+**Ada is somewhere before Ben.**
+
+So Ada must be in a position **less than Ben's position**.
+
+So, if Ben is in position 1 → Ada must be in 0 (invalid) → Not possible  
+If Ben is in position 2 → Ada can be in 1  
+If Ben is in position 3 → Ada can be in 1 or 2  
+If Ben is in position 4 → Ada can be in 1, 2, or 3
+
+So valid positions for Ben and Ada:
+
+- Ben: 2 → Ada: 1  
+- Ben: 3 → Ada: 1 or 2  
+- Ben: 4 → Ada: 1, 2, or 3
+
+---
+
+### Step 3: Try each possible Ben and Cora pair, and see which fits all constraints.
+
+#### Case 1: Ben = 1, Cora = 3  
+- Ben is in 1  
+- Cora is in 3  
+- Ada must be before Ben → Ada must be in 0 (invalid) → Not possible
+
+#### Case 2: Ben = 2, Cora = 4  
+- Ben is in 2  
+- Cora is in 4  
+- Ada must be before Ben → Ada can be in 1
+
+So we have:
+
+- Ben = 2  
+- Cor",2,581,,,,,,,,,,,,,,3,,False
+logic-101-04,scouts_d,2,local,evaluate,continue,0,100,True,"The solution is logically sound and correctly applies the constraints. The final answer is 3, which satisfies all given conditions.",100,100,"Let's proceed with a **complete and logically sound solution** based on the given constraints.
+
+---
+
+### Step 1: Understand the constraints
+
+We are given:
+
+1. **Cora is exactly 2 positions after Ben.**
+   - So if Ben is in position $ x $, Cora is in $ x + 2 $.
+   - Valid positions:
+     - Ben = 1 → Cora = 3
+     - Ben = 2 → Cora = 4
+
+2. **Ada is somewhere before Ben.**
+   - So Ada's position < Ben's position.
+
+3. There are 4 people: Ada, Ben, Cora, Dan, in positions 1 to 4, no repeats.
+
+---
+
+### Step 2: Try the valid Ben and Cora combinations
+
+#### Case 1: Ben = 2, Cora = 4  
+- Ben = 2  
+- Cora = 4  
+- Ada must be before Ben → Ada can be in 1
+
+So far:
+- Ben = 2  
+- Cora = 4  
+- Ada = 1
+
+Remaining person: Dan  
+Remaining positions: 3
+
+So Dan must be in position **3**
+
+---
+
+### Step 3: Verify all constraints
+
+- Ben = 2  
+- Cora = 4  
+- Ada = 1  
+- Dan = 3  
+
+All positions are unique and valid.  
+- Cora is exactly 2 positions after Ben (2 → 4). ✅  
+- Ada is before Ben (1 < 2). ✅  
+
+All constraints are satisfied.
+
+---
+
+### Final Answer
+
+**FINAL: 3**",4,964,,,,,,,,,,,,,,3,3,True
+logic-101-04,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,299,,,,,,,Attempt 1,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Cora_after_Ben"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Ada_before_Ben"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Positions_unique"",
+      ""coefficients"": [1, 1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 4
+    },
+    {
+      ""name"": ""Dan_pos_valid"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_pos_valid"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": ""<="",
+      ""rhs"": 4
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Dan_pos"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [0]
+  }
+}",,,,,0,3,,False
+logic-101-04,scouts_d_3,1,formal,formalization_rejected,,formal,,,,,,,1,299,,,,,,,Coefficient count must match variable count,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Cora_after_Ben"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Ada_before_Ben"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Positions_unique"",
+      ""coefficients"": [1, 1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 4
+    },
+    {
+      ""name"": ""Dan_pos_valid"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_pos_valid"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": ""<="",
+      ""rhs"": 4
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Dan_pos"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [0]
+  }
+}",,,,,0,3,,False
+logic-101-04,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,2,607,,,,,,,Attempt 2,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Cora_after_Ben"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Ada_before_Ben"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Positions_unique"",
+      ""coefficients"": [1, 1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 4
+    },
+    {
+      ""name"": ""Dan_pos_valid"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_pos_valid"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": ""<="",
+      ""rhs"": 4
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Dan_pos"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [0, 0, 0, 1]
+  }
+}",,,,,0,3,,False
+logic-101-04,scouts_d_3,1,formal,formalization_unsupported,,formal,,,,,,,2,607,,,,,,,Finite variable bounds cannot be derived from the supplied resource constraints,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Cora_after_Ben"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Ada_before_Ben"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Positions_unique"",
+      ""coefficients"": [1, 1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 4
+    },
+    {
+      ""name"": ""Dan_pos_valid"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_pos_valid"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": ""<="",
+      ""rhs"": 4
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Dan_pos"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [0, 0, 0, 1]
+  }
+}",,,,,0,3,,False
+logic-101-04,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,2,607,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,3,,False
+logic-101-04,scouts_d_3,1,space,discover,,coordinate,,,,,,,3,800,"{""verification depth"": ""medium"", ""solver choice"": ""constraint satisfaction""}",,"{""verification depth"": 0.5, ""solver choice"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver choice"", ""meaning"": ""Which specific solver method to use"", ""kind"": ""ordinal"", ""values"": [""backtracking"", ""constraint satisfaction"", ""recursive search""], ""initial"": ""constraint satisfaction"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver choice"",
+      ""meaning"": ""Which specific solver method to use"",
+      ""kind"": ""ordinal"",
+      ""values"": [""backtracking"", ""constraint satisfaction"", ""recursive search""],
+      ""initial"": ""constraint satisfaction"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""position"",
+      ""meaning"": ""The exact position Dan occupies"",
+      ""kind"": ""continuous"",
+      ""values"": [""1"", ""2"", ""3"", ""4""],
+      ""initial"": ""3"",
+      ""weight"": 1
+    }
+  ]
+}","Numeric dimensions require two bounds: {""name"": ""position"", ""meaning"": ""The exact position Dan occupies"", ""kind"": ""continuous"", ""values"": [""1"", ""2"", ""3"", ""4""], ""initial"": ""3"", ""weight"": 1}",,,,,,,3,,False
+logic-101-04,scouts_d_3,1,initial,unscored,,coordinate,,,,,,"We are given the following facts:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4, numbered left to right.
+3. Cora is exactly 2 positions after Ben.
+4. Ada is somewhere before Ben.
+
+We are to determine **exactly which numbered position Dan occupies**.
+
+---
+
+### Step 1: Interpret the constraints
+
+From the first constraint:
+- Cora is exactly 2 positions after Ben.
+
+This means that if Ben is in position $ x $, then Cora is in position $ x + 2 $.
+
+From the second constraint:
+- Ada is somewhere before Ben.
+
+This means that Ada is in a position less than Ben's position.
+
+We need to find a valid arrangement of the 4 people in positions 1 to 4 that satisfies both constraints.
+
+---
+
+### Step 2: Enumerate possible positions for Ben and Cora
+
+Let’s consider all possible positions for Ben and Cora (since Cora is 2 positions after Ben):
+
+- If Ben is in position",4,1024,"{""verification depth"": ""medium"", ""solver choice"": ""constraint satisfaction""}",,"{""verification depth"": 0.5, ""solver choice"": 0.5}",,,,,,,,,,,3,,False
+logic-101-05,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,194,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver efficiency"", ""meaning"": ""How quickly the solver can find a solution"", ""kind"": ""ordinal"", ""values"": [""slow"", ""medium"", ""fast""], ""initial"": ""medium"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver efficiency"",
+      ""meaning"": ""How quickly the solver can find a solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""slow"", ""medium"", ""fast""],
+      ""initial"": ""medium"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""exact answer"",
+      ""meaning"": ""Whether the answer is exactly one value"",
+      ""kind"": ""continuous"",
+      ""values"": [""1"", ""2"", ""3"", ""4""],
+      ""initial"": ""2"",
+      ""weight"": 1
+    }
+  ]
+}","Numeric dimensions require two bounds: {""name"": ""exact answer"", ""meaning"": ""Whether the answer is exactly one value"", ""kind"": ""continuous"", ""values"": [""1"", ""2"", ""3"", ""4""], ""initial"": ""2"", ""weight"": 1}",,,,,,,2,,False
+logic-101-05,scouts_d_2,1,initial,evaluate,,coordinate,70,True,Let's analyze the constraints step by step and see if we can find a consistent assignment of positions that satisfies all the constraints.,,70,"We are given the following constraints:
+
+1. Ada is somewhere before Ben.
+2. Dan is immediately before Cora.
+3. Ada is somewhere before Dan.
+4. Cora is exactly 2 positions after Ada.
+
+We are to determine **which numbered position Dan occupies**.
+
+---
+
+### Step 1: Interpret the constraints
+
+Let’s denote the positions as $ P_1, P_2, P_3, P_4 $, from left to right (1 to 4).
+
+We need to assign each of the four people (Ada, Ben, Cora, Dan) to distinct positions such that all constraints are satisfied.
+
+---
+
+### Step 2: Translate constraints into logical conditions
+
+Let’s denote the positions as $ P_1 < P_2 < P_3 < P_4 $ (positions 1 to 4, left to right).
+
+#### Constraint 4: Cora is exactly 2 positions after Ada  
+This means:  
+$$
+\text{Ada's position} + 2 = \text{Cora's position}
+$$
+
+So if Ada is in position $ x $, then Cora is in $ x+2 $.  
+Since positions are from 1 to 4, $ x+2 $ must also be ≤ 4, so $ x \leq 2 $.
+
+Possible values for Ada:
+- Ada in position 1 → Cora in position 3
+- Ada in position 2 → Cora in position 4
+
+So, possible Ada-Cora pairs: (1,3) or (2,4)
+
+---
+
+### Step 3: Apply constraint 2: Dan is immediately before Cora  
+This means:  
+$$
+\text{Dan's position} + 1 = \text{Cora's position}
+$$
+
+So if Cora is in position $ y $, then Dan is in $ y-1 $.
+
+From earlier, possible Cora positions are 3 or 4.
+
+- If Cora is in position 3 → Dan is in position 2
+- If Cora is in position 4 → Dan is in position 3
+
+So, possible Dan-Cora pairs: (2,3) or (3,4)
+
+---
+
+### Step 4: Apply constraint 1: Ada is somewhere before Ben  
+This means Ada < Ben
+
+So if Ada is in position 1 → Ben can be in 2, 3, or 4  
+If Ada is in position 2 → Ben can",3,753,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5}",,,,,,,,,,,2,,False
+logic-101-05,scouts_d_2,2,local,unscored,solver efficiency: medium -> fast,coordinate,,,,70,70,"We are given a logic puzzle with 4 people: Ada, Ben, Cora, Dan. Each occupies a unique position from 1 to 4, left to right.
+
+We are to determine **which numbered position Dan occupies**, given the following constraints:
+
+1. **Ada is somewhere before Ben.**
+2. **Dan is immediately before Cora.**
+3. **Ada is somewhere before Dan.**
+4. **Cora is exactly 2 positions after Ada.**
+
+Let's analyze the constraints step by step.
+
+---
+
+### Step 1: List all possible positions for Ada and Cora
+
+From constraint 4: **Cora is exactly 2 positions after Ada**  
+This implies that Ada must be in position **1**, and Cora in position **3**;  
+Or Ada in position **2**, Cora in position **4**.
+
+So, possible (Ada, Cora) pairs are:
+- (1, 3)
+- (2, 4)
+
+---
+
+### Step 2: Apply constraint 2: **Dan is immediately before Cora**
+
+This means that Dan must be in position **n**, and Cora in position **n+1**.
+
+From above, possible (Cora, Dan) pairs are:
+- (3, 2) → Cora in 3, Dan in",4,1024,"{""verification depth"": ""medium"", ""solver efficiency"": ""fast""}","{""verification depth"": ""medium"", ""solver efficiency"": ""medium""}","{""verification depth"": 0.5, ""solver efficiency"": 0.5}",0.3,,,,,,,,,,2,,False
+logic-101-05,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,266,,,,,,,Attempt 1,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada"",
+    ""Ben"",
+    ""Cora"",
+    ""Dan""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ada_before_Ben"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_immediately_before_Cora"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_before_Dan"",
+      ""coefficients"": [1, 0, 0, 1],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Cora_after_Ada"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    }
+  ],
+  ""objective"": {
+    ""name"": ""position_Dan"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [0, 0, 0, 0]
+  }
+}",,,,,0,2,,False
+logic-101-05,scouts_d_3,1,formal,formalization_unsupported,,formal,,,,,,,1,266,,,,,,,Finite variable bounds cannot be derived from the supplied resource constraints,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada"",
+    ""Ben"",
+    ""Cora"",
+    ""Dan""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ada_before_Ben"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_immediately_before_Cora"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_before_Dan"",
+      ""coefficients"": [1, 0, 0, 1],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Cora_after_Ada"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    }
+  ],
+  ""objective"": {
+    ""name"": ""position_Dan"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [0, 0, 0, 0]
+  }
+}",,,,,0,2,,False
+logic-101-05,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,1,266,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,2,,False
+logic-101-05,scouts_d_3,1,space,discover,,coordinate,,,,,,,2,454,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium"", ""solution uniqueness"": ""multiple""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5, ""solution uniqueness"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver efficiency"", ""meaning"": ""How quickly the solver can find a solution"", ""kind"": ""ordinal"", ""values"": [""slow"", ""medium"", ""fast""], ""initial"": ""medium"", ""weight"": 3, ""grid_intervals"": 2}, {""name"": ""solution uniqueness"", ""meaning"": ""Whether the solution is unique or not"", ""kind"": ""ordinal"", ""values"": [""unique"", ""multiple""], ""initial"": ""multiple"", ""weight"": 1, ""grid_intervals"": 1}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver efficiency"",
+      ""meaning"": ""How quickly the solver can find a solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""slow"", ""medium"", ""fast""],
+      ""initial"": ""medium"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""solution uniqueness"",
+      ""meaning"": ""Whether the solution is unique or not"",
+      ""kind"": ""ordinal"",
+      ""values"": [""unique"", ""multiple""],
+      ""initial"": ""multiple"",
+      ""weight"": 1
+    }
+  ]
+}",,,,,,,,2,,False
+logic-101-05,scouts_d_3,1,initial,evaluate,,coordinate,0,False,"{
+  ""check"": ""The proposed solution correctly applies all the constraints and logically deduces that Dan must be in position 2. The reasoning is sound, and all constraints are satisfied in the case where Ada is in position 1, Cora in 3, Dan in 2",,0,"We are given the following facts:
+
+1. Ada is somewhere before Ben.
+2. Dan is immediately before Cora.
+3. Ada is somewhere before Dan.
+4. Cora is exactly 2 positions after Ada.
+
+We are to find **which numbered position Dan occupies**.
+
+---
+
+### Step 1: List the people and positions
+People: Ada, Ben, Cora, Dan  
+Positions: 1, 2, 3, 4 (left to right)
+
+We need to assign each person to a unique position such that all the constraints are satisfied.
+
+---
+
+### Step 2: Apply the constraints
+
+#### Constraint 4: Cora is exactly 2 positions after Ada  
+This means:
+- If Ada is in position $ x $, then Cora is in position $ x + 2 $.
+
+So possible positions for Ada are:
+- Ada in 1 → Cora in 3  
+- Ada in 2 → Cora in 4  
+- Ada in 3 → Cora in 5 (invalid, since there are only 4 positions)
+
+Thus, **Ada must be in 1 or 2**, and Cora must be in 3 or 4, respectively.
+
+#### Constraint 3: Ada is somewhere before Dan  
+So Dan must be in a position greater than Ada's position.
+
+#### Constraint 2: Dan is immediately before Cora  
+So Dan is in position $ x $, and Cora is in $ x + 1 $.
+
+#### Constraint 1: Ada is somewhere before Ben  
+So Ben must be in a position greater than Ada's position.
+
+---
+
+### Step 3: Try combinations
+
+#### Case 1: Ada is in position 1  
+Then Cora is in position 3 (from constraint 4).  
+From constraint 2: Dan is immediately before Cora → Dan is in position 2.  
+From constraint 3: Ada (1) is before Dan (2) → OK.  
+From constraint 1: Ada (1) is before Ben → Ben must be in 3 or 4.  
+But Cora is in 3, so Ben can't be in 3.  
+So Ben must be in 4.
+
+Positions:
+- 1: Ada  
+- 2: Dan  
+- 3: Cora  
+- 4: Ben  
+
+All constraints satisfied.  
+Dan is in position **2**.
+
+---
+
+### Step 4: Try other possible positions for Ada
+
+#### Case 2: Ada is",4,1024,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium"", ""solution uniqueness"": ""multiple""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5, ""solution uniqueness"": 1.0}",,,,,,,,,,,2,,False
+logic-101-05,scouts_d,1,initial,evaluate,,0,0,False,"{
+  ""check"": ""Let's analyze the constraints again with the values we found when A = 1: A = 1, D = 2, C = 3, B > 1. Since all positions must be distinct, B can be 2, 3, or 4. But D is already 2, and C is 3, so B must be 4. So the positions would be: A=1, D=2, C=3, B=4. This satisfies all constraints: Ada (1) is before Ben (4), Dan (2) is immediately before Cor",,0,"We are given the following constraints:
+
+1. **Ada is somewhere before Ben.**
+2. **Dan is immediately before Cora.**
+3. **Ada is somewhere before Dan.**
+4. **Cora is exactly 2 positions after Ada.**
+
+We need to determine **which numbered position Dan occupies**.
+
+---
+
+### Step 1: Interpret the constraints
+
+Let’s denote the positions as 1 (leftmost) to 4 (rightmost).
+
+Let’s define:
+
+- **A = Ada**
+- **B = Ben**
+- **C = Cora**
+- **D = Dan**
+
+Constraints:
+
+1. **A < B** (Ada is before Ben)
+2. **D = C - 1** (Dan is immediately before Cora)
+3. **A < D** (Ada is before Dan)
+4. **C = A + 2** (Cora is exactly 2 positions after Ada)
+
+---
+
+### Step 2: Use the constraints to find possible positions
+
+From constraint 4:  
+**Cora is 2 positions after Ada**  
+So:  
+$$
+C = A + 2
+$$
+
+From constraint 2:  
+**Dan is immediately before Cora**  
+So:  
+$$
+D = C - 1 = (A + 2) - 1 = A + 1
+$$
+
+So:
+$$
+D = A + 1
+$$
+
+From constraint 3:  
+**Ada is before Dan**  
+$$
+A < D = A + 1
+$$  
+This is always true, so no additional info.
+
+From constraint 1:  
+**Ada is before Ben**  
+So:  
+$$
+A < B
+$$
+
+We now have:
+- $ D = A + 1 $
+- $ C = A + 2 $
+- $ B > A $
+
+We also know that all 4 people are in different positions (1 to 4), so:
+
+$$
+A, B, C, D \in \{1, 2, 3, 4\}, \text{ all distinct}
+$$
+
+Let’s try all possible values of $ A $, and see if we can find a valid configuration.
+
+---
+
+### Step 3: Try possible values for A
+
+Let’s try $ A = 1 $:
+
+- Then:
+  - $ D = A + 1 = 2 $
+  - $ C = A + 2 = 3 $
+  - $ B > A =",2,640,,,,,,,,,,,,,,2,,False
+logic-101-06,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,195,"{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}",,"{""verification depth"": 0.5, ""solver choice"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver choice"", ""meaning"": ""Which solver method to use"", ""kind"": ""ordinal"", ""values"": [""backtracking"", ""constraint satisfaction"", ""recursive search""], ""initial"": ""backtracking"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver choice"",
+      ""meaning"": ""Which solver method to use"",
+      ""kind"": ""ordinal"",
+      ""values"": [""backtracking"", ""constraint satisfaction"", ""recursive search""],
+      ""initial"": ""backtracking"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""position"",
+      ""meaning"": ""The exact position Ada occupies"",
+      ""kind"": ""continuous"",
+      ""values"": [""1"", ""2"", ""3"", ""4"", ""5""],
+      ""initial"": ""3"",
+      ""weight"": 1
+    }
+  ]
+}","Numeric dimensions require two bounds: {""name"": ""position"", ""meaning"": ""The exact position Ada occupies"", ""kind"": ""continuous"", ""values"": [""1"", ""2"", ""3"", ""4"", ""5""], ""initial"": ""3"", ""weight"": 1}",,,,,,,5,,False
+logic-101-06,scouts_d_2,1,initial,evaluate,,coordinate,100,True,"The proposed solution is logically sound and correctly applies all the constraints. It systematically considers the positions of Cora and Dan, and then deduces the positions of Eva, Ben, and Ada based on the constraints. The final conclusion that Ada must be in position 3 is consistent with all the constraints. The solution is fully correct.",,100,"We are given the following constraints:
+
+1. **Eva is somewhere before Dan.**
+2. **Dan is exactly 2 positions after Cora.**
+3. **Dan is somewhere before Ada.**
+4. **Cora is somewhere before Eva.**
+5. **Ben is somewhere before Cora.**
+
+We need to determine **which numbered position Ada occupies**, with positions 1 to 5, and each person occupies a different position.
+
+---
+
+### Step 1: Interpret the constraints
+
+Let’s translate the constraints into logical conditions:
+
+- From (2): Dan is exactly 2 positions after Cora → $ \text{Dan} = \text{Cora} + 2 $
+- From (4): Cora is before Eva → $ \text{Cora} < \text{Eva} $
+- From (1): Eva is before Dan → $ \text{Eva} < \text{Dan} $
+- From (3): Dan is before Ada → $ \text{Dan} < \text{Ada} $
+- From (5): Ben is before Cora → $ \text{Ben} < \text{Cora} $
+
+---
+
+### Step 2: Use constraints to narrow down possible positions
+
+We need to assign positions 1 to 5 to Ada, Ben, Cora, Dan, Eva such that all constraints are satisfied.
+
+Let’s try possible placements:
+
+#### Try position 3 for Cora:
+- Then Dan must be at position 5 (since Dan is 2 positions after Cora).
+- From (1): Eva must be before Dan (i.e., Eva < 5) → possible.
+- From (4): Cora (3) < Eva → Eva must be at 1, 2, or 3. But Cora is at 3, so Eva must be at 1 or 2.
+- From (5): Ben must be before Cora (i.e., Ben < 3) → Ben can be at 1 or 2.
+- From (3): Dan (5) must be before Ada → Ada > 5 → impossible.
+
+So this configuration is **invalid**.
+
+---
+
+#### Try position 2 for Cora:
+- Dan is at 4 (2 + 2 = 4)
+- From (1): Eva < 4 → Eva can be at 1, 2, 3
+- From (4): Cora (2) < Eva → Eva > 2 → Eva",3,790,"{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}",,"{""verification depth"": 0.5, ""solver choice"": 0.5}",,,,,,,,,,,5,,False
+logic-101-06,scouts_d_2,2,local,unscored,solver choice: backtracking -> constraint satisfaction,coordinate,,,,100,100,"We are given a logic puzzle involving 5 people: Ada, Ben, Cora, Dan, Eva.
+
+We are to determine **which numbered position Ada occupies**, given the following constraints:
+
+1. **Eva is somewhere before Dan.**
+2. **Dan is exactly 2 positions after Cora.**
+3. **Dan is somewhere before Ada.**
+4. **Cora is somewhere before Eva.**
+5. **Ben is somewhere before Cora.**
+
+---
+
+### Step 1: Interpret the constraints
+
+Let’s translate the constraints into logical relationships:
+
+1. **Eva < Dan** (Eva is to the left of Dan)
+2. **Dan = Cora + 2** (Dan is two positions after Cora)
+3. **Dan < Ada** (Dan is to the left of Ada)
+4. **Cora < Eva** (Cora is to the left of Eva)
+5. **Ben < Cora** (Ben is to the left of Cora)
+
+We will represent the positions as a list from 1 (leftmost) to 5 (rightmost), and try to find a permutation of [",4,1024,"{""verification depth"": ""medium"", ""solver choice"": ""constraint satisfaction""}","{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}","{""verification depth"": 0.5, ""solver choice"": 0.5}",0.3,,,,,,,,,,5,,False
+logic-101-06,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,294,,,,,,,Attempt 1,"{
+  ""kind"": ""unsupported"",
+  ""variables"": [
+    ""Ada"",
+    ""Ben"",
+    ""Cora"",
+    ""Dan""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Eva_before_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_after_Cora"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_before_Ada"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Cora_before_Eva"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_before_Cora"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": """",
+    ""sense"": ""minimize"",
+    ""coefficients"": []
+  }
+}",,,,,0,5,,False
+logic-101-06,scouts_d_3,1,formal,formalization_unsupported,,formal,,,,,,,1,294,,,,,,,No supported nonnegative-integer linear model identified,"{
+  ""kind"": ""unsupported"",
+  ""variables"": [
+    ""Ada"",
+    ""Ben"",
+    ""Cora"",
+    ""Dan""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Eva_before_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_after_Cora"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_before_Ada"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Cora_before_Eva"",
+      ""coefficients"": [0, 0, 1, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_before_Cora"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": """",
+    ""sense"": ""minimize"",
+    ""coefficients"": []
+  }
+}",,,,,0,5,,False
+logic-101-06,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,1,294,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,5,,False
+logic-101-06,scouts_d_3,1,space,discover,,coordinate,,,,,,,2,483,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium"", ""solution uniqueness"": ""multiple""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5, ""solution uniqueness"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver efficiency"", ""meaning"": ""How quickly the solver can find a valid solution"", ""kind"": ""ordinal"", ""values"": [""slow"", ""medium"", ""fast""], ""initial"": ""medium"", ""weight"": 3, ""grid_intervals"": 2}, {""name"": ""solution uniqueness"", ""meaning"": ""Whether the solution is unique or not"", ""kind"": ""ordinal"", ""values"": [""unique"", ""multiple""], ""initial"": ""multiple"", ""weight"": 1, ""grid_intervals"": 1}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver efficiency"",
+      ""meaning"": ""How quickly the solver can find a valid solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""slow"", ""medium"", ""fast""],
+      ""initial"": ""medium"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""solution uniqueness"",
+      ""meaning"": ""Whether the solution is unique or not"",
+      ""kind"": ""ordinal"",
+      ""values"": [""unique"", ""multiple""],
+      ""initial"": ""multiple"",
+      ""weight"": 1
+    }
+  ]
+}",,,,,,,,5,,False
+logic-101-06,scouts_d_3,1,initial,evaluate,,coordinate,0,False,"{
+  ""check"": ""The proposed solution is correct. The constraints are logically consistent and lead to a unique solution for Ada's position. The",,0,"We are given a problem with 5 people: Ada, Ben, Cora, Dan, Eva. Each occupies a unique position from 1 to 5, left to right.
+
+We are told the following constraints:
+
+1. **Eva is somewhere before Dan.**
+2. **Dan is exactly 2 positions after Cora.**
+3. **Dan is somewhere before Ada.**
+4. **Cora is somewhere before Eva.**
+5. **Ben is somewhere before Cora.**
+
+We are to determine **which numbered position Ada occupies**, and we are told that the solution is **unique**.
+
+---
+
+### Step 1: Interpret the constraints
+
+Let’s translate the constraints into logical relationships.
+
+From (2): **Dan is exactly 2 positions after Cora**  
+→ This means:  
+$$
+\text{Dan's position} = \text{Cora's position} + 2
+$$
+
+From (4): **Cora is somewhere before Eva**  
+→ So:  
+$$
+\text{Cora's position} < \text{Eva's position}
+$$
+
+From (1): **Eva is somewhere before Dan**  
+→ So:  
+$$
+\text{Eva's position} < \text{Dan's position}
+$$
+
+From (3): **Dan is somewhere before Ada**  
+→ So:  
+$$
+\text{Dan's position} < \text{Ada's position}
+$$
+
+From (5): **Ben is somewhere before Cora**  
+→ So:  
+$$
+\text{Ben's position} < \text{Cora's position}
+$$
+
+---
+
+### Step 2: Find possible positions for Cora and Dan
+
+From (2):  
+$$
+\text{Dan's position} = \text{Cora's position} + 2
+$$
+
+Let’s try possible values for Cora’s position (from 1 to 3, because Dan must be at least 3 to be 2 positions after Cora, and Dan must be before Ada).
+
+#### Case 1: Cora = 1  
+→ Dan = 3  
+→ Ada > 3 → Ada = 4 or 5
+
+From (4): Cora < Eva → 1 < Eva → Eva = 2, 3, 4, or 5  
+From (1): Eva < Dan = 3 → Eva = 2
+
+So Eva = 2, Dan = 3, Cora =",4,1024,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium"", ""solution uniqueness"": ""multiple""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5, ""solution uniqueness"": 1.0}",,,,,,,,,,,5,,False
+logic-101-06,scouts_d,1,initial,evaluate,,0,100,True,Let's verify the solution step by step.,,100,"We are given the following constraints:
+
+1. **Eva is somewhere before Dan.**
+2. **Dan is exactly 2 positions after Cora.**
+3. **Dan is somewhere before Ada.**
+4. **Cora is somewhere before Eva.**
+5. **Ben is somewhere before Cora.**
+
+We are to find **which numbered position Ada occupies**.
+
+---
+
+### Step 1: List the people
+
+People: Ada, Ben, Cora, Dan, Eva
+
+Positions: 1, 2, 3, 4, 5 (left to right)
+
+---
+
+### Step 2: Translate constraints into relations
+
+From constraint 2:  
+**Dan is exactly 2 positions after Cora**  
+→ Dan = Cora + 2  
+So, if Cora is in position **x**, then Dan is in position **x + 2**
+
+From constraint 5:  
+**Ben is somewhere before Cora**  
+→ Ben < Cora
+
+From constraint 4:  
+**Cora is somewhere before Eva**  
+→ Cora < Eva
+
+From constraint 1:  
+**Eva is somewhere before Dan**  
+→ Eva < Dan
+
+From constraint 3:  
+**Dan is somewhere before Ada**  
+→ Dan < Ada
+
+---
+
+### Step 3: Try possible positions for Cora and Dan
+
+We need to find positions for Cora and Dan such that:
+
+- Dan = Cora + 2  
+- Ben < Cora  
+- Cora < Eva  
+- Eva < Dan  
+- Dan < Ada
+
+Let’s test possible values for Cora (from 1 to 3, since Dan = Cora + 2 must be ≤ 5).
+
+#### Try Cora = 1 → Dan = 3
+
+- Dan = 3
+- Ben < 1 → impossible (no position < 1)
+→ Invalid
+
+#### Try Cora = 2 → Dan = 4
+
+- Dan = 4
+- Ben < 2 → Ben can be 1
+- Cora = 2 < Eva → Eva > 2
+- Eva < Dan = 4 → Eva < 4 → Eva = 3
+- Dan = 4 < Ada → Ada > 4 → Ada = 5
+
+So far:
+- Cora = 2
+- Dan = 4
+- Ben = 1 (since Ben < 2)
+- Eva = 3 (since Cora < Eva)
+- Ada = 5",2,538,,,,,,,,,,,,,,5,,False
+logic-101-06,scouts_d,2,local,evaluate,continue,0,100,True,"The solution correctly applies all constraints and arrives at the conclusion that Ada occupies position 5. All constraints are satisfied, and the reasoning is logically sound.",100,100,"We are given the following constraints:
+
+1. **Eva < Dan**  
+2. **Dan = Cora + 2**  
+3. **Ben < Cora**  
+4. **Cora < Eva**  
+5. **Dan < Ada**
+
+---
+
+### Step 4: Try Cora = 2 → Dan = 4
+
+- Cora = 2  
+- Dan = 4  
+- Ben < 2 → Ben = 1  
+- Cora = 2 < Eva → Eva > 2 → Eva = 3 or 4  
+- Eva < Dan = 4 → Eva < 4 → Eva = 3  
+- Dan = 4 < Ada → Ada > 4 → Ada = 5
+
+So far, we have:
+
+- Cora = 2  
+- Dan = 4  
+- Ben = 1  
+- Eva = 3  
+- Ada = 5
+
+---
+
+### Step 5: Check all constraints
+
+1. **Eva < Dan**: 3 < 4 ✅  
+2. **Dan = Cora + 2**: 4 = 2 + 2 ✅  
+3. **Ben < Cora**: 1 < 2 ✅  
+4. **Cora < Eva**: 2 < 3 ✅  
+5. **Dan < Ada**: 4 < 5 ✅  
+
+All constraints are satisfied.
+
+---
+
+### Final Answer:
+
+**Ada occupies position 5.**
+
+FINAL: 5",4,893,,,,,,,,,,,,,,5,5,True
+logic-101-07,scouts_d,1,initial,evaluate,,0,100,True,Let's analyze the constraints again with the derived relationships:,,100,"We are given a set of constraints about the positions of 5 people: Ada, Ben, Cora, Dan, and Eva, who are in positions 1 to 5, with each in a different position.
+
+Let’s define the positions as 1 (leftmost) to 5 (rightmost).
+
+---
+
+### Given Constraints:
+
+1. **Ada is exactly 2 positions after Eva.**
+   ⇒ Ada = Eva + 2
+
+2. **Eva is somewhere before Ben.**
+   ⇒ Eva < Ben
+
+3. **Cora is exactly 2 positions after Dan.**
+   ⇒ Cora = Dan + 2
+
+4. **Ben is exactly 4 positions after Dan.**
+   ⇒ Ben = Dan + 4
+
+We need to find **which position Ben occupies**.
+
+---
+
+### Step 1: Let’s define variables
+
+Let’s denote the positions as numbers from 1 to 5.
+
+Let’s define:
+- $ A $ = position of Ada
+- $ B $ = position of Ben
+- $ C $ = position of Cora
+- $ D $ = position of Dan
+- $ E $ = position of Eva
+
+From the constraints:
+
+1. $ A = E + 2 $ → (1)
+2. $ E < B $ → (2)
+3. $ C = D + 2 $ → (3)
+4. $ B = D + 4 $ → (4)
+
+---
+
+### Step 2: Use equations to find possible positions
+
+From (4):  
+$ B = D + 4 $
+
+From (3):  
+$ C = D + 2 $
+
+So, $ C = B - 2 $
+
+From (1):  
+$ A = E + 2 $
+
+From (2):  
+$ E < B $
+
+So, $ E < B $, and $ A = E + 2 \Rightarrow A = B - 1 $
+
+So, $ A = B - 1 $
+
+---
+
+### Step 3: Try possible values for $ D $ and $ B $
+
+From (4):  
+$ B = D + 4 $
+
+So, $ D = B - 4 $
+
+From (3):  
+$ C = D + 2 = (B - 4) + 2 = B - 2 $
+
+So, $ C = B - 2 $
+
+From (1):  
+$ A = E + 2 \Rightarrow E = A - 2 $
+
+From (2):  
+$ E < B \",2,542,,,,,,,,,,,,,,5,,False
+logic-101-07,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,190,"{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}",,"{""verification depth"": 0.5, ""solver choice"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver choice"", ""meaning"": ""Which solver to use"", ""kind"": ""categorical"", ""values"": [""backtracking"", ""constraint satisfaction"", ""recursive search""], ""initial"": ""backtracking"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver choice"",
+      ""meaning"": ""Which solver to use"",
+      ""kind"": ""categorical"",
+      ""values"": [""backtracking"", ""constraint satisfaction"", ""recursive search""],
+      ""initial"": ""backtracking"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""position"",
+      ""meaning"": ""The position of Ben"",
+      ""kind"": ""continuous"",
+      ""values"": [""1"", ""2"", ""3"", ""4"", ""5""],
+      ""initial"": ""3"",
+      ""weight"": 1
+    }
+  ]
+}","Numeric dimensions require two bounds: {""name"": ""position"", ""meaning"": ""The position of Ben"", ""kind"": ""continuous"", ""values"": [""1"", ""2"", ""3"", ""4"", ""5""], ""initial"": ""3"", ""weight"": 1}",,,,,,,5,,False
+logic-101-07,scouts_d_2,1,initial,evaluate,,coordinate,100,True,Let's verify the solution step by step.,,100,"We are given the following constraints:
+
+1. Ada is exactly 2 positions after Eva.
+2. Eva is somewhere before Ben.
+3. Cora is exactly 2 positions after Dan.
+4. Ben is exactly 4 positions after Dan.
+
+We are to determine **which numbered position Ben occupies**.
+
+---
+
+### Step 1: Interpret the constraints
+
+Let’s denote the positions as 1 to 5 (left to right), and we are to find the position of Ben.
+
+Let’s assign variables:
+
+- Let $ A $ = position of Ada  
+- $ E $ = position of Eva  
+- $ C $ = position of Cora  
+- $ D $ = position of Dan  
+- $ B $ = position of Ben
+
+From the constraints:
+
+1. $ A = E + 2 $  
+2. $ E < B $  
+3. $ C = D + 2 $  
+4. $ B = D + 4 $
+
+We also know all 5 people are in different positions, so all positions from 1 to 5 are used exactly once.
+
+---
+
+### Step 2: Use the fourth constraint to relate Dan and Ben
+
+From constraint 4:  
+$$
+B = D + 4
+$$
+
+Since positions are from 1 to 5, and $ B = D + 4 $, the only possible values for $ D $ and $ B $ are:
+
+- $ D = 1 \Rightarrow B = 5 $
+- $ D = 2 \Rightarrow B = 6 $ (invalid, since position 6 doesn't exist)
+- $ D = 3 \Rightarrow B = 7 $ (invalid)
+- ...
+
+So only possible values are $ D = 1 $, $ B = 5 $
+
+So:
+
+- Dan is in position 1  
+- Ben is in position 5
+
+---
+
+### Step 3: Use the third constraint to find Cora and Dan
+
+From constraint 3:  
+$$
+C = D + 2 = 1 + 2 = 3
+$$
+
+So Cora is in position 3.
+
+---
+
+### Step 4: Use the first constraint to find Ada and Eva
+
+From constraint 1:  
+$$
+A = E + 2
+$$
+
+We also know that all positions 1 to 5 are used:
+
+- Dan is in 1  
+- Ben is in 5  
+- Cora is in 3  
+- So remaining positions are 2 and 4
+
+So possible positions",3,730,"{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}",,"{""verification depth"": 0.5, ""solver choice"": 1.0}",,,,,,,,,,,5,,False
+logic-101-07,scouts_d_2,2,local,unscored,solver choice: backtracking -> constraint satisfaction,coordinate,,,,100,100,"We are given a problem involving 5 people: Ada, Ben, Cora, Dan, and Eva. Each occupies a unique position from 1 to 5, left to right.
+
+We are to determine the position of **Ben** based on the following constraints:
+
+1. **Ada is exactly 2 positions after Eva.**
+2. **Eva is somewhere before Ben.**
+3. **Cora is exactly 2 positions after Dan.**
+4. **Ben is exactly 4 positions after Dan.**
+
+---
+
+### Step 1: List the people and their positions
+People: Ada, Ben, Cora, Dan, Eva  
+Positions: 1, 2, 3, 4, 5  
+Each person has a unique position.
+
+---
+
+### Step 2: Use the constraints to form equations
+
+Let’s define the positions as variables:
+
+- Let $ A $ = position of Ada  
+- Let $ B $ = position of Ben  
+- Let $ C $ = position of Cora  
+- Let $ D $ = position of Dan  
+- Let $ E $ = position of Eva
+
+From the constraints:
+
+1. **Ada is exactly 2 positions after Eva:**  
+   $ A = E + 2 $
+
+2. **Eva is somewhere before Ben:**  
+   $ E < B $
+
+3. **Cora is exactly 2 positions after Dan:**  
+   $ C = D + 2 $
+
+4",4,1024,"{""verification depth"": ""medium"", ""solver choice"": ""constraint satisfaction""}","{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}","{""verification depth"": 0.5, ""solver choice"": 1.0}",0.6,,,,,,,,,,5,,False
+logic-101-07,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,263,,,,,,,Attempt 1,"{
+  ""kind"": ""unsupported"",
+  ""variables"": [
+    ""Ada"",
+    ""Ben"",
+    ""Cora"",
+    ""Dan""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ada_after_Eva"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Eva_before_Ben"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Cora_after_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Ben_after_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 4
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Ben_position"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [0, 0, 0, 0]
+  }
+}",,,,,0,5,,False
+logic-101-07,scouts_d_3,1,formal,formalization_unsupported,,formal,,,,,,,1,263,,,,,,,No supported nonnegative-integer linear model identified,"{
+  ""kind"": ""unsupported"",
+  ""variables"": [
+    ""Ada"",
+    ""Ben"",
+    ""Cora"",
+    ""Dan""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ada_after_Eva"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Eva_before_Ben"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Cora_after_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Ben_after_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 4
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Ben_position"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [0, 0, 0, 0]
+  }
+}",,,,,0,5,,False
+logic-101-07,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,1,263,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,5,,False
+logic-101-07,scouts_d_3,1,space,discover,,coordinate,,,,,,,2,461,"{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}",,"{""verification depth"": 0.5, ""solver choice"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver choice"", ""meaning"": ""Which solver method to use for this question"", ""kind"": ""ordinal"", ""values"": [""backtracking"", ""constraint satisfaction"", ""recursive search""], ""initial"": ""backtracking"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver choice"",
+      ""meaning"": ""Which solver method to use for this question"",
+      ""kind"": ""ordinal"",
+      ""values"": [""backtracking"", ""constraint satisfaction"", ""recursive search""],
+      ""initial"": ""backtracking"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""position"",
+      ""meaning"": ""The exact position of Ben"",
+      ""kind"": ""continuous"",
+      ""values"": [""1"", ""2"", ""3"", ""4"", ""5""],
+      ""initial"": ""3"",
+      ""weight"": 1
+    }
+  ]
+}","Numeric dimensions require two bounds: {""name"": ""position"", ""meaning"": ""The exact position of Ben"", ""kind"": ""continuous"", ""values"": [""1"", ""2"", ""3"", ""4"", ""5""], ""initial"": ""3"", ""weight"": 1}",,,,,,,5,,False
+logic-101-07,scouts_d_3,1,initial,evaluate,,coordinate,70,True,Let's analyze the constraints step by step with the derived relationships.,,70,"We are given a problem involving 5 people: Ada, Ben, Cora, Dan, and Eva, each in positions 1 to 5 from left to right.
+
+We are to determine **which position Ben occupies**, given the following constraints:
+
+1. **Ada is exactly 2 positions after Eva.**
+2. **Eva is somewhere before Ben.**
+3. **Cora is exactly 2 positions after Dan.**
+4. **Ben is exactly 4 positions after Dan.**
+
+---
+
+### Step 1: Translate the constraints into equations
+
+Let’s assign positions 1 to 5 to the people.
+
+Let’s define positions as:
+
+- Position 1: Leftmost
+- Position 5: Rightmost
+
+We will assign each person to a unique position from 1 to 5.
+
+Let’s define:
+
+- Let $ A $ = position of Ada
+- $ E $ = position of Eva
+- $ B $ = position of Ben
+- $ C $ = position of Cora
+- $ D $ = position of Dan
+
+Now, translate the constraints:
+
+1. **Ada is exactly 2 positions after Eva**:  
+   $ A = E + 2 $  
+   ⇒ $ E = A - 2 $  
+   (Eva must be 2 positions before Ada)
+
+2. **Eva is somewhere before Ben**:  
+   $ E < B $
+
+3. **Cora is exactly 2 positions after Dan**:  
+   $ C = D + 2 $  
+   ⇒ $ D = C - 2 $
+
+4. **Ben is exactly 4 positions after Dan**:  
+   $ B = D + 4 $  
+   ⇒ $ D = B - 4 $
+
+---
+
+### Step 2: Use the equations to express all positions in terms of one variable
+
+From (1): $ E = A - 2 $
+
+From (4): $ D = B - 4 $
+
+From (3): $ C = D + 2 = (B - 4) + 2 = B - 2 $
+
+So we now have:
+
+- $ E = A - 2 $
+- $ D = B - 4 $
+- $ C = B - 2 $
+
+Now we have:
+
+- $ A = E + 2 $
+- $ D = B - 4 $
+- $ C = B - 2 $
+
+So the positions of the people are:
+
+- Ada: $ A = E + 2 $
+- Eva: $ E $
+- Ben:",4,1002,"{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}",,"{""verification depth"": 0.5, ""solver choice"": 0.5}",,,,,,,,,,,5,,False
+logic-101-07,scouts_d_3,2,local,unscored,solver choice: backtracking -> constraint satisfaction,coordinate,,,,70,70,"We are given a logic puzzle involving 5 people: Ada, Ben, Cora, Dan, Eva,",5,1024,"{""verification depth"": ""medium"", ""solver choice"": ""constraint satisfaction""}","{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}","{""verification depth"": 0.5, ""solver choice"": 0.5}",0.3,,,,,,,,,,5,,False
+logic-101-08,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,194,"{""verification depth"": ""medium"", ""solution accuracy"": ""medium""}",,"{""verification depth"": 0.5, ""solution accuracy"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solution accuracy"", ""meaning"": ""How accurately the solution satisfies the constraints"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solution accuracy"",
+      ""meaning"": ""How accurately the solution satisfies the constraints"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""position number"",
+      ""meaning"": ""The actual position Ada occupies"",
+      ""kind"": ""continuous"",
+      ""values"": [""1"", ""2"", ""3"", ""4"", ""5""],
+      ""initial"": ""3"",
+      ""weight"": 1
+    }
+  ]
+}","Numeric dimensions require two bounds: {""name"": ""position number"", ""meaning"": ""The actual position Ada occupies"", ""kind"": ""continuous"", ""values"": [""1"", ""2"", ""3"", ""4"", ""5""], ""initial"": ""3"", ""weight"": 1}",,,,,,,1,,False
+logic-101-08,scouts_d_2,1,initial,evaluate,,coordinate,100,True,"The proposed solution correctly identifies the positions based on the constraints. Ben is in position 2, Cora in 5, Dan in 3, Ada in 1, and Eva in 4. All constraints are satisfied: Ben is before Cora, Ada is before Ben, and Cora is 3 positions after Ben, and Cora is 2 positions after Dan. The final position of Ada is 1.",,100,"We are given the following constraints:
+
+1. **Ben is somewhere before Cora.**
+2. **Cora is exactly 3 positions after Ben.**
+3. **Ada is somewhere before Ben.**
+4. **Cora is exactly 2 positions after Dan.**
+
+We are to determine **which numbered position Ada occupies**.
+
+---
+
+### Step 1: Interpret the constraints
+
+Let’s assign positions 1 to 5 to the people: Ada, Ben, Cora, Dan, Eva.
+
+From constraint 2:  
+**Cora is exactly 3 positions after Ben.**
+
+This means if Ben is in position $ x $, Cora is in position $ x + 3 $.  
+Since positions are 1 to 5, $ x + 3 \leq 5 \Rightarrow x \leq 2 $.
+
+So possible positions for Ben are 1 or 2.
+
+From constraint 1:  
+**Ben is somewhere before Cora.**  
+This is already satisfied if Ben is in position 1 or 2, and Cora is in 4 or 5 (since $ x + 3 \leq 5 $).
+
+From constraint 4:  
+**Cora is exactly 2 positions after Dan.**  
+So if Cora is in position $ y $, then Dan is in $ y - 2 $.
+
+From constraint 3:  
+**Ada is somewhere before Ben.**  
+So Ada is in a position less than Ben’s position.
+
+---
+
+### Step 2: Try possible values for Ben and Cora
+
+Let’s try Ben in position 1:
+
+- Then Cora is in position 4.
+- Dan must be in position $ 4 - 2 = 2 $.
+- Ada must be before Ben (position 1), so Ada must be in position 1? But that's Ben. Not possible.
+
+So this is **invalid**.
+
+Try Ben in position 2:
+
+- Then Cora is in position 5.
+- Dan must be in position $ 5 - 2 = 3 $.
+- Ada must be before Ben (position 2), so Ada can be in position 1.
+
+So we have a valid configuration:
+
+- Ben: 2  
+- Cora: 5  
+- Dan: 3  
+- Ada: 1  
+- Eva: 4 (only position left)
+
+Check constraints:
+
+1. **Ben is before Cora** – Yes (2 < 5)
+2. **",3,809,"{""verification depth"": ""medium"", ""solution accuracy"": ""medium""}",,"{""verification depth"": 0.5, ""solution accuracy"": 0.5}",,,,,,,,,,,1,,False
+logic-101-08,scouts_d_2,2,local,unscored,solution accuracy: medium -> high,coordinate,,,,100,100,"We are given the following constraints:
+
+1. **Ben is somewhere before Cora.**
+2. **Cora is exactly 3 positions after Ben.**
+3. **Ada is somewhere before Ben.**
+4. **Cora is exactly 2 positions after Dan.**
+
+We are to determine **which numbered position Ada occupies**.
+
+---
+
+### Step 1: Interpret the constraints
+
+Let’s denote the positions as 1 to 5 (from left to right), and assign variables:
+
+- Let $ B $ be the position of Ben.
+- Let $ C $ be the position of Cora.
+- Let $ D $ be the position of Dan.
+- Let $ A $ be the position of Ada.
+
+From the constraints:
+
+1. $ B < C $ (Ben is before Cora).
+2. $ C = B + 3 $ (Cora is exactly 3 positions after Ben).
+3. $ A < B $ (Ada is before Ben).
+4. $ C = D + 2 $ (Cora is exactly 2 positions after",4,1024,"{""verification depth"": ""medium"", ""solution accuracy"": ""high""}","{""verification depth"": ""medium"", ""solution accuracy"": ""medium""}","{""verification depth"": 0.5, ""solution accuracy"": 0.5}",0.3,,,,,,,,,,1,,False
+logic-101-08,scouts_d,1,initial,evaluate,,0,100,True,"The proposed solution is correct. The reasoning is logically sound and follows the constraints of the problem. The key steps are correctly derived: Cora is 3 positions after Ben, Dan is directly to the left of Cora, and Ada is before Ben. The only invalid case is when Ben is in position 1, which leads to an invalid position for Ada. The correct position for Ada is position 3, satisfying all constraints.",,100,"We are given the following conditions:
+
+1. **Ben is somewhere before Cora.**
+2. **Cora is exactly 3 positions after Ben.**
+3. **Ada is somewhere before Ben.**
+4. **Cora is exactly 2 positions after Dan.**
+
+We are to determine **which numbered position Ada occupies**, given that all 5 people are in positions 1 to 5 (left to right), and each person is in a unique position.
+
+---
+
+### Step-by-step analysis:
+
+Let’s denote the positions as 1 (leftmost) to 5 (rightmost).
+
+Let’s define the positions as follows:
+
+- Let $ B $ = position of Ben
+- $ C $ = position of Cora
+- $ D $ = position of Dan
+- $ A $ = position of Ada
+
+We are given:
+
+1. $ B < C $ (Ben is before Cora)
+2. $ C = B + 3 $ (Cora is exactly 3 positions after Ben)
+3. $ A < B $ (Ada is before Ben)
+4. $ C = D + 2 $ (Cora is exactly 2 positions after Dan)
+
+---
+
+### From condition 2:
+
+$$
+C = B + 3
+$$
+
+So, Cora is 3 positions after Ben.
+
+---
+
+### From condition 4:
+
+$$
+C = D + 2 \Rightarrow B + 3 = D + 2 \Rightarrow D = B + 1
+$$
+
+So, Dan is directly to the left of Cora.
+
+---
+
+### From condition 1:
+
+$$
+B < C = B + 3
+$$
+
+This is always true, so no problem.
+
+---
+
+### From condition 3:
+
+$$
+A < B
+$$
+
+So, Ada is before Ben.
+
+---
+
+### Now, we need to assign the 5 people to positions 1 to 5 with the above constraints.
+
+Let’s try possible values of $ B $ (Ben's position), and see if we can find valid positions for all people.
+
+---
+
+### Try $ B = 1 $
+
+Then:
+
+- $ C = 1 + 3 = 4 $
+- $ D = B + 1 = 2 $
+- $ A < 1 \Rightarrow A = 0 $ (invalid, since positions are 1 to 5)
+
+So, $ B = 1 $ is invalid.
+
+---
+
+### Try $ B = 2 $
+
+- $ C = 2 + 3 = 5",2,616,,,,,,,,,,,,,,1,,False
+logic-101-08,scouts_d,2,local,evaluate,continue,0,0,False,"{
+  ""check"": ""The solution correctly applies the constraints and logically deduces that Ada must be in position 1. All constraints",100,100,"We are given the following constraints:
+
+1. **Ben is before Cora** → $ B < C $
+2. **Cora is exactly 3 positions after Ben** → $ C = B + 3 $
+3. **Ada is before Ben** → $ A < B $
+4. **Cora is exactly 2 positions after Dan** → $ C = D + 2 $
+
+From (2) and (4):
+
+- $ C = B + 3 $
+- $ C = D + 2 \Rightarrow D = C - 2 = B + 1 $
+
+So:
+
+- $ D = B + 1 $
+- $ C = B + 3 $
+
+We also know $ A < B $
+
+Let’s test possible values of $ B $ from 1 to 3 (since $ C = B + 3 $ must be ≤ 5):
+
+---
+
+### Try $ B = 2 $
+
+- $ C = 2 + 3 = 5 $
+- $ D = 2 + 1 = 3 $
+- $ A < 2 \Rightarrow A = 1 $
+
+Now assign:
+
+- Ben = 2
+- Cora = 5
+- Dan = 3
+- Ada = 1
+
+Remaining position is 4 → Must be Eva.
+
+So the positions are:
+
+- 1: Ada  
+- 2: Ben  
+- 3: Dan  
+- 4: Eva  
+- 5: Cora
+
+All constraints are satisfied:
+
+- Ben (2) is before Cora (5)
+- Cora is 3 positions after Ben (2 + 3 = 5)
+- Ada (1) is before Ben (2)
+- Cora (5) is 2 positions after Dan (3)
+
+✅ All constraints are satisfied.
+
+---
+
+### Final Answer:
+
+$$
+\boxed{1}
+$$",4,1024,,,,,,,,,,,,,,1,,False
+logic-101-08,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,296,,,,,,,Attempt 1,"{
+  ""kind"": ""unsupported"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ben_before_Cora"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""Cora_after_Ben"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 3
+    },
+    {
+      ""name"": ""Ada_before_Ben"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""Cora_after_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Positions_unique"",
+      ""coefficients"": [1, 1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 5
+    }
+  ],
+  ""objective"": {
+    ""name"": """",
+    ""sense"": ""minimize"",
+    ""coefficients"": []
+  }
+}",,,,,0,1,,False
+logic-101-08,scouts_d_3,1,formal,formalization_unsupported,,formal,,,,,,,1,296,,,,,,,No supported nonnegative-integer linear model identified,"{
+  ""kind"": ""unsupported"",
+  ""variables"": [
+    ""Ada_pos"",
+    ""Ben_pos"",
+    ""Cora_pos"",
+    ""Dan_pos""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ben_before_Cora"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""Cora_after_Ben"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 3
+    },
+    {
+      ""name"": ""Ada_before_Ben"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""Cora_after_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Positions_unique"",
+      ""coefficients"": [1, 1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 5
+    }
+  ],
+  ""objective"": {
+    ""name"": """",
+    ""sense"": ""minimize"",
+    ""coefficients"": []
+  }
+}",,,,,0,1,,False
+logic-101-08,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,1,296,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,1,,False
+logic-101-08,scouts_d_3,1,space,discover,,coordinate,,,,,,,2,491,"{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}",,"{""verification depth"": 0.5, ""solver choice"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver choice"", ""meaning"": ""Which solver method to use"", ""kind"": ""ordinal"", ""values"": [""backtracking"", ""constraint satisfaction"", ""recursive search""], ""initial"": ""backtracking"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver choice"",
+      ""meaning"": ""Which solver method to use"",
+      ""kind"": ""ordinal"",
+      ""values"": [""backtracking"", ""constraint satisfaction"", ""recursive search""],
+      ""initial"": ""backtracking"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""position"",
+      ""meaning"": ""The exact position Ada occupies"",
+      ""kind"": ""continuous"",
+      ""values"": [""1"", ""2"", ""3"", ""4"", ""5""],
+      ""initial"": ""3"",
+      ""weight"": 1
+    }
+  ]
+}","Numeric dimensions require two bounds: {""name"": ""position"", ""meaning"": ""The exact position Ada occupies"", ""kind"": ""continuous"", ""values"": [""1"", ""2"", ""3"", ""4"", ""5""], ""initial"": ""3"", ""weight"": 1}",,,,,,,1,,False
+logic-101-08,scouts_d_3,1,initial,evaluate,,coordinate,0,False,"{
+  ""check"": ""Let's analyze the constraints step by step to determine Ada's position."",",,0,"We are given the following facts:
+
+1. **Ben is somewhere before Cora.**
+2. **Cora is exactly 3 positions after Ben.**
+3. **Ada is somewhere before Ben.**
+4. **Cora is exactly 2 positions after Dan.**
+
+We need to determine **which numbered position Ada occupies**, given that there are 5 people in positions 1 to 5, all in different positions.
+
+---
+
+### Step 1: Use the second fact to find positions of Ben and Cora
+
+From (2):  
+**Cora is exactly 3 positions after Ben**  
+This means:  
+$$
+\text{Position of Cora} = \text{Position of Ben} + 3
+$$
+
+Let’s denote Ben’s position as $ B $, then Cora’s position is $ B + 3 $.
+
+Also, from (1):  
+**Ben is somewhere before Cora**  
+So:  
+$$
+B < B + 3
+$$  
+This is always true, so no contradiction.
+
+Now, from (4):  
+**Cora is exactly 2 positions after Dan**  
+So:  
+$$
+\text{Position of Cora} = \text{Position of Dan} + 2
+$$
+
+Let’s denote Dan’s position as $ D $, then Cora’s position is $ D + 2 $.
+
+From above, we also have:
+$$
+\text{Position of Cora} = B + 3 = D + 2
+$$  
+So:
+$$
+D = B + 3 - 2 = B + 1
+$$
+
+Thus, Dan is in position $ B + 1 $, and Cora is in position $ B + 3 $.
+
+---
+
+### Step 2: Use the third fact to find Ada's position
+
+From (3):  
+**Ada is somewhere before Ben**
+
+So:
+$$
+\text{Position of Ada} < B
+$$
+
+We now have:
+
+- Dan is in position $ B + 1 $
+- Cora is in position $ B + 3 $
+- Ada is in position less than $ B $
+
+We now have 5 positions: 1, 2, 3, 4, 5
+
+We need to assign positions 1 to 5 to Ada, Ben, Cora, Dan, and Eva, such that:
+
+- Dan is in position $ B + 1 $
+- Cora is in position $ B + 3",4,1024,"{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}",,"{""verification depth"": 0.5, ""solver choice"": 0.5}",,,,,,,,,,,1,,False
+logic-101-09,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,189,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium"", ""solution uniqueness"": ""multiple""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5, ""solution uniqueness"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver efficiency"", ""meaning"": ""How quickly the solver can find a valid solution"", ""kind"": ""ordinal"", ""values"": [""slow"", ""medium"", ""fast""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solution uniqueness"", ""meaning"": ""Whether the solution is unique or not"", ""kind"": ""ordinal"", ""values"": [""unique"", ""multiple""], ""initial"": ""multiple"", ""weight"": 2, ""grid_intervals"": 1}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver efficiency"",
+      ""meaning"": ""How quickly the solver can find a valid solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""slow"", ""medium"", ""fast""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solution uniqueness"",
+      ""meaning"": ""Whether the solution is unique or not"",
+      ""kind"": ""ordinal"",
+      ""values"": [""unique"", ""multiple""],
+      ""initial"": ""multiple"",
+      ""weight"": 2
+    }
+  ]
+}",,,,,,,,1,,False
+logic-101-09,scouts_d_2,1,initial,evaluate,,coordinate,100,True,"The proposed solution correctly identifies Ada's position as 1. The constraints are satisfied with the configuration: Ada in 1, Dan in 3, Eva in 5, Ben in 4. All positions are distinct and within 1 to 5. The reasoning is logically sound and the final answer is correct.",,100,"We are given the following constraints:
+
+1. **Eva is exactly 2 positions after Dan** → $ \text{Eva} = \text{Dan} + 2 $
+2. **Dan is exactly 2 positions after Ada** → $ \text{Dan} = \text{Ada} + 2 $
+3. **Ben is immediately before Eva** → $ \text{Ben} = \text{Eva} - 1 $
+
+We are to determine **which numbered position Ada occupies**, given that all 5 people are in positions 1 to 5, each in a different position.
+
+---
+
+### Step-by-step reasoning:
+
+Let’s denote the positions as $ P_1, P_2, P_3, P_4, P_5 $, from left to right.
+
+From the constraints:
+
+- $ \text{Dan} = \text{Ada} + 2 $ → So Ada must be in position $ x $, Dan in $ x + 2 $
+- $ \text{Eva} = \text{Dan} + 2 $ → So Dan in $ x + 2 $, Eva in $ x + 4 $
+- $ \text{Ben} = \text{Eva} - 1 $ → So Eva in $ x + 4 $, Ben in $ x + 3 $
+
+Now we must ensure that all positions are distinct and within 1 to 5.
+
+Let’s test possible values for $ x $ (Ada's position):
+
+#### Try $ x = 1 $:
+- Ada = 1 → Dan = 3 → Eva = 5 → Ben = 4
+- Positions: 1 (Ada), 2, 3 (Dan), 4 (Ben), 5 (Eva) → All distinct. ✅
+
+#### Try $ x = 2 $:
+- Ada = 2 → Dan = 4 → Eva = 6 → Invalid (6 > 5). ❌
+
+#### Try $ x = 3 $:
+- Ada = 3 → Dan = 5 → Eva = 7 → Invalid. ❌
+
+#### Try $ x = 4 $:
+- Ada = 4 → Dan = 6 → Invalid. ❌
+
+#### Try $ x = 5 $:
+- Ada = 5 → Dan = 7 → Invalid. ❌
+
+---
+
+### Conclusion:
+
+The only valid configuration is when:
+
+- Ada = 1
+- Dan = 3",3,782,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium"", ""solution uniqueness"": ""multiple""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5, ""solution uniqueness"": 1.0}",,,,,,,,,,,1,,False
+logic-101-09,scouts_d_2,2,local,unscored,verification depth: medium -> high,coordinate,,,,100,100,"We are given the following facts:
+
+1. **Eva is exactly 2 positions after Dan.**
+2. **Dan is exactly 2 positions after Ada.**
+3. **Ben is immediately before Eva.**
+
+We are to determine **which numbered position Ada occupies**.
+
+---
+
+### Step 1: Translate the facts into positions
+
+Let’s denote the positions as 1 through 5 (from left to right).
+
+From the facts:
+
+- **Eva is exactly 2 positions after Dan** → Eva = Dan + 2
+- **Dan is exactly 2 positions after Ada** → Dan = Ada + 2
+- **Ben is immediately before Eva** → Ben = Eva - 1
+
+So we can write:
+
+- Let Ada = $ A $
+- Then Dan = $ A + 2 $
+- Then Eva = $ A + 2 + 2 = A + 4 $
+- Ben = $ A + 4 - 1 = A + 3 $
+
+So, the positions are:
+- Ada: $ A $
+- Dan: $ A + 2 $
+- Eva: $ A + 4 $
+- Ben: $ A + 3 $
+
+Now we",4,1024,"{""verification depth"": ""high"", ""solver efficiency"": ""medium"", ""solution uniqueness"": ""multiple""}","{""verification depth"": ""medium"", ""solver efficiency"": ""medium"", ""solution uniqueness"": ""multiple""}","{""verification depth"": 0.5, ""solver efficiency"": 0.5, ""solution uniqueness"": 1.0}",0.16666666666666666,,,,,,,,,,1,,False
+logic-101-09,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,209,,,,,,,Attempt 1,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada"",
+    ""Ben"",
+    ""Cora"",
+    ""Dan"" ],
+  ""constraints"": [
+    {
+      ""name"": ""Eva_after_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Dan_after_Ada"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_before_Eva"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Ada_position"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [1]
+  }
+}",,,,,0,1,,False
+logic-101-09,scouts_d_3,1,formal,formalization_rejected,,formal,,,,,,,1,209,,,,,,,Coefficient count must match variable count,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada"",
+    ""Ben"",
+    ""Cora"",
+    ""Dan"" ],
+  ""constraints"": [
+    {
+      ""name"": ""Eva_after_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Dan_after_Ada"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_before_Eva"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Ada_position"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [1]
+  }
+}",,,,,0,1,,False
+logic-101-09,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,2,504,,,,,,,Attempt 2,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada"",
+    ""Ben"",
+    ""Cora"",
+    ""Dan"" ],
+  ""constraints"": [
+    {
+      ""name"": ""Eva_after_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Dan_after_Ada"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_before_Eva"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Positions_unique"",
+      ""coefficients"": [1, 1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Positions_unique"",
+      ""coefficients"": [1, 1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Ada_position"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [1]
+  }
+}",,,,,0,1,,False
+logic-101-09,scouts_d_3,1,formal,formalization_rejected,,formal,,,,,,,2,504,,,,,,,Coefficient count must match variable count,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada"",
+    ""Ben"",
+    ""Cora"",
+    ""Dan"" ],
+  ""constraints"": [
+    {
+      ""name"": ""Eva_after_Dan"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 2
+    },
+    {
+      ""name"": ""Dan_after_Ada"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ben_before_Eva"",
+      ""coefficients"": [0, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Positions_unique"",
+      ""coefficients"": [1, 1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Positions_unique"",
+      ""coefficients"": [1, 1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 1
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Ada_position"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [1]
+  }
+}",,,,,0,1,,False
+logic-101-09,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,2,504,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,1,,False
+logic-101-09,scouts_d_3,1,space,discover,,coordinate,,,,,,,3,694,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium"", ""solution uniqueness"": ""multiple""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5, ""solution uniqueness"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver efficiency"", ""meaning"": ""How quickly the solver can find a valid solution"", ""kind"": ""ordinal"", ""values"": [""slow"", ""medium"", ""fast""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solution uniqueness"", ""meaning"": ""Whether the solution is unique or not"", ""kind"": ""categorical"", ""values"": [""unique"", ""multiple""], ""initial"": ""multiple"", ""weight"": 2, ""grid_intervals"": 1}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver efficiency"",
+      ""meaning"": ""How quickly the solver can find a valid solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""slow"", ""medium"", ""fast""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solution uniqueness"",
+      ""meaning"": ""Whether the solution is unique or not"",
+      ""kind"": ""categorical"",
+      ""values"": [""unique"", ""multiple""],
+      ""initial"": ""multiple"",
+      ""weight"": 2
+    }
+  ]
+}",,,,,,,,1,,False
+logic-101-09,scouts_d_3,1,initial,unscored,,coordinate,,,,,,"We are given the following facts:
+
+1. **Eva is exactly 2 positions after Dan.**
+2. **Dan is exactly 2 positions after Ada.**
+3. **Ben is immediately before Eva.**
+
+We are to determine **which numbered position Ada occupies**.
+
+---
+
+### Step 1: Translate the facts into positions
+
+Let’s denote the positions as 1 through 5 (from left to right).
+
+From the facts:
+
+- **Eva is exactly 2 positions after Dan**:  
+  This means if Dan is in position $ x $, then Eva is in position $ x + 2 $.
+
+- **Dan is exactly 2 positions after Ada**:  
+  If Ada is in position $ y $, then Dan is in position $ y + 2 $.
+
+- **Ben is immediately before Eva**:  
+  If Eva is in position $ z $, then Ben is in position $ z - 1 $.
+
+---
+
+### Step 2: Express all positions in terms of Ada's position
+
+Let’s define:
+
+- Let $ A = $ position of Ada  
+- Then Dan is in position $ A + 2 $  
+- Then Eva is in position $ (A + 2) + 2 = A + 4 $
+
+So, Eva is in position $ A + 4 $.
+
+Now, from the third fact:
+
+- Ben is immediately before Eva, so Ben is in position $ A + 4 - 1 = A + 3 $
+
+So, Ben is in position $ A + 3 $
+
+Now we have:
+
+- Ada: $ A $
+- Dan: $ A +",4,1024,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium"", ""solution uniqueness"": ""multiple""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5, ""solution uniqueness"": 1.0}",,,,,,,,,,,1,,False
+logic-101-09,scouts_d,1,initial,evaluate,,0,100,True,"The proposed solution correctly models the constraints and systematically tests possible values for Ada's position. It correctly identifies that Ada must be in position 1, as all positions are distinct and within 1 to 5. The reasoning is sound, and the final answer is correct.",,100,"We are given the following constraints:
+
+1. **Eva is exactly 2 positions after Dan.**  
+   ⇒ $ \text{Eva} = \text{Dan} + 2 $
+
+2. **Dan is exactly 2 positions after Ada.**  
+   ⇒ $ \text{Dan} = \text{Ada} + 2 $
+
+3. **Ben is immediately before Eva.**  
+   ⇒ $ \text{Ben} = \text{Eva} - 1 $
+
+We are to find **Ada's position** (i.e., the number of the position she occupies).
+
+---
+
+### Step 1: Express all in terms of Ada's position
+
+Let’s denote:
+
+- $ A = \text{Ada's position} $
+- $ D = \text{Dan's position} = A + 2 $
+- $ E = \text{Eva's position} = D + 2 = A + 4 $
+- $ B = \text{Ben's position} = E - 1 = A + 3 $
+
+So the positions are:
+
+- Ada: $ A $
+- Dan: $ A + 2 $
+- Eva: $ A + 4 $
+- Ben: $ A + 3 $
+
+Now, we know that all 5 people are in positions 1 to 5, and no two people are in the same position. So:
+
+- $ A $ must be such that all 5 positions are distinct and within 1 to 5.
+
+Let’s test possible values for $ A $:
+
+---
+
+### Try $ A = 1 $:
+
+- Ada: 1
+- Dan: 3
+- Eva: 5
+- Ben: 4
+- Remaining person: Cora → must be in position 2
+
+Positions: 1 (Ada), 2 (Cora), 3 (Dan), 4 (Ben), 5 (Eva) → all distinct. ✅
+
+So **Ada is in position 1**.
+
+---
+
+### Try $ A = 2 $:
+
+- Ada: 2
+- Dan: 4
+- Eva: 6 → invalid (position > 5)
+
+So this is not valid.
+
+---
+
+### Try $ A = 3 $:
+
+- Ada: 3
+- Dan: 5
+- Eva: 7 → invalid
+
+Also invalid.
+
+---
+
+### Try $ A = 4 $:
+
+- Ada: 4
+- Dan: 6 → invalid
+
+Also invalid.",2,583,,,,,,,,,,,,,,1,,False
+logic-101-09,scouts_d,2,local,evaluate,continue,0,0,False,"{
+  ""check"": ""The solution",100,100,"To determine **Ada's position**, we use the given constraints:
+
+1. **Eva is exactly 2 positions after Dan** ⇒ $ E = D + 2 $
+2. **Dan is exactly 2 positions after Ada** ⇒ $ D = A + 2 $
+3. **Ben is immediately before Eva** ⇒ $ B = E - 1 $
+
+From these, we derive:
+
+- $ A = \text{Ada's position} $
+- $ D = A + 2 $
+- $ E = D + 2 = A + 4 $
+- $ B = E - 1 = A + 3 $
+
+So the positions of the five people are:
+
+- Ada: $ A $
+- Dan: $ A + 2 $
+- Eva: $ A + 4 $
+- Ben: $ A + 3 $
+- Cora: The remaining position (not yet assigned)
+
+Now, all positions must be distinct and within 1 to 5. Let's test possible values for $ A $:
+
+---
+
+### Try $ A = 1 $:
+
+- Ada: 1
+- Dan: 3
+- Eva: 5
+- Ben: 4
+- Cora: 2
+
+Positions: 1 (Ada), 2 (Cora), 3 (Dan), 4 (Ben), 5 (Eva) → **All distinct and valid** ✅
+
+---
+
+### Try $ A = 2 $:
+
+- Ada: 2
+- Dan: 4
+- Eva: 6 → Invalid (position > 5)
+
+---
+
+### Try $ A = 3 $:
+
+- Ada: 3
+- Dan: 5
+- Eva: 7 → Invalid
+
+---
+
+### Try $ A = 4 $:
+
+- Ada: 4
+- Dan: 6 → Invalid
+
+---
+
+### Try $ A = 5 $:
+
+- Ada: 5
+- Dan: 7 → Invalid
+
+---
+
+### Final Conclusion:
+
+Only **$ A = 1 $** gives all positions valid and distinct.
+
+---
+
+**Final Answer:**
+
+FINAL: 1",4,1024,,,,,,,,,,,,,,1,1,True
+logic-101-10,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,216,,,,,,,Attempt 1,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada"",
+    ""Ben"",
+    ""Cora"",
+    ""Dan""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ada_before_Cora"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_before_Ben"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_after_Eva"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": ""="",
+      ""rhs"": 3
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Dan_position"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [0, 0, 0, 1]
+  }
+}",,,,,0,2,,False
+logic-101-10,scouts_d_3,1,formal,formalization_unsupported,,formal,,,,,,,1,216,,,,,,,Finite variable bounds cannot be derived from the supplied resource constraints,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""Ada"",
+    ""Ben"",
+    ""Cora"",
+    ""Dan""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""Ada_before_Cora"",
+      ""coefficients"": [1, 0, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Dan_before_Ben"",
+      ""coefficients"": [0, 1, 0, 0],
+      ""relation"": ""<="",
+      ""rhs"": 1
+    },
+    {
+      ""name"": ""Ada_after_Eva"",
+      ""coefficients"": [0, 0, 0, 1],
+      ""relation"": ""="",
+      ""rhs"": 3
+    }
+  ],
+  ""objective"": {
+    ""name"": ""Dan_position"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [0, 0, 0, 1]
+  }
+}",,,,,0,2,,False
+logic-101-10,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,1,216,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,2,,False
+logic-101-10,scouts_d_3,1,space,discover,,coordinate,,,,,,,2,408,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver efficiency"", ""meaning"": ""How quickly the solver can find a solution"", ""kind"": ""ordinal"", ""values"": [""slow"", ""medium"", ""fast""], ""initial"": ""medium"", ""weight"": 1, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver efficiency"",
+      ""meaning"": ""How quickly the solver can find a solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""slow"", ""medium"", ""fast""],
+      ""initial"": ""medium"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""exact answer"",
+      ""meaning"": ""Whether the answer is exact and matches the required format"",
+      ""kind"": ""continuous"",
+      ""values"": [""exact"", ""inexact""],
+      ""initial"": ""exact"",
+      ""weight"": 3
+    }
+  ]
+}","could not convert string to float: 'exact': {""name"": ""exact answer"", ""meaning"": ""Whether the answer is exact and matches the required format"", ""kind"": ""continuous"", ""values"": [""exact"", ""inexact""], ""initial"": ""exact"", ""weight"": 3}",,,,,,,2,,False
+logic-101-10,scouts_d_3,1,initial,evaluate,,coordinate,100,True,"The solution is correct. The reasoning is solid and logically sound. The only valid case is when Eva is in position 1, Ada in 4, Cora in 5, and Dan in 2, Ben in 3. All constraints are satisfied: Ada is before Cora, Dan is before Ben, and Ada is exactly 3 positions after Eva. The final position of Dan is 2.",,100,"We are given the following facts:
+
+1. There are 5 people: Ada, Ben, Cora, Dan, Eva.
+2. Each person occupies a different position from 1 to 5.
+3. Ada is somewhere before Cora.
+4. Dan is somewhere before Ben.
+5. Ada is exactly 3 positions after Eva.
+
+We are to determine **which numbered position Dan occupies**.
+
+---
+
+### Step 1: Use the fact that Ada is exactly 3 positions after Eva.
+
+This means:
+
+$$
+\text{Ada's position} = \text{Eva's position} + 3
+$$
+
+Let’s denote the positions as integers from 1 to 5. Since Ada must be **after** Eva, the position of Eva must be such that Eva + 3 ≤ 5.
+
+Try possible values for Eva:
+
+- If Eva is in position 1, then Ada is in position 4.
+- If Eva is in position 2, Ada is in position 5.
+- If Eva is in position 3, Ada is in position 6 — not possible.
+
+So the only valid positions are:
+
+- Eva in 1, Ada in 4
+- Eva in 2, Ada in 5
+
+So Ada can be in position 4 or 5, with Eva in 1 or 2 respectively.
+
+---
+
+### Step 2: Use the fact that Ada is before Cora.
+
+So Ada's position < Cora's position.
+
+Let’s consider both cases:
+
+---
+
+#### Case 1:
+- Eva = 1, Ada = 4
+- Cora must be > 4 → Cora can be in position 5
+
+So positions so far:
+- Eva: 1
+- Ada: 4
+- Cora: 5
+
+Remaining people: Ben and Dan → they must be in positions 2 and 3
+
+Now check the second condition:
+
+- Dan is somewhere before Ben.
+
+So Dan must be in position 2, Ben in 3.
+
+So full assignment:
+- 1: Eva
+- 2: Dan
+- 3: Ben
+- 4: Ada
+- 5: Cora
+
+---
+
+#### Case 2:
+- Eva = 2, Ada = 5
+- Cora must be > 5 → Not possible.
+
+So this case is invalid.
+
+---
+
+### Step 3: Verify the only valid case
+
+From Case 1:
+
+- Eva = 1
+- Ada = 4
+- Cor",4,1020,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5}",,,,,,,,,,,2,,False
+logic-101-10,scouts_d_3,2,local,unscored,verification depth: medium -> high,coordinate,,,,100,100,We are given the,5,1024,"{""verification depth"": ""high"", ""solver efficiency"": ""medium""}","{""verification depth"": ""medium"", ""solver efficiency"": ""medium""}","{""verification depth"": 0.5, ""solver efficiency"": 0.5}",0.3333333333333333,,,,,,,,,,2,,False
+logic-101-10,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,192,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver efficiency"", ""meaning"": ""How quickly the solver can find a solution"", ""kind"": ""ordinal"", ""values"": [""slow"", ""medium"", ""fast""], ""initial"": ""medium"", ""weight"": 1, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver efficiency"",
+      ""meaning"": ""How quickly the solver can find a solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""slow"", ""medium"", ""fast""],
+      ""initial"": ""medium"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""exact answer"",
+      ""meaning"": ""Whether the answer is exact and matches the required format"",
+      ""kind"": ""continuous"",
+      ""values"": [""exact"", ""inexact""],
+      ""initial"": ""exact"",
+      ""weight"": 3
+    }
+  ]
+}","could not convert string to float: 'exact': {""name"": ""exact answer"", ""meaning"": ""Whether the answer is exact and matches the required format"", ""kind"": ""continuous"", ""values"": [""exact"", ""inexact""], ""initial"": ""exact"", ""weight"": 3}",,,,,,,2,,False
+logic-101-10,scouts_d_2,1,initial,evaluate,,coordinate,100,True,"The solution is correct. The reasoning is solid and logically sound. The constraints are applied step-by-step, and the final conclusion that Dan occupies position 2 is consistent with all given conditions.",,100,"We are given the following facts:
+
+1. There are 5 people: Ada, Ben, Cora, Dan, Eva.
+2. Each person occupies a different position from 1 to 5.
+3. Ada is somewhere before Cora.
+4. Dan is somewhere before Ben.
+5. Ada is exactly 3 positions after Eva.
+
+We are to determine **which numbered position Dan occupies**.
+
+---
+
+### Step 1: Translate the facts into constraints
+
+Let’s denote the positions as 1 (leftmost) to 5 (rightmost).
+
+From ""Ada is exactly 3 positions after Eva,"" we get:
+
+$$
+\text{Ada's position} = \text{Eva's position} + 3
+$$
+
+So, if Eva is in position $ x $, Ada is in position $ x + 3 $.
+
+Since positions are from 1 to 5, the only valid values for $ x $ are:
+
+- $ x = 1 \Rightarrow \text{Ada} = 4 $
+- $ x = 2 \Rightarrow \text{Ada} = 5 $
+
+So **Eva can be in positions 1 or 2**, and **Ada is in 4 or 5**.
+
+---
+
+### Step 2: Apply the constraint that Ada is before Cora
+
+From ""Ada is somewhere before Cora,"" we know:
+
+$$
+\text{Ada's position} < \text{Cora's position}
+$$
+
+So if Ada is in 4, Cora must be in 5.  
+If Ada is in 5, Cora must be in a position greater than 5, which is not possible.
+
+Therefore, **Ada must be in position 4**, and **Cora must be in position 5**.
+
+So we now have:
+
+- Ada: 4
+- Cora: 5
+
+---
+
+### Step 3: Apply the constraint that Dan is before Ben
+
+We need to assign positions 1, 2, and 3 to Ben and Dan, with Dan before Ben.
+
+So possible assignments for Dan and Ben:
+
+- Dan in 1, Ben in 2
+- Dan in 1, Ben in 3
+- Dan in 2, Ben in 3
+
+We now have:
+
+- Ada: 4
+- Cora: 5
+
+Remaining positions: 1, 2, 3
+
+Remaining people: Ben, Dan, Eva
+
+We know from earlier that:
+
+- Eva is in 1",3,759,"{""verification depth"": ""medium"", ""solver efficiency"": ""medium""}",,"{""verification depth"": 0.5, ""solver efficiency"": 0.5}",,,,,,,,,,,2,,False
+logic-101-10,scouts_d_2,2,local,unscored,verification depth: medium -> high,coordinate,,,,100,100,"We are given the following constraints:
+
+1. **Ada is somewhere before Cora.**
+2. **Dan is somewhere before Ben.**
+3. **Ada is exactly 3 positions after Eva.**
+
+We are to determine **which numbered position Dan occupies**.
+
+---
+
+### Step 1: Interpret the third constraint
+
+""Ada is exactly 3 positions after Eva"" means:
+
+$$
+\text{Ada's position} = \text{Eva's position} + 3
+$$
+
+Let’s denote the positions as 1 (leftmost) to 5 (rightmost).
+
+So, if Eva is in position $ x $, Ada is in position $ x + 3 $.
+
+Since positions are from 1 to 5, the only possible values for $ x $ are:
+
+- $ x = 1 $ → Ada is in position 4
+- $ x = 2 $ → Ada is in position 5
+
+So, possible positions for Eva and Ada are:
+
+- (Eva: 1, Ada: 4)
+- (Eva: 2, Ada: 5)
+
+We'll explore both cases.
+
+---
+
+### Step 2: Consider each case
+
+#### Case 1: Eva is in position 1, Ada is in position 4
+
+Then, we",4,1024,"{""verification depth"": ""high"", ""solver efficiency"": ""medium""}","{""verification depth"": ""medium"", ""solver efficiency"": ""medium""}","{""verification depth"": 0.5, ""solver efficiency"": 0.5}",0.3333333333333333,,,,,,,,,,2,,False
+logic-101-10,scouts_d,1,initial,evaluate,,0,100,True,"The solution is correct. The reasoning is solid: the constraints are applied step-by-step, and the final arrangement satisfies all given conditions. The positions are correctly assigned, and the constraints are all met.",,100,"We are given the following constraints:
+
+1. **Ada is somewhere before Cora.**
+2. **Dan is somewhere before Ben.**
+3. **Ada is exactly 3 positions after Eva.**
+
+We are to find **which numbered position Dan occupies**.
+
+---
+
+### Step 1: Understand the positions
+
+There are 5 people: **Ada, Ben, Cora, Dan, Eva**
+
+They occupy positions 1 through 5, no two people in the same position.
+
+---
+
+### Step 2: Use the third constraint
+
+**Ada is exactly 3 positions after Eva.**
+
+This means:
+
+$$
+\text{Ada's position} = \text{Eva's position} + 3
+$$
+
+Let’s denote:
+
+- $ E $ = Eva's position  
+- $ A $ = Ada's position  
+- Then $ A = E + 3 $
+
+Since positions are from 1 to 5, $ E + 3 \leq 5 \Rightarrow E \leq 2 $
+
+So possible values for Eva are:
+
+- $ E = 1 \Rightarrow A = 4 $  
+- $ E = 2 \Rightarrow A = 5 $
+
+So Ada can be in position 4 or 5, and Eva in 1 or 2.
+
+---
+
+### Step 3: Consider the first constraint
+
+**Ada is somewhere before Cora.**
+
+So Cora must be in a position **greater than** Ada's.
+
+So if Ada is in 4 → Cora must be in 5  
+If Ada is in 5 → Cora must be in a position **greater than 5**, which is not possible.
+
+So **Ada cannot be in position 5**.
+
+Thus, **Ada must be in position 4**, and **Eva must be in position 1**.
+
+---
+
+### Step 4: Now we know:
+
+- Eva = 1  
+- Ada = 4  
+- Cora must be after Ada → Cora = 5
+
+So positions so far:
+
+- 1: Eva  
+- 2: ?  
+- 3: ?  
+- 4: Ada  
+- 5: Cora
+
+Remaining people: **Ben, Dan**
+
+Remaining positions: 2 and 3
+
+We also have the second constraint:
+
+**Dan is somewhere before Ben.**
+
+So Dan must be in position 2, and Ben in 3.
+
+---
+
+### Step 5: Final arrangement
+
+Positions:
+
+1: Eva  
+2: Dan  
+3",2,569,,,,,,,,,,,,,,2,,False

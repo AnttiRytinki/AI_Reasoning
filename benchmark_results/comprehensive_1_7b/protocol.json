@@ -1,0 +1,72 @@
+{
+  "methods": [
+    "direct",
+    "native_thinking",
+    "sequential",
+    "self_consistency",
+    "beam_search",
+    "evolutionary",
+    "scouts_d",
+    "scouts_d_2",
+    "scouts_d_3"
+  ],
+  "families": [
+    "challenge_arithmetic",
+    "challenge_logic",
+    "challenge_optimization"
+  ],
+  "seeds": [
+    101,
+    102
+  ],
+  "problems_per_family_seed": 10,
+  "budgets": {
+    "small": {
+      "max_calls": 16,
+      "max_output_tokens": 1024
+    },
+    "large": {
+      "max_calls": 48,
+      "max_output_tokens": 4096
+    }
+  },
+  "generations": 48,
+  "population": 3,
+  "num_predict": 512,
+  "num_ctx": 8192,
+  "temperature": 0.7,
+  "primary_grader": "tolerant_integer",
+  "secondary_grader": "strict_integer",
+  "native_thinking_whole_budget": true,
+  "formal_point_cap": 512,
+  "bootstrap_resamples": 5000,
+  "bootstrap_seed": 20261229,
+  "source_sha256": {
+    "benchmark_comprehensive.py": "1a098c50740e54336e26f44954e1200eb44e2449c3a2093d05a995aae3c3fd4c",
+    "benchmark.py": "80e3bc74a01147a042d2789eb2894c059c71388222c94ab25356e4b53cb1d6a0",
+    "reasoning.py": "dc3377f60625eab238f249b7e6fd663b51c0b4c3d58a8ea4d8b3f638360db32d",
+    "scouts_d_2.py": "2f79fd22e1237238baff6c684dfd19c90cdbf18a8c83592c27200d4d229b9f0b",
+    "scouts_d_3.py": "abbd289ec5fcc10668a36cfbb8601157915777be1086d17ee2b8efc0a05455fd",
+    "challenge_problems.py": "0fb787a13a5d4e2f79b11d4e22891c32b6233d393eea60e527e6947b2b5b5b1c",
+    "answer_parsing.py": "0f870fc770929484dec12eb0e087e639ea811d9ff41132ac8e734dc2090a8125",
+    "analyze_comprehensive.py": "d7dd5fe3b0523e0a51d6fc242aef6f96a8588c2297893cb56f5b6397bae03e6c"
+  },
+  "model": "qwen3:1.7b",
+  "url": "http://192.168.1.32:11434/api/generate",
+  "ollama_version": "0.40.2",
+  "model_digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "model_size_bytes": 1359293444,
+  "model_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen3",
+    "families": [
+      "qwen3"
+    ],
+    "parameter_size": "2.0B",
+    "quantization_level": "Q4_K_M",
+    "context_length": 40960,
+    "embedding_length": 2048,
+    "runner": "ggml"
+  }
+}

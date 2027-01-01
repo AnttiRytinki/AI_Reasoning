@@ -1,0 +1,51 @@
+id,question,expected,family,difficulty,metadata,llm_seed,algorithm_order
+logic-303-03,"There are 5 people, Ada, Ben, Cora, Dan, Eva, in a line. Each person occupies a different position from 1 to 5, numbered from left to right.
+- Eva is somewhere before Ben.
+- Ada is immediately before Ben.
+- Dan is immediately before Ada.
+- Cora is somewhere before Dan.
+- Eva is somewhere before Cora.
+Exactly which numbered position does Cora occupy?",2,logic,hard,"{""clues"": [[""before"", ""Eva"", ""Ben"", 0], [""gap"", ""Ada"", ""Ben"", 1], [""gap"", ""Dan"", ""Ada"", 1], [""before"", ""Cora"", ""Dan"", 0], [""before"", ""Eva"", ""Cora"", 0]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""solutions"": 1, ""target"": ""Cora""}",366457811,scouts_d_3_auto direct
+arithmetic-303-01,Calculate 6 - 32 * 96 exactly.,-3066,arithmetic,standard,"{""expression"": ""6 - 32 * 96""}",708911396,direct scouts_d_3_auto
+optimization-303-04,"A workshop produces items x, y, z in nonnegative whole-number quantities. Use x, y, z as the decision variable names.
+- Each unit of x uses 2 units of material and 4 hours of work, and has cost 14.
+- Each unit of y uses 3 units of material and 3 hours of work, and has cost 8.
+- Each unit of z uses 3 units of material and 3 hours of work, and has cost 27.
+There are at most 15 units of material and 21 hours of work available.
+At least 2 whole units in total must be produced.
+What is the minimum total cost attainable? Give the item quantities in your explanation and the integer objective value on the final line.",16,optimization,hard,"{""bounds"": [5, 5, 5], ""constraints"": [{""coefficients"": [2, 3, 3], ""relation"": ""<="", ""rhs"": 15}, {""coefficients"": [4, 3, 3], ""relation"": ""<="", ""rhs"": 21}, {""coefficients"": [1, 1, 1], ""relation"": "">="", ""rhs"": 2}], ""grid_points"": 216, ""objective"": [14, 8, 27], ""optimal_assignments"": [[0, 2, 0]], ""sense"": ""minimize"", ""variables"": [""x"", ""y"", ""z""]}",1998605320,scouts_d_3_auto direct
+logic-303-01,"There are 4 people, Ada, Ben, Cora, Dan, in a line. Each person occupies a different position from 1 to 4, numbered from left to right.
+- Cora is exactly 2 positions after Ada.
+- Cora is immediately before Ben.
+Exactly which numbered position does Cora occupy?",3,logic,standard,"{""clues"": [[""gap"", ""Ada"", ""Cora"", 2], [""gap"", ""Cora"", ""Ben"", 1]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""solutions"": 1, ""target"": ""Cora""}",1116163888,direct scouts_d_3_auto
+optimization-303-02,"A workshop produces items x, y in nonnegative whole-number quantities. Use x, y as the decision variable names.
+- Each unit of x uses 5 units of material and 5 hours of work, and has cost 7.
+- Each unit of y uses 3 units of material and 5 hours of work, and has cost 13.
+There are at most 24 units of material and 21 hours of work available.
+At least 4 whole units in total must be produced.
+What is the minimum total cost attainable? Give the item quantities in your explanation and the integer objective value on the final line.",28,optimization,standard,"{""bounds"": [4, 4], ""constraints"": [{""coefficients"": [5, 3], ""relation"": ""<="", ""rhs"": 24}, {""coefficients"": [5, 5], ""relation"": ""<="", ""rhs"": 21}, {""coefficients"": [1, 1], ""relation"": "">="", ""rhs"": 4}], ""grid_points"": 25, ""objective"": [7, 13], ""optimal_assignments"": [[4, 0]], ""sense"": ""minimize"", ""variables"": [""x"", ""y""]}",28409853,scouts_d_3_auto direct
+arithmetic-303-03,Calculate (76 + 13) * (34 - 69) + 71 exactly.,-3044,arithmetic,hard,"{""expression"": ""(76 + 13) * (34 - 69) + 71""}",1987377205,direct scouts_d_3_auto
+arithmetic-303-02,Calculate (74 - 68) * 52 exactly.,312,arithmetic,standard,"{""expression"": ""(74 - 68) * 52""}",106749783,direct scouts_d_3_auto
+optimization-303-03,"A workshop produces items x, y, z in nonnegative whole-number quantities. Use x, y, z as the decision variable names.
+- Each unit of x uses 2 units of material and 3 hours of work, and has profit 26.
+- Each unit of y uses 2 units of material and 5 hours of work, and has profit 18.
+- Each unit of z uses 5 units of material and 4 hours of work, and has profit 13.
+There are at most 12 units of material and 21 hours of work available.
+What is the maximum total profit attainable? Give the item quantities in your explanation and the integer objective value on the final line.",156,optimization,hard,"{""bounds"": [6, 4, 2], ""constraints"": [{""coefficients"": [2, 2, 5], ""relation"": ""<="", ""rhs"": 12}, {""coefficients"": [3, 5, 4], ""relation"": ""<="", ""rhs"": 21}], ""grid_points"": 105, ""objective"": [26, 18, 13], ""optimal_assignments"": [[6, 0, 0]], ""sense"": ""maximize"", ""variables"": [""x"", ""y"", ""z""]}",1494717446,direct scouts_d_3_auto
+optimization-303-01,"A workshop produces items x, y in nonnegative whole-number quantities. Use x, y as the decision variable names.
+- Each unit of x uses 2 units of material and 3 hours of work, and has profit 13.
+- Each unit of y uses 3 units of material and 2 hours of work, and has profit 23.
+There are at most 21 units of material and 21 hours of work available.
+What is the maximum total profit attainable? Give the item quantities in your explanation and the integer objective value on the final line.",161,optimization,standard,"{""bounds"": [7, 7], ""constraints"": [{""coefficients"": [2, 3], ""relation"": ""<="", ""rhs"": 21}, {""coefficients"": [3, 2], ""relation"": ""<="", ""rhs"": 21}], ""grid_points"": 64, ""objective"": [13, 23], ""optimal_assignments"": [[0, 7]], ""sense"": ""maximize"", ""variables"": [""x"", ""y""]}",1106545943,scouts_d_3_auto direct
+logic-303-02,"There are 4 people, Ada, Ben, Cora, Dan, in a line. Each person occupies a different position from 1 to 4, numbered from left to right.
+- Ben occupies position 1.
+- Ada is exactly 2 positions after Dan.
+Exactly which numbered position does Dan occupy?",2,logic,standard,"{""clues"": [[""position"", ""Ben"", """", 1], [""gap"", ""Dan"", ""Ada"", 2]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""solutions"": 1, ""target"": ""Dan""}",1188266058,scouts_d_3_auto direct
+logic-303-04,"There are 5 people, Ada, Ben, Cora, Dan, Eva, in a line. Each person occupies a different position from 1 to 5, numbered from left to right.
+- Ada is somewhere before Dan.
+- Dan occupies position 5.
+- Dan is exactly 4 positions after Ben.
+- Cora occupies position 3.
+- Eva is exactly 2 positions after Ada.
+Exactly which numbered position does Ada occupy?",2,logic,hard,"{""clues"": [[""before"", ""Ada"", ""Dan"", 0], [""position"", ""Dan"", """", 5], [""gap"", ""Ben"", ""Dan"", 4], [""position"", ""Cora"", """", 3], [""gap"", ""Ada"", ""Eva"", 2]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""solutions"": 1, ""target"": ""Ada""}",12986135,direct scouts_d_3_auto
+arithmetic-303-04,Calculate 78 - 17 * (90 + 52) + 19 exactly.,-2317,arithmetic,hard,"{""expression"": ""78 - 17 * (90 + 52) + 19""}",452988534,direct scouts_d_3_auto

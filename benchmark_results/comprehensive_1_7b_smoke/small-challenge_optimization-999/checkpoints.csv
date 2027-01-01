@@ -1,0 +1,745 @@
+problem_id,algorithm,generation,generation_complete,final,execution_order,llm_seed,expected,parsed,correct,answer,calls,input_tokens,output_tokens,cached_input_tokens,seconds
+optimization-999-01,scouts_d_3,1,True,False,1,484805173,130,0,False,"Best feasible solution found: x = 0, y = 0.
+profit (maximize): 0.
+Constraint checks:
+- material: 0 <= 24 (satisfied)
+- work: 0 <= 22 (satisfied)
+
+FINAL: 0",2,640,236,3,1.1002055740100332
+optimization-999-01,scouts_d_3,2,True,False,1,484805173,130,15,False,"Best feasible solution found: x = 1, y = 0.
+profit (maximize): 15.
+Constraint checks:
+- material: 2 <= 24 (satisfied)
+- work: 5 <= 22 (satisfied)
+
+FINAL: 15",2,640,236,3,1.1003274859976955
+optimization-999-01,scouts_d_3,3,True,False,1,484805173,130,30,False,"Best feasible solution found: x = 2, y = 0.
+profit (maximize): 30.
+Constraint checks:
+- material: 4 <= 24 (satisfied)
+- work: 10 <= 22 (satisfied)
+
+FINAL: 30",2,640,236,3,1.1004263079958037
+optimization-999-01,scouts_d_3,4,True,False,1,484805173,130,45,False,"Best feasible solution found: x = 3, y = 0.
+profit (maximize): 45.
+Constraint checks:
+- material: 6 <= 24 (satisfied)
+- work: 15 <= 22 (satisfied)
+
+FINAL: 45",2,640,236,3,1.1005180290085264
+optimization-999-01,scouts_d_3,5,True,False,1,484805173,130,60,False,"Best feasible solution found: x = 4, y = 0.
+profit (maximize): 60.
+Constraint checks:
+- material: 8 <= 24 (satisfied)
+- work: 20 <= 22 (satisfied)
+
+FINAL: 60",2,640,236,3,1.1006062609958462
+optimization-999-01,scouts_d_3,6,True,False,1,484805173,130,70,False,"Best feasible solution found: x = 3, y = 1.
+profit (maximize): 70.
+Constraint checks:
+- material: 11 <= 24 (satisfied)
+- work: 18 <= 22 (satisfied)
+
+FINAL: 70",2,640,236,3,1.1007587439962663
+optimization-999-01,scouts_d_3,7,True,False,1,484805173,130,95,False,"Best feasible solution found: x = 3, y = 2.
+profit (maximize): 95.
+Constraint checks:
+- material: 16 <= 24 (satisfied)
+- work: 21 <= 22 (satisfied)
+
+FINAL: 95",2,640,236,3,1.1009206970047671
+optimization-999-01,scouts_d_3,8,True,False,1,484805173,130,105,False,"Best feasible solution found: x = 2, y = 3.
+profit (maximize): 105.
+Constraint checks:
+- material: 19 <= 24 (satisfied)
+- work: 19 <= 22 (satisfied)
+
+FINAL: 105",2,640,236,3,1.1012147419969551
+optimization-999-01,scouts_d_3,9,True,False,1,484805173,130,130,True,"Best feasible solution found: x = 2, y = 4.
+profit (maximize): 130.
+Constraint checks:
+- material: 24 <= 24 (satisfied)
+- work: 22 <= 22 (satisfied)
+
+FINAL: 130",2,640,236,3,1.101302613998996
+optimization-999-01,scouts_d_3,10,True,False,1,484805173,130,130,True,"Best feasible solution found: x = 2, y = 4.
+profit (maximize): 130.
+Constraint checks:
+- material: 24 <= 24 (satisfied)
+- work: 22 <= 22 (satisfied)
+
+FINAL: 130",2,640,236,3,1.102307262015529
+optimization-999-01,scouts_d_3,11,True,False,1,484805173,130,130,True,"Best feasible solution found: x = 2, y = 4.
+profit (maximize): 130.
+Constraint checks:
+- material: 24 <= 24 (satisfied)
+- work: 22 <= 22 (satisfied)
+
+FINAL: 130",2,640,236,3,1.102392453001812
+optimization-999-01,scouts_d_3,12,True,False,1,484805173,130,130,True,"Best feasible solution found: x = 2, y = 4.
+profit (maximize): 130.
+Constraint checks:
+- material: 24 <= 24 (satisfied)
+- work: 22 <= 22 (satisfied)
+
+FINAL: 130",2,640,236,3,1.1026301280071493
+optimization-999-01,scouts_d_3,13,True,False,1,484805173,130,130,True,"Best feasible solution found: x = 2, y = 4.
+profit (maximize): 130.
+Constraint checks:
+- material: 24 <= 24 (satisfied)
+- work: 22 <= 22 (satisfied)
+
+FINAL: 130",2,640,236,3,1.102715018991148
+optimization-999-01,scouts_d_3,14,True,False,1,484805173,130,130,True,"Best feasible solution found: x = 2, y = 4.
+profit (maximize): 130.
+Constraint checks:
+- material: 24 <= 24 (satisfied)
+- work: 22 <= 22 (satisfied)
+
+FINAL: 130",2,640,236,3,1.1027799400035292
+optimization-999-01,scouts_d_3,15,True,False,1,484805173,130,130,True,"Best feasible solution found: x = 2, y = 4.
+profit (maximize): 130.
+Constraint checks:
+- material: 24 <= 24 (satisfied)
+- work: 22 <= 22 (satisfied)
+
+FINAL: 130",2,640,236,3,1.102842611988308
+optimization-999-01,scouts_d_3,16,True,False,1,484805173,130,130,True,"Best feasible solution found: x = 2, y = 4.
+profit (maximize): 130.
+Constraint checks:
+- material: 24 <= 24 (satisfied)
+- work: 22 <= 22 (satisfied)
+
+FINAL: 130",2,640,236,3,1.1029539539886173
+optimization-999-01,scouts_d_3,17,True,False,1,484805173,130,130,True,"Best feasible solution found: x = 2, y = 4.
+profit (maximize): 130.
+Constraint checks:
+- material: 24 <= 24 (satisfied)
+- work: 22 <= 22 (satisfied)
+
+FINAL: 130",2,640,236,3,1.103127026988659
+optimization-999-01,scouts_d_3,18,True,False,1,484805173,130,130,True,"Best feasible solution found: x = 2, y = 4.
+profit (maximize): 130.
+Constraint checks:
+- material: 24 <= 24 (satisfied)
+- work: 22 <= 22 (satisfied)
+
+FINAL: 130",2,640,236,3,1.1031911979953293
+optimization-999-01,scouts_d_3,19,True,True,1,484805173,130,130,True,"Globally optimal for the formulated model (all grid positions checked): x = 2, y = 4.
+profit (maximize): 130.
+Constraint checks:
+- material: 24 <= 24 (satisfied)
+- work: 22 <= 22 (satisfied)
+
+Model explanation: The optimal solution is x = 2, y = 4, which uses exactly 24 units of material and 22 hours of work. This results in a total profit of 130, which is the maximum achievable under the given constraints.
+
+FINAL: 130",3,921,317,6,1.4871537820145022
+optimization-999-01,self_consistency,1,True,False,2,484805173,130,,False,"To solve this problem, we need to maximize the profit from producing items $ x $ and $ y $ under the given constraints.
+
+### Problem Summary:
+- **Objective:** Maximize profit $ P = 15x + 25y $
+- **Constraints:**
+  - $ 2x + 5y \leq 24 $ (material constraint)
+  - $ 3x + 5y \leq 22 $ (work constraint)
+  - $ x, y \geq 0 $ (nonnegative quantities)
+
+---
+
+### Step 1: Use the **two-variable simplex method** or **graphical approach**.
+
+We can use the **graphical method** for this problem since there are two variables and two constraints.
+
+---
+
+### Step 2: Plot the constraints
+
+#### Material constraint:
+$$
+2x + 5y \leq 24
+$$
+- At $ x = 0 $: $ 5y \leq 24 \Rightarrow y \leq 4.8 $
+- At $ y = 0 $: $ 2x \leq 24 \Rightarrow x \leq 12 $
+
+#### Work constraint:
+$$
+3x + 5y \leq 22
+$$
+- At $ x = 0 $: $ 5y \leq 22 \Rightarrow y \leq 4.4 $
+- At $ y = 0 $: $ 3x \leq 22 \Rightarrow x \leq 7.33 $
+
+So the feasible region is bounded by:
+- $ x = 0 $, $ y = 0 $
+- $ x = 12 $, $ y = 0 $
+- $ y = 4.8 $, $ x = 0 $
+- $ y = 4.4 $, $ x = 0 $
+- $ x = 7.33 $, $ y = 0 $
+- $ x = 0 $, $ y = 4.4 $
+- $ 3x + 5y = 22 $ and $ 2x + 5y = 24 $
+
+---
+
+### Step 3: Evaluate the objective function at the vertices of the feasible region.
+
+We evaluate the profit function at the **corner points** of the feasible region.
+
+#### Vertex 1: $ (0, 0) $
+$$
+P = 15",1,163,512,0,2.0581715000153054
+optimization-999-01,self_consistency,2,True,True,2,484805173,130,,False,"To solve this problem, we need to maximize the profit from producing items $ x $ and $ y $ under the given constraints.
+
+### Problem Summary:
+- **Objective:** Maximize profit $ P = 15x + 25y $
+- **Constraints:**
+  - $ 2x + 5y \leq 24 $ (material constraint)
+  - $ 3x + 5y \leq 22 $ (work constraint)
+  - $ x, y \geq 0 $ (nonnegative quantities)
+
+---
+
+### Step 1: Use the **two-variable simplex method** or **graphical approach**.
+
+We can use the **graphical method** for this problem since there are two variables and two constraints.
+
+---
+
+### Step 2: Plot the constraints
+
+#### Material constraint:
+$$
+2x + 5y \leq 24
+$$
+- At $ x = 0 $: $ 5y \leq 24 \Rightarrow y \leq 4.8 $
+- At $ y = 0 $: $ 2x \leq 24 \Rightarrow x \leq 12 $
+
+#### Work constraint:
+$$
+3x + 5y \leq 22
+$$
+- At $ x = 0 $: $ 5y \leq 22 \Rightarrow y \leq 4.4 $
+- At $ y = 0 $: $ 3x \leq 22 \Rightarrow x \leq 7.33 $
+
+So the feasible region is bounded by:
+- $ x = 0 $, $ y = 0 $
+- $ x = 12 $, $ y = 0 $
+- $ y = 4.8 $, $ x = 0 $
+- $ y = 4.4 $, $ x = 0 $
+- $ x = 7.33 $, $ y = 0 $
+- $ x = 0 $, $ y = 4.4 $
+- $ 3x + 5y = 22 $ and $ 2x + 5y = 24 $
+
+---
+
+### Step 3: Evaluate the objective function at the vertices of the feasible region.
+
+We evaluate the profit function at the **corner points** of the feasible region.
+
+#### Vertex 1: $ (0, 0) $
+$$
+P = 15",2,326,1024,162,4.036214927007677
+optimization-999-01,direct,1,True,True,3,484805173,130,,False,"To solve this problem, we need to maximize the profit from producing items $ x $ and $ y $ under the given constraints.
+
+### Problem Summary:
+- **Objective:** Maximize profit $ P = 15x + 25y $
+- **Constraints:**
+  - $ 2x + 5y \leq 24 $ (material constraint)
+  - $ 3x + 5y \leq 22 $ (work constraint)
+  - $ x, y \geq 0 $ (nonnegative quantities)
+
+---
+
+### Step 1: Use the **two-variable simplex method** or **graphical approach**.
+
+We can use the **graphical method** for this problem since there are two variables and two constraints.
+
+---
+
+### Step 2: Plot the constraints
+
+#### Material constraint:
+$$
+2x + 5y \leq 24
+$$
+- At $ x = 0 $: $ 5y \leq 24 \Rightarrow y \leq 4.8 $
+- At $ y = 0 $: $ 2x \leq 24 \Rightarrow x \leq 12 $
+
+#### Work constraint:
+$$
+3x + 5y \leq 22
+$$
+- At $ x = 0 $: $ 5y \leq 22 \Rightarrow y \leq 4.4 $
+- At $ y = 0 $: $ 3x \leq 22 \Rightarrow x \leq 7.33 $
+
+So the feasible region is bounded by:
+- $ x = 0 $, $ y = 0 $
+- $ x = 12 $, $ y = 0 $
+- $ y = 4.8 $, $ x = 0 $
+- $ y = 4.4 $, $ x = 0 $
+- $ x = 7.33 $, $ y = 0 $
+- $ x = 0 $, $ y = 4.4 $
+- $ 3x + 5y = 22 $ and $ 2x + 5y = 24 $
+
+---
+
+### Step 3: Evaluate the objective function at the vertices of the feasible region.
+
+We evaluate the profit function at the **corner points** of the feasible region.
+
+#### Vertex 1: $ (0, 0) $
+$$
+P = 15",1,163,512,0,2.0800619410001673
+optimization-999-01,beam_search,1,True,False,4,484805173,130,,False,"To solve this problem, we need to maximize the profit from producing items $ x $ and $ y $ under the given constraints.
+
+### Problem Summary:
+- **Objective:** Maximize profit $ P = 15x + 25y $
+- **Constraints:**
+  - $ 2x + 5y \leq 24 $ (material constraint)
+  - $ 3x + 5y \leq 22 $ (work constraint)
+  - $ x, y \geq 0 $ (nonnegative quantities)
+
+---
+
+### Step 1: Use the **two-variable simplex method** or **graphical approach**.
+
+We can use the **graphical method** for this problem since there are two variables and two constraints.
+
+---
+
+### Step 2: Plot the constraints
+
+#### Material constraint:
+$$
+2x + 5y \leq 24
+$$
+- At $ x = 0 $: $ 5y \leq 24 \Rightarrow y \leq 4.8 $
+- At $ y = 0 $: $ 2x \leq 24 \Rightarrow x \leq 12 $
+
+#### Work constraint:
+$$
+3x + 5y \leq 22
+$$
+- At $ x = 0 $: $ 5y \leq 22 \Rightarrow y \leq 4.4 $
+- At $ y = 0 $: $ 3x \leq 22 \Rightarrow x \leq 7.33 $
+
+So the feasible region is bounded by:
+- $ x = 0 $, $ y = 0 $
+- $ x = 12 $, $ y = 0 $
+- $ y = 4.8 $, $ x = 0 $
+- $ y = 4.4 $, $ x = 0 $
+- $ x = 7.33 $, $ y = 0 $
+- $ x = 0 $, $ y = 4.4 $
+- $ 3x + 5y = 22 $ and $ 2x + 5y = 24 $
+
+---
+
+### Step 3: Evaluate the objective function at the vertices of the feasible region.
+
+We evaluate the profit function at the **corner points** of the feasible region.
+
+#### Vertex 1: $ (0, 0) $
+$$
+P = 15",2,919,640,3,2.709425213979557
+optimization-999-01,beam_search,2,False,True,4,484805173,130,,False,"To solve this problem, we need to maximize the profit from producing items $ x $ and $ y $ under the given constraints.
+
+### Problem Summary:
+- **Objective:** Maximize profit $ P = 15x + 25y $
+- **Constraints:**
+  - $ 2x + 5y \leq 24 $ (material constraint)
+  - $ 3x + 5y \leq 22 $ (work constraint)
+  - $ x, y \geq 0 $ (nonnegative quantities)
+
+---
+
+### Step 1: Use the **two-variable simplex method** or **graphical approach**.
+
+We can use the **graphical method** for this problem since there are two variables and two constraints.
+
+---
+
+### Step 2: Plot the constraints
+
+#### Material constraint:
+$$
+2x + 5y \leq 24
+$$
+- At $ x = 0 $: $ 5y \leq 24 \Rightarrow y \leq 4.8 $
+- At $ y = 0 $: $ 2x \leq 24 \Rightarrow x \leq 12 $
+
+#### Work constraint:
+$$
+3x + 5y \leq 22
+$$
+- At $ x = 0 $: $ 5y \leq 22 \Rightarrow y \leq 4.4 $
+- At $ y = 0 $: $ 3x \leq 22 \Rightarrow x \leq 7.33 $
+
+So the feasible region is bounded by:
+- $ x = 0 $, $ y = 0 $
+- $ x = 12 $, $ y = 0 $
+- $ y = 4.8 $, $ x = 0 $
+- $ y = 4.4 $, $ x = 0 $
+- $ x = 7.33 $, $ y = 0 $
+- $ x = 0 $, $ y = 4.4 $
+- $ 3x + 5y = 22 $ and $ 2x + 5y = 24 $
+
+---
+
+### Step 3: Evaluate the objective function at the vertices of the feasible region.
+
+We evaluate the profit function at the **corner points** of the feasible region.
+
+#### Vertex 1: $ (0, 0) $
+$$
+P = 15",3,1619,1024,6,4.327031641994836
+optimization-999-01,scouts_d_2,1,True,False,5,484805173,130,,False,"We are given a linear programming problem with the following variables:
+
+- $ x $: number of units of item $ x $ (nonnegative whole number)
+- $ y $: number of units of item $ y $ (nonnegative whole number)
+
+**Constraints:**
+
+1. Material constraint:  
+   Each unit of $ x $ uses 2 units of material, and each unit of $ y $ uses 5 units of material.  
+   Total material used ≤ 24  
+   $ 2x + 5y \leq 24 $
+
+2. Work time constraint:  
+   Each unit of $ x $ uses 5 hours of work, and each unit of $ y $ uses 3 hours of work.  
+   Total work time used ≤ 22  
+   $ 5x + 3y \leq 22 $
+
+3. Nonnegativity:  
+   $ x \geq 0 $, $ y \geq 0 $, and $ x, y $ are integers.
+
+**Objective function:**  
+Maximize profit:  
+$$ P = 15x + 25y $$
+
+---
+
+### Step 1: Generate feasible integer points
+
+We will test integer values of $ x $ and $ y $ that satisfy the constraints.
+
+Start with $ x = 0 $:
+
+- From $ 5x + 3y \leq 22 $, when $ x = 0 $:  
+  $ 3y \leq 22 \Rightarrow y \leq 7 $  
+  So $ y = 0, 1, 2, ..., 7 $
+
+- From $ 2x + 5y \leq 24 $:  
+  $ 5y \leq 24 \Rightarrow y \leq 4.8 $  
+  So $ y = 0, 1, 2, 3, 4 $
+
+Thus, for $ x = 0 $, possible $ y $ values are $ 0, 1, 2, 3, 4 $
+
+Now test these values and calculate profit for each:
+
+| $ y $ | Profit $ 15x + 25y $ | Material $ 2x + 5y $ | Work Time $ 5x + 3y $ |
+|--------|------------------------|------------------------|-------------------------|
+| 0      | 0                      | 0                      | 0",3,1301,790,6,3.364642353990348
+optimization-999-01,scouts_d_2,2,False,True,5,484805173,130,,False,"We are given a linear programming problem with the following variables:
+
+- $ x $: number of units of item $ x $ (nonnegative whole number)
+- $ y $: number of units of item $ y $ (nonnegative whole number)
+
+**Constraints:**
+
+1. Material constraint:  
+   Each unit of $ x $ uses 2 units of material, and each unit of $ y $ uses 5 units of material.  
+   Total material used ≤ 24  
+   $ 2x + 5y \leq 24 $
+
+2. Work time constraint:  
+   Each unit of $ x $ uses 5 hours of work, and each unit of $ y $ uses 3 hours of work.  
+   Total work time used ≤ 22  
+   $ 5x + 3y \leq 22 $
+
+3. Nonnegativity:  
+   $ x \geq 0 $, $ y \geq 0 $, and $ x, y $ are integers.
+
+**Objective function:**  
+Maximize profit:  
+$$ P = 15x + 25y $$
+
+---
+
+### Step 1: Generate feasible integer points
+
+We will test integer values of $ x $ and $ y $ that satisfy the constraints.
+
+Start with $ x = 0 $:
+
+- From $ 5x + 3y \leq 22 $, when $ x = 0 $:  
+  $ 3y \leq 22 \Rightarrow y \leq 7 $  
+  So $ y = 0, 1, 2, ..., 7 $
+
+- From $ 2x + 5y \leq 24 $:  
+  $ 5y \leq 24 \Rightarrow y \leq 4.8 $  
+  So $ y = 0, 1, 2, 3, 4 $
+
+Thus, for $ x = 0 $, possible $ y $ values are $ 0, 1, 2, 3, 4 $
+
+Now test these values and calculate profit for each:
+
+| $ y $ | Profit $ 15x + 25y $ | Material $ 2x + 5y $ | Work Time $ 5x + 3y $ |
+|--------|------------------------|------------------------|-------------------------|
+| 0      | 0                      | 0                      | 0",4,1561,1024,9,4.333920353994472
+optimization-999-01,native_thinking,1,True,True,6,484805173,130,,False,,1,157,1024,0,4.071382726018783
+optimization-999-01,scouts_d,1,True,False,7,484805173,130,,False,"To solve this problem, we need to maximize the profit from producing items $ x $ and $ y $ under the given constraints.
+
+### Problem Summary:
+- **Objective:** Maximize profit $ P = 15x + 25y $
+- **Constraints:**
+  - $ 2x + 5y \leq 24 $ (material constraint)
+  - $ 3x + 5y \leq 22 $ (work constraint)
+  - $ x, y \geq 0 $ (nonnegative quantities)
+
+---
+
+### Step 1: Use the **two-variable simplex method** or **graphical approach**.
+
+We can use the **graphical method** for this problem since there are two variables and two constraints.
+
+---
+
+### Step 2: Plot the constraints
+
+#### Material constraint:
+$$
+2x + 5y \leq 24
+$$
+- At $ x = 0 $: $ 5y \leq 24 \Rightarrow y \leq 4.8 $
+- At $ y = 0 $: $ 2x \leq 24 \Rightarrow x \leq 12 $
+
+#### Work constraint:
+$$
+3x + 5y \leq 22
+$$
+- At $ x = 0 $: $ 5y \leq 22 \Rightarrow y \leq 4.4 $
+- At $ y = 0 $: $ 3x \leq 22 \Rightarrow x \leq 7.33 $
+
+So the feasible region is bounded by:
+- $ x = 0 $, $ y = 0 $
+- $ x = 12 $, $ y = 0 $
+- $ y = 4.8 $, $ x = 0 $
+- $ y = 4.4 $, $ x = 0 $
+- $ x = 7.33 $, $ y = 0 $
+- $ x = 0 $, $ y = 4.4 $
+- $ 3x + 5y = 22 $ and $ 2x + 5y = 24 $
+
+---
+
+### Step 3: Evaluate the objective function at the vertices of the feasible region.
+
+We evaluate the profit function at the **corner points** of the feasible region.
+
+#### Vertex 1: $ (0, 0) $
+$$
+P = 15",2,919,640,3,2.6888260889973026
+optimization-999-01,scouts_d,2,False,True,7,484805173,130,,False,"To solve this problem, we need to maximize the profit from producing items $ x $ and $ y $ under the given constraints.
+
+### Problem Summary:
+- **Objective:** Maximize profit $ P = 15x + 25y $
+- **Constraints:**
+  - $ 2x + 5y \leq 24 $ (material constraint)
+  - $ 3x + 5y \leq 22 $ (work constraint)
+  - $ x, y \geq 0 $ (nonnegative quantities)
+
+---
+
+### Step 1: Use the **two-variable simplex method** or **graphical approach**.
+
+We can use the **graphical method** for this problem since there are two variables and two constraints.
+
+---
+
+### Step 2: Plot the constraints
+
+#### Material constraint:
+$$
+2x + 5y \leq 24
+$$
+- At $ x = 0 $: $ 5y \leq 24 \Rightarrow y \leq 4.8 $
+- At $ y = 0 $: $ 2x \leq 24 \Rightarrow x \leq 12 $
+
+#### Work constraint:
+$$
+3x + 5y \leq 22
+$$
+- At $ x = 0 $: $ 5y \leq 22 \Rightarrow y \leq 4.4 $
+- At $ y = 0 $: $ 3x \leq 22 \Rightarrow x \leq 7.33 $
+
+So the feasible region is bounded by:
+- $ x = 0 $, $ y = 0 $
+- $ x = 12 $, $ y = 0 $
+- $ y = 4.8 $, $ x = 0 $
+- $ y = 4.4 $, $ x = 0 $
+- $ x = 7.33 $, $ y = 0 $
+- $ x = 0 $, $ y = 4.4 $
+- $ 3x + 5y = 22 $ and $ 2x + 5y = 24 $
+
+---
+
+### Step 3: Evaluate the objective function at the vertices of the feasible region.
+
+We evaluate the profit function at the **corner points** of the feasible region.
+
+#### Vertex 1: $ (0, 0) $
+$$
+P = 15",3,1639,1024,6,4.307310743024573
+optimization-999-01,sequential,1,True,False,8,484805173,130,,False,"To solve this problem, we need to maximize the profit from producing items $ x $ and $ y $ under the given constraints.
+
+### Problem Summary:
+- **Objective:** Maximize profit $ P = 15x + 25y $
+- **Constraints:**
+  - $ 2x + 5y \leq 24 $ (material constraint)
+  - $ 3x + 5y \leq 22 $ (work constraint)
+  - $ x, y \geq 0 $ (nonnegative quantities)
+
+---
+
+### Step 1: Use the **two-variable simplex method** or **graphical approach**.
+
+We can use the **graphical method** for this problem since there are two variables and two constraints.
+
+---
+
+### Step 2: Plot the constraints
+
+#### Material constraint:
+$$
+2x + 5y \leq 24
+$$
+- At $ x = 0 $: $ 5y \leq 24 \Rightarrow y \leq 4.8 $
+- At $ y = 0 $: $ 2x \leq 24 \Rightarrow x \leq 12 $
+
+#### Work constraint:
+$$
+3x + 5y \leq 22
+$$
+- At $ x = 0 $: $ 5y \leq 22 \Rightarrow y \leq 4.4 $
+- At $ y = 0 $: $ 3x \leq 22 \Rightarrow x \leq 7.33 $
+
+So the feasible region is bounded by:
+- $ x = 0 $, $ y = 0 $
+- $ x = 12 $, $ y = 0 $
+- $ y = 4.8 $, $ x = 0 $
+- $ y = 4.4 $, $ x = 0 $
+- $ x = 7.33 $, $ y = 0 $
+- $ x = 0 $, $ y = 4.4 $
+- $ 3x + 5y = 22 $ and $ 2x + 5y = 24 $
+
+---
+
+### Step 3: Evaluate the objective function at the vertices of the feasible region.
+
+We evaluate the profit function at the **corner points** of the feasible region.
+
+#### Vertex 1: $ (0, 0) $
+$$
+P = 15",1,163,512,0,2.0521870410011616
+optimization-999-01,sequential,2,True,True,8,484805173,130,,False,"### Improved Solution
+
+To solve this problem, we need to maximize the profit from producing items $ x $ and $ y $ under the given constraints.
+
+---
+
+### Problem Summary:
+- **Objective:** Maximize profit $ P = 15x + 25y $
+- **Constraints:**
+  - $ 2x + 5y \leq 24 $ (material constraint)
+  - $ 3x + 5y \leq 22 $ (work constraint)
+  - $ x, y \geq 0 $ (nonnegative quantities)
+
+---
+
+### Step 1: Identify the Feasible Region
+
+We plot the constraints and find the feasible region. The vertices of the feasible region are:
+
+1. $ (0, 0) $
+2. $ (0, 4.4) $ (from work constraint)
+3. $ (7.33, 0) $ (from work constraint)
+4. $ (4.8, 0) $ (from material constraint)
+5. $ (0, 4.8) $ (from material constraint)
+6. Intersection of $ 2x + 5y = 24 $ and $ 3x + 5y = 22 $
+
+---
+
+### Step 2: Evaluate Profit at Vertices
+
+We evaluate the profit function $ P = 15x + 25y $ at each vertex.
+
+1. **At $ (0, 0) $:**
+   $$
+   P = 15(0) + 25(0) = 0
+   $$
+
+2. **At $ (0, 4.4) $:**
+   $$
+   P = 15(0) + 25(4.4) = 110
+   $$
+
+3. **At $ (7.33, 0) $:**
+   $$
+   P = 15(7.33) + 25(0) = 110
+   $$
+
+4. **At $ (4.8, 0) $:**
+   $$
+   P = 15(4.8) + 25(0) = 72
+   $$
+
+5. **At $ (0, 4.8) $:**
+   $$
+   P = 15(0) + 25(4.8) =",2,855,1024,3,4.1815599350084085
+optimization-999-01,evolutionary,1,False,True,9,484805173,130,,False,"To solve this problem, we need to maximize the profit from producing items $ x $ and $ y $ under the given constraints.
+
+### Problem Summary:
+- **Objective:** Maximize profit $ P = 15x + 25y $
+- **Constraints:**
+  - $ 2x + 5y \leq 24 $ (material constraint)
+  - $ 3x + 5y \leq 22 $ (work constraint)
+  - $ x, y \geq 0 $ (nonnegative quantities)
+
+---
+
+### Step 1: Use the **two-variable simplex method** or **graphical approach**.
+
+We can use the **graphical method** for this problem since there are two variables and two constraints.
+
+---
+
+### Step 2: Plot the constraints
+
+#### Material constraint:
+$$
+2x + 5y \leq 24
+$$
+- At $ x = 0 $: $ 5y \leq 24 \Rightarrow y \leq 4.8 $
+- At $ y = 0 $: $ 2x \leq 24 \Rightarrow x \leq 12 $
+
+#### Work constraint:
+$$
+3x + 5y \leq 22
+$$
+- At $ x = 0 $: $ 5y \leq 22 \Rightarrow y \leq 4.4 $
+- At $ y = 0 $: $ 3x \leq 22 \Rightarrow x \leq 7.33 $
+
+So the feasible region is bounded by:
+- $ x = 0 $, $ y = 0 $
+- $ x = 12 $, $ y = 0 $
+- $ y = 4.8 $, $ x = 0 $
+- $ y = 4.4 $, $ x = 0 $
+- $ x = 7.33 $, $ y = 0 $
+- $ x = 0 $, $ y = 4.4 $
+- $ 3x + 5y = 22 $ and $ 2x + 5y = 24 $
+
+---
+
+### Step 3: Evaluate the objective function at the vertices of the feasible region.
+
+We evaluate the profit function at the **corner points** of the feasible region.
+
+#### Vertex 1: $ (0, 0) $
+$$
+P = 15",2,326,1024,162,4.0315402100095525

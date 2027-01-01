@@ -1,0 +1,13 @@
+problem_id,family,expected,selected_route,expected_route,routing_correct,actual_method,formal_verified,logic_model_fidelity,correct,calls,output_tokens,routing_output_tokens,seconds
+logic-303-03,logic,2,finite_domain,finite_domain,True,finite_domain,True,equivalent,True,3,345,11,1.7133909150143154
+arithmetic-303-01,arithmetic,-3066,semantic,semantic,True,semantic,,,True,8,1024,7,4.24028745101532
+optimization-303-04,optimization,16,linear_integer,linear_integer,True,linear_integer,True,,True,4,419,11,1.9200734140176792
+logic-303-01,logic,3,finite_domain,finite_domain,True,finite_domain,True,equivalent,True,3,237,11,1.2400019080087077
+optimization-303-02,optimization,28,linear_integer,linear_integer,True,linear_integer,True,,True,4,367,11,1.7632558360055555
+arithmetic-303-03,arithmetic,-3044,semantic,semantic,True,semantic,,,True,9,1024,7,4.408837231982034
+arithmetic-303-02,arithmetic,312,semantic,semantic,True,semantic,,,True,11,1024,7,4.373720567993587
+optimization-303-03,optimization,156,linear_integer,linear_integer,True,linear_integer,True,,True,4,386,11,1.8397702010115609
+optimization-303-01,optimization,161,linear_integer,linear_integer,True,linear_integer,True,,True,4,359,11,1.6854001939937007
+logic-303-02,logic,2,finite_domain,finite_domain,True,finite_domain,True,equivalent,True,3,217,11,1.0984009550011251
+logic-303-04,logic,2,finite_domain,finite_domain,True,fallback,,,False,6,1024,11,4.594052684988128
+arithmetic-303-04,arithmetic,-2317,semantic,semantic,True,semantic,,,True,7,1024,7,4.318871997995302

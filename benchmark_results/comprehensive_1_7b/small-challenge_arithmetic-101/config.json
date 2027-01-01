@@ -1,0 +1,123 @@
+{
+  "problems": 10,
+  "generator": "challenge_arithmetic",
+  "seed": 101,
+  "generations": 48,
+  "population": 3,
+  "max_calls": 16,
+  "max_output_tokens": 1024,
+  "num_predict": 512,
+  "num_ctx": 8192,
+  "temperature": 0.7,
+  "url": "http://192.168.1.32:11434/api/generate",
+  "model": "qwen3:1.7b",
+  "models": null,
+  "algorithms": [
+    "direct",
+    "native_thinking",
+    "sequential",
+    "self_consistency",
+    "beam_search",
+    "evolutionary",
+    "scouts_d",
+    "scouts_d_2",
+    "scouts_d_3"
+  ],
+  "timeout": 120,
+  "output": "benchmark_results/comprehensive_1_7b/small-challenge_arithmetic-101",
+  "verbose": false,
+  "reuse_model": false,
+  "headless": true,
+  "no_plot": false,
+  "ollama_version": "0.40.2",
+  "model_digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "model_size_bytes": 1359293444,
+  "model_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen3",
+    "families": [
+      "qwen3"
+    ],
+    "parameter_size": "2.0B",
+    "quantization_level": "Q4_K_M",
+    "context_length": 40960,
+    "embedding_length": 2048,
+    "runner": "ggml"
+  },
+  "python_version": "3.12.3",
+  "started_utc": "2026-12-29T09:17:02.312667+00:00",
+  "think": false,
+  "thinking_modes": {
+    "direct": false,
+    "native_thinking": true,
+    "sequential": false,
+    "self_consistency": false,
+    "beam_search": false,
+    "evolutionary": false,
+    "scouts_d": false,
+    "scouts_d_2": false,
+    "scouts_d_3": false
+  },
+  "grading_mode": "tolerant_integer",
+  "algorithm_names": [
+    "direct",
+    "native_thinking",
+    "sequential",
+    "self_consistency",
+    "beam_search",
+    "evolutionary",
+    "scouts_d",
+    "scouts_d_2",
+    "scouts_d_3"
+  ],
+  "answer_format": "\nFor the final line, write FINAL: <signed integer> with no other text on that line.",
+  "judge_format": {
+    "type": "object",
+    "properties": {
+      "check": {
+        "type": "string"
+      },
+      "score": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100
+      }
+    },
+    "required": [
+      "check",
+      "score"
+    ],
+    "additionalProperties": false
+  },
+  "judge_num_predict": 128,
+  "source_sha256": {
+    "reasoning.py": "dc3377f60625eab238f249b7e6fd663b51c0b4c3d58a8ea4d8b3f638360db32d",
+    "benchmark.py": "80e3bc74a01147a042d2789eb2894c059c71388222c94ab25356e4b53cb1d6a0",
+    "scouts_d_2.py": "2f79fd22e1237238baff6c684dfd19c90cdbf18a8c83592c27200d4d229b9f0b",
+    "scouts_d_3.py": "abbd289ec5fcc10668a36cfbb8601157915777be1086d17ee2b8efc0a05455fd",
+    "answer_parsing.py": "0f870fc770929484dec12eb0e087e639ea811d9ff41132ac8e734dc2090a8125",
+    "challenge_problems.py": "0fb787a13a5d4e2f79b11d4e22891c32b6233d393eea60e527e6947b2b5b5b1c"
+  },
+  "loaded_model": {
+    "name": "qwen3:1.7b",
+    "model": "qwen3:1.7b",
+    "size": 2235280915,
+    "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "2.0B",
+      "quantization_level": "Q4_K_M"
+    },
+    "expires_at": "2026-12-29T10:22:04.405211698+01:00",
+    "size_vram": 2235280915,
+    "context_length": 8192,
+    "runner": "llamacpp"
+  },
+  "completed_utc": "2026-12-29T09:24:51.737157+00:00"
+}

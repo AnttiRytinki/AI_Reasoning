@@ -1,0 +1,6 @@
+id,question,expected,family,difficulty,metadata,llm_seed,algorithm_order
+optimization-999-01,"A workshop produces items x, y in nonnegative whole-number quantities. Use x, y as the decision variable names.
+- Each unit of x uses 2 units of material and 5 hours of work, and has profit 15.
+- Each unit of y uses 5 units of material and 3 hours of work, and has profit 25.
+There are at most 24 units of material and 22 hours of work available.
+What is the maximum total profit attainable? Give the item quantities in your explanation and the integer objective value on the final line.",130,optimization,standard,"{""bounds"": [4, 4], ""constraints"": [{""coefficients"": [2, 5], ""relation"": ""<="", ""rhs"": 24}, {""coefficients"": [5, 3], ""relation"": ""<="", ""rhs"": 22}], ""grid_points"": 25, ""objective"": [15, 25], ""optimal_assignments"": [[2, 4]], ""sense"": ""maximize"", ""variables"": [""x"", ""y""]}",484805173,scouts_d_3 self_consistency direct beam_search scouts_d_2 native_thinking scouts_d sequential evolutionary

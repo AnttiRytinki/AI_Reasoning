@@ -1,0 +1,34 @@
+problem_id,algorithm,generation,generation_complete,final,execution_order,llm_seed,expected,parsed,correct,answer,calls,input_tokens,output_tokens,cached_input_tokens,seconds
+logic-999-01,scouts_d_3_logic,1,True,True,1,484805173,3,1,False,"Exhaustive constraint search establishes that Ben = 1 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 4, Ben = 1, Cora = 2, Dan = 3.
+Constraint checks:
+- Cora = 2 (satisfied)
+- Cora = Ben +1 (satisfied)
+- Cora < Dan (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 1",2,750,248,3,1.2869876269833185
+logic-999-02,scouts_d_3_logic,1,True,True,1,935306931,3,3,True,"Exhaustive constraint search establishes that Ben = 3 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 2, Ben = 3, Cora = 4, Dan = 1.
+Constraint checks:
+- Ada < Cora (satisfied)
+- Ada < Ben (satisfied)
+- Dan < Ada (satisfied)
+- Ben < Cora (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 3",2,788,272,3,1.4331342679797672
+logic-999-03,scouts_d_3_logic,1,True,True,1,1398470514,2,2,True,"Exhaustive constraint search establishes that Ada = 2 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 2, Ben = 5, Cora = 3, Dan = 1, Eva = 4.
+Constraint checks:
+- Ada < Cora +1 (satisfied)
+- Ben = Ada +3 (satisfied)
+- Dan < Eva +1 (satisfied)
+- Dan < Ada +1 (satisfied)
+- Ada = 2 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 5] (satisfied)
+
+FINAL: 2",2,831,287,3,1.470360917999642

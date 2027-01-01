@@ -1,0 +1,238 @@
+problem_id,algorithm,generation,generation_complete,final,execution_order,llm_seed,expected,parsed,correct,answer,calls,input_tokens,output_tokens,cached_input_tokens,seconds
+logic-101-01,scouts_d_3_logic,1,True,True,1,186786925,4,4,True,"Exhaustive constraint search establishes that Ada = 4 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 4, Ben = 1, Cora = 2, Dan = 3.
+Constraint checks:
+- Ben = Cora -1 (satisfied)
+- Ada = Ben +3 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 4",2,695,226,3,1.2620991809817497
+logic-101-02,scouts_d_3_logic,1,True,True,1,2007383800,4,4,True,"Exhaustive constraint search establishes that Dan = 4 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 1, Ben = 2, Cora = 3, Dan = 4.
+Constraint checks:
+- Ada < Dan (satisfied)
+- Cora = Dan -1 (satisfied)
+- Ada < Ben (satisfied)
+- Ben < Cora (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 4",2,774,277,3,1.4233474649954587
+logic-101-03,scouts_d_3_logic,1,True,True,1,1744592404,3,3,True,"Exhaustive constraint search establishes that Dan = 3 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 4, Ben = 2, Cora = 1, Dan = 3.
+Constraint checks:
+- Ben = Dan -1 (satisfied)
+- Dan < Ada (satisfied)
+- Ada = 4 (satisfied)
+- Ada = Cora +3 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 3",2,775,269,3,1.4490982549905311
+logic-101-04,scouts_d_3_logic,1,True,True,1,1574854900,3,3,True,"Exhaustive constraint search establishes that Dan = 3 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 1, Ben = 2, Cora = 4, Dan = 3.
+Constraint checks:
+- Cora = Ben +2 (satisfied)
+- Ada < Ben (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 3",2,694,219,3,1.1351686590060126
+logic-101-05,scouts_d_3_logic,1,True,True,1,478597058,2,2,True,"Exhaustive constraint search establishes that Dan = 2 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 1, Ben = 4, Cora = 3, Dan = 2.
+Constraint checks:
+- Ada < Ben (satisfied)
+- Dan = Cora -1 (satisfied)
+- Ada < Dan (satisfied)
+- Cora = Ada +2 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 2",2,781,255,3,1.328982425009599
+logic-101-06,scouts_d_3_logic,1,True,True,1,1753688062,5,5,True,"Exhaustive constraint search establishes that Ada = 5 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 5, Ben = 1, Cora = 2, Dan = 4, Eva = 3.
+Constraint checks:
+- Eva < Dan (satisfied)
+- Dan = Cora +2 (satisfied)
+- Dan < Ada (satisfied)
+- Cora < Eva (satisfied)
+- Ben < Cora (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 5] (satisfied)
+
+FINAL: 5",2,836,295,3,1.410390458011534
+logic-101-07,scouts_d_3_logic,1,True,True,1,181571379,5,5,True,"Exhaustive constraint search establishes that Ben = 5 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 4, Ben = 5, Cora = 3, Dan = 1, Eva = 2.
+Constraint checks:
+- Ada = Eva +2 (satisfied)
+- Eva < Ben (satisfied)
+- Cora = Dan +2 (satisfied)
+- Ben = Dan +4 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 5] (satisfied)
+
+FINAL: 5",2,801,305,3,1.4741389130067546
+logic-101-08,scouts_d_3_logic,1,True,True,1,1404660313,1,1,True,"Exhaustive constraint search establishes that Ada = 1 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 1, Ben = 2, Cora = 5, Dan = 3, Eva = 4.
+Constraint checks:
+- Ben < Cora (satisfied)
+- Cora = Ben +3 (satisfied)
+- Ada < Ben (satisfied)
+- Cora = Dan +2 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 5] (satisfied)
+
+FINAL: 1",2,799,265,3,1.2835760609887075
+logic-101-09,scouts_d_3_logic,1,True,True,1,1271371117,1,1,True,"Exhaustive constraint search establishes that Ada = 1 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 1, Ben = 4, Cora = 2, Dan = 3, Eva = 5.
+Constraint checks:
+- Eva = Dan +2 (satisfied)
+- Dan = Ada +2 (satisfied)
+- Ben = Eva -1 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 5] (satisfied)
+
+FINAL: 1",2,750,273,3,1.3210777179920115
+logic-101-10,scouts_d_3_logic,1,True,False,1,1676471578,2,,False,"We are given the following conditions:
+
+1. Ada is somewhere before Cora.
+2. Dan is somewhere before Ben.
+3. Ada is exactly 3 positions after Eva.
+
+We are to determine **which numbered position Dan occupies**.
+
+---
+
+### Step 1: Understand the constraints
+
+We have 5 people: Ada, Ben, Cora, Dan, Eva.
+
+Each person occupies a unique position from 1 to 5 (left to right).
+
+Let’s denote the positions as positions 1 to 5 (from left to right).
+
+Let’s define the constraints more formally:
+
+- **Ada is exactly 3 positions after Eva**  
+  → This means if Eva is at position $ x $, Ada is at position $ x + 3 $.
+
+- **Ada is before Cora**  
+  → If Ada is at position $ y $, then Cora is at position $ z > y $.
+
+- **Dan is before Ben**  
+  → If Dan is at position $ w $, then Ben is at position $ z > w $.
+
+We need to find the position of **Dan**.
+
+---
+
+### Step 2: Apply the first constraint
+
+Let’s consider all possible values for Eva’s position and compute Ada’s position.
+
+- If Eva is at position 1, Ada is at 4.
+- If Eva is at 2, Ada is at 5.
+- If Eva is at 3, Ada is at 6 → Not possible (only 5 positions).
+- If Eva is at 4, Ada is at 7 → Not possible.
+- If Eva is at 5, Ada is at 8 → Not possible.
+
+So the only valid possibilities are:
+
+- Eva at 1 → Ada at 4
+- Eva at 2 → Ada at 5
+
+Now consider these two cases:
+
+---
+
+### Case 1: Eva = 1, Ada = 4
+
+We now know:
+- Ada is at position 4
+- Cora must be after Ada → Cora is at 5
+- Dan must be before Ben
+
+Remaining positions: 1, 2, 3
+
+People left: Ben, Dan, Cora (Cora is at 5)
+
+So remaining positions to assign: 1, 2, 3
+
+We need to assign Ben and Dan such that Dan is before Ben.
+
+Possible assignments:
+- Dan = 1, Ben = 2
+- Dan = 1, Ben = 3
+- Dan = 2,",7,2673,1319,743,5.852069755987031
+logic-101-10,scouts_d_3_logic,2,False,True,1,1676471578,2,,False,"We are given the following conditions:
+
+1. Ada is somewhere before Cora.
+2. Dan is somewhere before Ben.
+3. Ada is exactly 3 positions after Eva.
+
+We are to determine **which numbered position Dan occupies**.
+
+---
+
+### Step 1: Understand the constraints
+
+We have 5 people: Ada, Ben, Cora, Dan, Eva.
+
+Each person occupies a unique position from 1 to 5 (left to right).
+
+Let’s denote the positions as positions 1 to 5 (from left to right).
+
+Let’s define the constraints more formally:
+
+- **Ada is exactly 3 positions after Eva**  
+  → This means if Eva is at position $ x $, Ada is at position $ x + 3 $.
+
+- **Ada is before Cora**  
+  → If Ada is at position $ y $, then Cora is at position $ z > y $.
+
+- **Dan is before Ben**  
+  → If Dan is at position $ w $, then Ben is at position $ z > w $.
+
+We need to find the position of **Dan**.
+
+---
+
+### Step 2: Apply the first constraint
+
+Let’s consider all possible values for Eva’s position and compute Ada’s position.
+
+- If Eva is at position 1, Ada is at 4.
+- If Eva is at 2, Ada is at 5.
+- If Eva is at 3, Ada is at 6 → Not possible (only 5 positions).
+- If Eva is at 4, Ada is at 7 → Not possible.
+- If Eva is at 5, Ada is at 8 → Not possible.
+
+So the only valid possibilities are:
+
+- Eva at 1 → Ada at 4
+- Eva at 2 → Ada at 5
+
+Now consider these two cases:
+
+---
+
+### Case 1: Eva = 1, Ada = 4
+
+We now know:
+- Ada is at position 4
+- Cora must be after Ada → Cora is at 5
+- Dan must be before Ben
+
+Remaining positions: 1, 2, 3
+
+People left: Ben, Dan, Cora (Cora is at 5)
+
+So remaining positions to assign: 1, 2, 3
+
+We need to assign Ben and Dan such that Dan is before Ben.
+
+Possible assignments:
+- Dan = 1, Ben = 2
+- Dan = 1, Ben = 3
+- Dan = 2,",16,6391,4096,962,17.69734389500809

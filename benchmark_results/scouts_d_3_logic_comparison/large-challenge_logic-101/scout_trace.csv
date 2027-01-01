@@ -1,0 +1,956 @@
+problem_id,algorithm,generation,phase,action,scope,direction,score,judge_valid,check,detail,current_score,best_score,answer,calls,output_tokens,position,origin_position,step_sizes,distance,dimensions,dimensions_raw,formulation,validation,feasible,objective_value,constraint_values,point_evaluations,expected,parsed,correct
+logic-101-01,scouts_d_3_logic,1,logic,logic_formulate_attempt,logic,,,,,Attempt 1,,,,1,132,,,,,,,"{
+  ""kind"": ""finite_domain"",
+  ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan""],
+  ""lower"": 1,
+  ""upper"": 4,
+  ""all_different"": true,
+  ""constraints"": [
+    {
+      ""subject"": ""Ben"",
+      ""relation"": ""immediately_before"",
+      ""other"": ""Cora"",
+      ""number"": 1
+    },
+    {
+      ""subject"": ""Ada"",
+      ""relation"": ""exactly_after"",
+      ""other"": ""Ben"",
+      ""number"": 3
+    }
+  ],
+  ""target"": ""Ada""
+}",,,,,0,4,,False
+logic-101-01,scouts_d_3_logic,1,logic,logic_validate,logic,,,,,accepted,,,,2,226,,,,,,,,"{
+  ""valid"": true,
+  ""reason"": ""The model correctly represents the constraints: Ben is immediately before Cora (Ben = Cora - 1), and Ada is exactly 3 positions after Ben (Ada = Ben + 3). The target is Ada's position, and all variables are in the correct domain (1 to 4) with all different values. No missing or changed clues, variables, bounds, or conditions are present.""
+}",,,,0,4,,False
+logic-101-01,scouts_d_3_logic,1,logic,logic_formulate,logic,,,,,,,,,2,226,,,,,,,"{""kind"": ""finite_domain"", ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""lower"": 1, ""upper"": 4, ""all_different"": true, ""constraints"": [{""left"": ""Ben"", ""op"": ""="", ""right"": ""Cora"", ""offset"": -1}, {""left"": ""Ada"", ""op"": ""="", ""right"": ""Ben"", ""offset"": 3}], ""target"": ""Ada""}",,,,,0,4,,False
+logic-101-01,scouts_d_3_logic,1,logic,logic_solve,logic,,,,,"{""status"": ""unique"", ""target"": ""Ada"", ""target_values"": [4], ""solutions"": 1, ""complete"": true}",,,,2,226,"{""Ben"": 1, ""Ada"": 4, ""Cora"": 2, ""Dan"": 3}",,,,,,,,True,4,"[{""constraint"": ""Ben = Cora -1"", ""satisfied"": true}, {""constraint"": ""Ada = Ben +3"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 4]"", ""satisfied"": true}]",19,4,,False
+logic-101-01,scouts_d_3_logic,1,logic,logic_result,logic,,,,,"{""status"": ""unique"", ""target"": ""Ada"", ""target_values"": [4], ""solutions"": 1, ""complete"": true}",,,"Exhaustive constraint search establishes that Ada = 4 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 4, Ben = 1, Cora = 2, Dan = 3.
+Constraint checks:
+- Ben = Cora -1 (satisfied)
+- Ada = Ben +3 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 4",2,226,"{""Ben"": 1, ""Ada"": 4, ""Cora"": 2, ""Dan"": 3}",,,,,,,,True,4,"[{""constraint"": ""Ben = Cora -1"", ""satisfied"": true}, {""constraint"": ""Ada = Ben +3"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 4]"", ""satisfied"": true}]",19,4,4,True
+logic-101-02,scouts_d_3_logic,1,logic,logic_formulate_attempt,logic,,,,,Attempt 1,,,,1,195,,,,,,,"{
+  ""kind"": ""finite_domain"",
+  ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan""],
+  ""lower"": 1,
+  ""upper"": 4,
+  ""all_different"": true,
+  ""constraints"": [
+    {
+      ""subject"": ""Ada"",
+      ""relation"": ""before"",
+      ""other"": ""Dan"",
+      ""number"": 0
+    },
+    {
+      ""subject"": ""Cora"",
+      ""relation"": ""immediately_before"",
+      ""other"": ""Dan"",
+      ""number"": 1
+    },
+    {
+      ""subject"": ""Ada"",
+      ""relation"": ""before"",
+      ""other"": ""Ben"",
+      ""number"": 0
+    },
+    {
+      ""subject"": ""Ben"",
+      ""relation"": ""before"",
+      ""other"": ""Cora"",
+      ""number"": 0
+    }
+  ],
+  ""target"": ""Dan""
+}",,,,,0,4,,False
+logic-101-02,scouts_d_3_logic,1,logic,logic_validate,logic,,,,,accepted,,,,2,277,,,,,,,,"{
+  ""valid"": true,
+  ""reason"": ""The model correctly represents the constraints. The target is Dan's position, and all constraints are consistent with the finite domain 1 to 4. The constraints are: Ada < Dan, Cora = Dan - 1, Ada < Ben, Ben < Cora. These are all valid and do not include any missing or changed clues.""
+}",,,,0,4,,False
+logic-101-02,scouts_d_3_logic,1,logic,logic_formulate,logic,,,,,,,,,2,277,,,,,,,"{""kind"": ""finite_domain"", ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""lower"": 1, ""upper"": 4, ""all_different"": true, ""constraints"": [{""left"": ""Ada"", ""op"": ""<"", ""right"": ""Dan"", ""offset"": 0}, {""left"": ""Cora"", ""op"": ""="", ""right"": ""Dan"", ""offset"": -1}, {""left"": ""Ada"", ""op"": ""<"", ""right"": ""Ben"", ""offset"": 0}, {""left"": ""Ben"", ""op"": ""<"", ""right"": ""Cora"", ""offset"": 0}], ""target"": ""Dan""}",,,,,0,4,,False
+logic-101-02,scouts_d_3_logic,1,logic,logic_solve,logic,,,,,"{""status"": ""unique"", ""target"": ""Dan"", ""target_values"": [4], ""solutions"": 1, ""complete"": true}",,,,2,277,"{""Ada"": 1, ""Ben"": 2, ""Cora"": 3, ""Dan"": 4}",,,,,,,,True,4,"[{""constraint"": ""Ada < Dan"", ""satisfied"": true}, {""constraint"": ""Cora = Dan -1"", ""satisfied"": true}, {""constraint"": ""Ada < Ben"", ""satisfied"": true}, {""constraint"": ""Ben < Cora"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 4]"", ""satisfied"": true}]",32,4,,False
+logic-101-02,scouts_d_3_logic,1,logic,logic_result,logic,,,,,"{""status"": ""unique"", ""target"": ""Dan"", ""target_values"": [4], ""solutions"": 1, ""complete"": true}",,,"Exhaustive constraint search establishes that Dan = 4 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 1, Ben = 2, Cora = 3, Dan = 4.
+Constraint checks:
+- Ada < Dan (satisfied)
+- Cora = Dan -1 (satisfied)
+- Ada < Ben (satisfied)
+- Ben < Cora (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 4",2,277,"{""Ada"": 1, ""Ben"": 2, ""Cora"": 3, ""Dan"": 4}",,,,,,,,True,4,"[{""constraint"": ""Ada < Dan"", ""satisfied"": true}, {""constraint"": ""Cora = Dan -1"", ""satisfied"": true}, {""constraint"": ""Ada < Ben"", ""satisfied"": true}, {""constraint"": ""Ben < Cora"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 4]"", ""satisfied"": true}]",32,4,4,True
+logic-101-03,scouts_d_3_logic,1,logic,logic_formulate_attempt,logic,,,,,Attempt 1,,,,1,194,,,,,,,"{
+  ""kind"": ""finite_domain"",
+  ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan""],
+  ""lower"": 1,
+  ""upper"": 4,
+  ""all_different"": true,
+  ""constraints"": [
+    {
+      ""subject"": ""Ben"",
+      ""relation"": ""immediately_before"",
+      ""other"": ""Dan"",
+      ""number"": 1
+    },
+    {
+      ""subject"": ""Dan"",
+      ""relation"": ""before"",
+      ""other"": ""Ada"",
+      ""number"": 1
+    },
+    {
+      ""subject"": ""Ada"",
+      ""relation"": ""position"",
+      ""other"": """",
+      ""number"": 4
+    },
+    {
+      ""subject"": ""Ada"",
+      ""relation"": ""exactly_after"",
+      ""other"": ""Cora"",
+      ""number"": 3
+    }
+  ],
+  ""target"": ""Dan""
+}",,,,,0,3,,False
+logic-101-03,scouts_d_3_logic,1,logic,logic_validate,logic,,,,,accepted,,,,2,269,,,,,,,,"{
+  ""valid"": true,
+  ""reason"": ""The model is consistent with the original question. All constraints are correctly applied: Ben is immediately before Dan, Dan is before Ada, Ada is in position 4, and Ada is exactly 3 positions after Cora. The target is to find Dan's position, which is valid under the given constraints.""
+}",,,,0,3,,False
+logic-101-03,scouts_d_3_logic,1,logic,logic_formulate,logic,,,,,,,,,2,269,,,,,,,"{""kind"": ""finite_domain"", ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""lower"": 1, ""upper"": 4, ""all_different"": true, ""constraints"": [{""left"": ""Ben"", ""op"": ""="", ""right"": ""Dan"", ""offset"": -1}, {""left"": ""Dan"", ""op"": ""<"", ""right"": ""Ada"", ""offset"": 0}, {""left"": ""Ada"", ""op"": ""="", ""right"": """", ""offset"": 4}, {""left"": ""Ada"", ""op"": ""="", ""right"": ""Cora"", ""offset"": 3}], ""target"": ""Dan""}",,,,,0,3,,False
+logic-101-03,scouts_d_3_logic,1,logic,logic_solve,logic,,,,,"{""status"": ""unique"", ""target"": ""Dan"", ""target_values"": [3], ""solutions"": 1, ""complete"": true}",,,,2,269,"{""Ada"": 4, ""Dan"": 3, ""Ben"": 2, ""Cora"": 1}",,,,,,,,True,3,"[{""constraint"": ""Ben = Dan -1"", ""satisfied"": true}, {""constraint"": ""Dan < Ada"", ""satisfied"": true}, {""constraint"": ""Ada = 4"", ""satisfied"": true}, {""constraint"": ""Ada = Cora +3"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 4]"", ""satisfied"": true}]",15,3,,False
+logic-101-03,scouts_d_3_logic,1,logic,logic_result,logic,,,,,"{""status"": ""unique"", ""target"": ""Dan"", ""target_values"": [3], ""solutions"": 1, ""complete"": true}",,,"Exhaustive constraint search establishes that Dan = 3 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 4, Ben = 2, Cora = 1, Dan = 3.
+Constraint checks:
+- Ben = Dan -1 (satisfied)
+- Dan < Ada (satisfied)
+- Ada = 4 (satisfied)
+- Ada = Cora +3 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 3",2,269,"{""Ada"": 4, ""Dan"": 3, ""Ben"": 2, ""Cora"": 1}",,,,,,,,True,3,"[{""constraint"": ""Ben = Dan -1"", ""satisfied"": true}, {""constraint"": ""Dan < Ada"", ""satisfied"": true}, {""constraint"": ""Ada = 4"", ""satisfied"": true}, {""constraint"": ""Ada = Cora +3"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 4]"", ""satisfied"": true}]",15,3,3,True
+logic-101-04,scouts_d_3_logic,1,logic,logic_formulate_attempt,logic,,,,,Attempt 1,,,,1,130,,,,,,,"{
+  ""kind"": ""finite_domain"",
+  ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan""],
+  ""lower"": 1,
+  ""upper"": 4,
+  ""all_different"": true,
+  ""constraints"": [
+    {
+      ""subject"": ""Cora"",
+      ""relation"": ""exactly_after"",
+      ""other"": ""Ben"",
+      ""number"": 2
+    },
+    {
+      ""subject"": ""Ada"",
+      ""relation"": ""before"",
+      ""other"": ""Ben"",
+      ""number"": 0
+    }
+  ],
+  ""target"": ""Dan""
+}",,,,,0,3,,False
+logic-101-04,scouts_d_3_logic,1,logic,logic_validate,logic,,,,,accepted,,,,2,219,,,,,,,,"{
+  ""valid"": true,
+  ""reason"": ""The model correctly represents the constraints: Cora is exactly 2 positions after Ben (Cora = Ben + 2), and Ada is somewhere before Ben (Ada < Ben). The target is Dan, and all variables are in the correct domain (1 to 4) with all different values. No missing or changed clues, variables, bounds, or conditions are present.""
+}",,,,0,3,,False
+logic-101-04,scouts_d_3_logic,1,logic,logic_formulate,logic,,,,,,,,,2,219,,,,,,,"{""kind"": ""finite_domain"", ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""lower"": 1, ""upper"": 4, ""all_different"": true, ""constraints"": [{""left"": ""Cora"", ""op"": ""="", ""right"": ""Ben"", ""offset"": 2}, {""left"": ""Ada"", ""op"": ""<"", ""right"": ""Ben"", ""offset"": 0}], ""target"": ""Dan""}",,,,,0,3,,False
+logic-101-04,scouts_d_3_logic,1,logic,logic_solve,logic,,,,,"{""status"": ""unique"", ""target"": ""Dan"", ""target_values"": [3], ""solutions"": 1, ""complete"": true}",,,,2,219,"{""Ben"": 2, ""Ada"": 1, ""Cora"": 4, ""Dan"": 3}",,,,,,,,True,3,"[{""constraint"": ""Cora = Ben +2"", ""satisfied"": true}, {""constraint"": ""Ada < Ben"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 4]"", ""satisfied"": true}]",29,3,,False
+logic-101-04,scouts_d_3_logic,1,logic,logic_result,logic,,,,,"{""status"": ""unique"", ""target"": ""Dan"", ""target_values"": [3], ""solutions"": 1, ""complete"": true}",,,"Exhaustive constraint search establishes that Dan = 3 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 1, Ben = 2, Cora = 4, Dan = 3.
+Constraint checks:
+- Cora = Ben +2 (satisfied)
+- Ada < Ben (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 3",2,219,"{""Ben"": 2, ""Ada"": 1, ""Cora"": 4, ""Dan"": 3}",,,,,,,,True,3,"[{""constraint"": ""Cora = Ben +2"", ""satisfied"": true}, {""constraint"": ""Ada < Ben"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 4]"", ""satisfied"": true}]",29,3,3,True
+logic-101-05,scouts_d_3_logic,1,logic,logic_formulate_attempt,logic,,,,,Attempt 1,,,,1,197,,,,,,,"{
+  ""kind"": ""finite_domain"",
+  ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan""],
+  ""lower"": 1,
+  ""upper"": 4,
+  ""all_different"": true,
+  ""constraints"": [
+    {
+      ""subject"": ""Ada"",
+      ""relation"": ""before"",
+      ""other"": ""Ben"",
+      ""number"": 0
+    },
+    {
+      ""subject"": ""Dan"",
+      ""relation"": ""immediately_before"",
+      ""other"": ""Cora"",
+      ""number"": 1
+    },
+    {
+      ""subject"": ""Ada"",
+      ""relation"": ""before"",
+      ""other"": ""Dan"",
+      ""number"": 0
+    },
+    {
+      ""subject"": ""Cora"",
+      ""relation"": ""exactly_after"",
+      ""other"": ""Ada"",
+      ""number"": 2
+    }
+  ],
+  ""target"": ""Dan""
+}",,,,,0,2,,False
+logic-101-05,scouts_d_3_logic,1,logic,logic_validate,logic,,,,,accepted,,,,2,255,,,,,,,,"{
+  ""valid"": true,
+  ""reason"": ""The model is valid. All variables are in the correct domain (1 to 4), all_different is enforced, and all constraints are properly encoded. The target is Dan, and the constraints are consistent with the question.""
+}",,,,0,2,,False
+logic-101-05,scouts_d_3_logic,1,logic,logic_formulate,logic,,,,,,,,,2,255,,,,,,,"{""kind"": ""finite_domain"", ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""lower"": 1, ""upper"": 4, ""all_different"": true, ""constraints"": [{""left"": ""Ada"", ""op"": ""<"", ""right"": ""Ben"", ""offset"": 0}, {""left"": ""Dan"", ""op"": ""="", ""right"": ""Cora"", ""offset"": -1}, {""left"": ""Ada"", ""op"": ""<"", ""right"": ""Dan"", ""offset"": 0}, {""left"": ""Cora"", ""op"": ""="", ""right"": ""Ada"", ""offset"": 2}], ""target"": ""Dan""}",,,,,0,2,,False
+logic-101-05,scouts_d_3_logic,1,logic,logic_solve,logic,,,,,"{""status"": ""unique"", ""target"": ""Dan"", ""target_values"": [2], ""solutions"": 1, ""complete"": true}",,,,2,255,"{""Ada"": 1, ""Cora"": 3, ""Dan"": 2, ""Ben"": 4}",,,,,,,,True,2,"[{""constraint"": ""Ada < Ben"", ""satisfied"": true}, {""constraint"": ""Dan = Cora -1"", ""satisfied"": true}, {""constraint"": ""Ada < Dan"", ""satisfied"": true}, {""constraint"": ""Cora = Ada +2"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 4]"", ""satisfied"": true}]",22,2,,False
+logic-101-05,scouts_d_3_logic,1,logic,logic_result,logic,,,,,"{""status"": ""unique"", ""target"": ""Dan"", ""target_values"": [2], ""solutions"": 1, ""complete"": true}",,,"Exhaustive constraint search establishes that Dan = 2 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 1, Ben = 4, Cora = 3, Dan = 2.
+Constraint checks:
+- Ada < Ben (satisfied)
+- Dan = Cora -1 (satisfied)
+- Ada < Dan (satisfied)
+- Cora = Ada +2 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 2",2,255,"{""Ada"": 1, ""Cora"": 3, ""Dan"": 2, ""Ben"": 4}",,,,,,,,True,2,"[{""constraint"": ""Ada < Ben"", ""satisfied"": true}, {""constraint"": ""Dan = Cora -1"", ""satisfied"": true}, {""constraint"": ""Ada < Dan"", ""satisfied"": true}, {""constraint"": ""Cora = Ada +2"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 4]"", ""satisfied"": true}]",22,2,2,True
+logic-101-06,scouts_d_3_logic,1,logic,logic_formulate_attempt,logic,,,,,Attempt 1,,,,1,234,,,,,,,"{
+  ""kind"": ""finite_domain"",
+  ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""],
+  ""lower"": 1,
+  ""upper"": 5,
+  ""all_different"": true,
+  ""constraints"": [
+    {
+      ""subject"": ""Eva"",
+      ""relation"": ""before"",
+      ""other"": ""Dan"",
+      ""number"": 0
+    },
+    {
+      ""subject"": ""Dan"",
+      ""relation"": ""exactly_after"",
+      ""other"": ""Cora"",
+      ""number"": 2
+    },
+    {
+      ""subject"": ""Dan"",
+      ""relation"": ""before"",
+      ""other"": ""Ada"",
+      ""number"": 0
+    },
+    {
+      ""subject"": ""Cora"",
+      ""relation"": ""before"",
+      ""other"": ""Eva"",
+      ""number"": 0
+    },
+    {
+      ""subject"": ""Ben"",
+      ""relation"": ""before"",
+      ""other"": ""Cora"",
+      ""number"": 0
+    }
+  ],
+  ""target"": ""Ada""
+}",,,,,0,5,,False
+logic-101-06,scouts_d_3_logic,1,logic,logic_validate,logic,,,,,accepted,,,,2,295,,,,,,,,"{
+  ""valid"": true,
+  ""reason"": ""The model correctly captures all constraints: Eva < Dan, Dan = Cora + 2, Dan < Ada, Cora < Eva, and Ben < Cora. The target is Ada's position, and the model returns true.""
+}",,,,0,5,,False
+logic-101-06,scouts_d_3_logic,1,logic,logic_formulate,logic,,,,,,,,,2,295,,,,,,,"{""kind"": ""finite_domain"", ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""lower"": 1, ""upper"": 5, ""all_different"": true, ""constraints"": [{""left"": ""Eva"", ""op"": ""<"", ""right"": ""Dan"", ""offset"": 0}, {""left"": ""Dan"", ""op"": ""="", ""right"": ""Cora"", ""offset"": 2}, {""left"": ""Dan"", ""op"": ""<"", ""right"": ""Ada"", ""offset"": 0}, {""left"": ""Cora"", ""op"": ""<"", ""right"": ""Eva"", ""offset"": 0}, {""left"": ""Ben"", ""op"": ""<"", ""right"": ""Cora"", ""offset"": 0}], ""target"": ""Ada""}",,,,,0,5,,False
+logic-101-06,scouts_d_3_logic,1,logic,logic_solve,logic,,,,,"{""status"": ""unique"", ""target"": ""Ada"", ""target_values"": [5], ""solutions"": 1, ""complete"": true}",,,,2,295,"{""Cora"": 2, ""Dan"": 4, ""Eva"": 3, ""Ada"": 5, ""Ben"": 1}",,,,,,,,True,5,"[{""constraint"": ""Eva < Dan"", ""satisfied"": true}, {""constraint"": ""Dan = Cora +2"", ""satisfied"": true}, {""constraint"": ""Dan < Ada"", ""satisfied"": true}, {""constraint"": ""Cora < Eva"", ""satisfied"": true}, {""constraint"": ""Ben < Cora"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 5]"", ""satisfied"": true}]",43,5,,False
+logic-101-06,scouts_d_3_logic,1,logic,logic_result,logic,,,,,"{""status"": ""unique"", ""target"": ""Ada"", ""target_values"": [5], ""solutions"": 1, ""complete"": true}",,,"Exhaustive constraint search establishes that Ada = 5 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 5, Ben = 1, Cora = 2, Dan = 4, Eva = 3.
+Constraint checks:
+- Eva < Dan (satisfied)
+- Dan = Cora +2 (satisfied)
+- Dan < Ada (satisfied)
+- Cora < Eva (satisfied)
+- Ben < Cora (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 5] (satisfied)
+
+FINAL: 5",2,295,"{""Cora"": 2, ""Dan"": 4, ""Eva"": 3, ""Ada"": 5, ""Ben"": 1}",,,,,,,,True,5,"[{""constraint"": ""Eva < Dan"", ""satisfied"": true}, {""constraint"": ""Dan = Cora +2"", ""satisfied"": true}, {""constraint"": ""Dan < Ada"", ""satisfied"": true}, {""constraint"": ""Cora < Eva"", ""satisfied"": true}, {""constraint"": ""Ben < Cora"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 5]"", ""satisfied"": true}]",43,5,5,True
+logic-101-07,scouts_d_3_logic,1,logic,logic_formulate_attempt,logic,,,,,Attempt 1,,,,1,204,,,,,,,"{
+  ""kind"": ""finite_domain"",
+  ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""],
+  ""lower"": 1,
+  ""upper"": 5,
+  ""all_different"": true,
+  ""constraints"": [
+    {
+      ""subject"": ""Ada"",
+      ""relation"": ""exactly_after"",
+      ""other"": ""Eva"",
+      ""number"": 2
+    },
+    {
+      ""subject"": ""Eva"",
+      ""relation"": ""before"",
+      ""other"": ""Ben"",
+      ""number"": 0
+    },
+    {
+      ""subject"": ""Cora"",
+      ""relation"": ""exactly_after"",
+      ""other"": ""Dan"",
+      ""number"": 2
+    },
+    {
+      ""subject"": ""Ben"",
+      ""relation"": ""exactly_after"",
+      ""other"": ""Dan"",
+      ""number"": 4
+    }
+  ],
+  ""target"": ""Ben""
+}",,,,,0,5,,False
+logic-101-07,scouts_d_3_logic,1,logic,logic_validate,logic,,,,,accepted,,,,2,305,,,,,,,,"{
+  ""valid"": true,
+  ""reason"": ""The model is consistent with the original question. All variables are in the correct domain (1 to 5), all different, and all constraints are properly encoded. The target is 'Ben', and the model correctly represents the relationships: Ada = Eva + 2, Eva < Ben, Cora = Dan + 2, Ben = Dan + 4. No missing or changed clues, variables, bounds, or conditions are present.""
+}",,,,0,5,,False
+logic-101-07,scouts_d_3_logic,1,logic,logic_formulate,logic,,,,,,,,,2,305,,,,,,,"{""kind"": ""finite_domain"", ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""lower"": 1, ""upper"": 5, ""all_different"": true, ""constraints"": [{""left"": ""Ada"", ""op"": ""="", ""right"": ""Eva"", ""offset"": 2}, {""left"": ""Eva"", ""op"": ""<"", ""right"": ""Ben"", ""offset"": 0}, {""left"": ""Cora"", ""op"": ""="", ""right"": ""Dan"", ""offset"": 2}, {""left"": ""Ben"", ""op"": ""="", ""right"": ""Dan"", ""offset"": 4}], ""target"": ""Ben""}",,,,,0,5,,False
+logic-101-07,scouts_d_3_logic,1,logic,logic_solve,logic,,,,,"{""status"": ""unique"", ""target"": ""Ben"", ""target_values"": [5], ""solutions"": 1, ""complete"": true}",,,,2,305,"{""Ben"": 5, ""Dan"": 1, ""Eva"": 2, ""Ada"": 4, ""Cora"": 3}",,,,,,,,True,5,"[{""constraint"": ""Ada = Eva +2"", ""satisfied"": true}, {""constraint"": ""Eva < Ben"", ""satisfied"": true}, {""constraint"": ""Cora = Dan +2"", ""satisfied"": true}, {""constraint"": ""Ben = Dan +4"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 5]"", ""satisfied"": true}]",35,5,,False
+logic-101-07,scouts_d_3_logic,1,logic,logic_result,logic,,,,,"{""status"": ""unique"", ""target"": ""Ben"", ""target_values"": [5], ""solutions"": 1, ""complete"": true}",,,"Exhaustive constraint search establishes that Ben = 5 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 4, Ben = 5, Cora = 3, Dan = 1, Eva = 2.
+Constraint checks:
+- Ada = Eva +2 (satisfied)
+- Eva < Ben (satisfied)
+- Cora = Dan +2 (satisfied)
+- Ben = Dan +4 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 5] (satisfied)
+
+FINAL: 5",2,305,"{""Ben"": 5, ""Dan"": 1, ""Eva"": 2, ""Ada"": 4, ""Cora"": 3}",,,,,,,,True,5,"[{""constraint"": ""Ada = Eva +2"", ""satisfied"": true}, {""constraint"": ""Eva < Ben"", ""satisfied"": true}, {""constraint"": ""Cora = Dan +2"", ""satisfied"": true}, {""constraint"": ""Ben = Dan +4"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 5]"", ""satisfied"": true}]",35,5,5,True
+logic-101-08,scouts_d_3_logic,1,logic,logic_formulate_attempt,logic,,,,,Attempt 1,,,,1,202,,,,,,,"{
+  ""kind"": ""finite_domain"",
+  ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""],
+  ""lower"": 1,
+  ""upper"": 5,
+  ""all_different"": true,
+  ""constraints"": [
+    {
+      ""subject"": ""Ben"",
+      ""relation"": ""before"",
+      ""other"": ""Cora"",
+      ""number"": 0
+    },
+    {
+      ""subject"": ""Cora"",
+      ""relation"": ""exactly_after"",
+      ""other"": ""Ben"",
+      ""number"": 3
+    },
+    {
+      ""subject"": ""Ada"",
+      ""relation"": ""before"",
+      ""other"": ""Ben"",
+      ""number"": 0
+    },
+    {
+      ""subject"": ""Cora"",
+      ""relation"": ""exactly_after"",
+      ""other"": ""Dan"",
+      ""number"": 2
+    }
+  ],
+  ""target"": ""Ada""
+}",,,,,0,1,,False
+logic-101-08,scouts_d_3_logic,1,logic,logic_validate,logic,,,,,accepted,,,,2,265,,,,,,,,"{
+  ""valid"": true,
+  ""reason"": ""The model is valid. All variables are in the correct domain (1 to 5), all constraints are properly encoded, and the target is correctly specified as 'Ada'. No missing or changed clues, variables, bounds, or conditions are present.""
+}",,,,0,1,,False
+logic-101-08,scouts_d_3_logic,1,logic,logic_formulate,logic,,,,,,,,,2,265,,,,,,,"{""kind"": ""finite_domain"", ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""lower"": 1, ""upper"": 5, ""all_different"": true, ""constraints"": [{""left"": ""Ben"", ""op"": ""<"", ""right"": ""Cora"", ""offset"": 0}, {""left"": ""Cora"", ""op"": ""="", ""right"": ""Ben"", ""offset"": 3}, {""left"": ""Ada"", ""op"": ""<"", ""right"": ""Ben"", ""offset"": 0}, {""left"": ""Cora"", ""op"": ""="", ""right"": ""Dan"", ""offset"": 2}], ""target"": ""Ada""}",,,,,0,1,,False
+logic-101-08,scouts_d_3_logic,1,logic,logic_solve,logic,,,,,"{""status"": ""unique"", ""target"": ""Ada"", ""target_values"": [1], ""solutions"": 1, ""complete"": true}",,,,2,265,"{""Ben"": 2, ""Cora"": 5, ""Ada"": 1, ""Dan"": 3, ""Eva"": 4}",,,,,,,,True,1,"[{""constraint"": ""Ben < Cora"", ""satisfied"": true}, {""constraint"": ""Cora = Ben +3"", ""satisfied"": true}, {""constraint"": ""Ada < Ben"", ""satisfied"": true}, {""constraint"": ""Cora = Dan +2"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 5]"", ""satisfied"": true}]",34,1,,False
+logic-101-08,scouts_d_3_logic,1,logic,logic_result,logic,,,,,"{""status"": ""unique"", ""target"": ""Ada"", ""target_values"": [1], ""solutions"": 1, ""complete"": true}",,,"Exhaustive constraint search establishes that Ada = 1 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 1, Ben = 2, Cora = 5, Dan = 3, Eva = 4.
+Constraint checks:
+- Ben < Cora (satisfied)
+- Cora = Ben +3 (satisfied)
+- Ada < Ben (satisfied)
+- Cora = Dan +2 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 5] (satisfied)
+
+FINAL: 1",2,265,"{""Ben"": 2, ""Cora"": 5, ""Ada"": 1, ""Dan"": 3, ""Eva"": 4}",,,,,,,,True,1,"[{""constraint"": ""Ben < Cora"", ""satisfied"": true}, {""constraint"": ""Cora = Ben +3"", ""satisfied"": true}, {""constraint"": ""Ada < Ben"", ""satisfied"": true}, {""constraint"": ""Cora = Dan +2"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 5]"", ""satisfied"": true}]",34,1,1,True
+logic-101-09,scouts_d_3_logic,1,logic,logic_formulate_attempt,logic,,,,,Attempt 1,,,,1,171,,,,,,,"{
+  ""kind"": ""finite_domain"",
+  ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""],
+  ""lower"": 1,
+  ""upper"": 5,
+  ""all_different"": true,
+  ""constraints"": [
+    {
+      ""subject"": ""Eva"",
+      ""relation"": ""exactly_after"",
+      ""other"": ""Dan"",
+      ""number"": 2
+    },
+    {
+      ""subject"": ""Dan"",
+      ""relation"": ""exactly_after"",
+      ""other"": ""Ada"",
+      ""number"": 2
+    },
+    {
+      ""subject"": ""Ben"",
+      ""relation"": ""immediately_before"",
+      ""other"": ""Eva"",
+      ""number"": 1
+    }
+  ],
+  ""target"": ""Ada""
+}",,,,,0,1,,False
+logic-101-09,scouts_d_3_logic,1,logic,logic_validate,logic,,,,,accepted,,,,2,273,,,,,,,,"{
+  ""valid"": true,
+  ""reason"": ""The model correctly represents the constraints. The target is Ada's position, and the constraints are consistent with the question. All variables are within the domain 1 to 5, and the all_different condition is enforced. The constraints are: Eva = Dan + 2, Dan = Ada + 2, Ben = Eva - 1. The model does not include any missing or changed clues, and the target is correctly identified as Ada.""
+}",,,,0,1,,False
+logic-101-09,scouts_d_3_logic,1,logic,logic_formulate,logic,,,,,,,,,2,273,,,,,,,"{""kind"": ""finite_domain"", ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""lower"": 1, ""upper"": 5, ""all_different"": true, ""constraints"": [{""left"": ""Eva"", ""op"": ""="", ""right"": ""Dan"", ""offset"": 2}, {""left"": ""Dan"", ""op"": ""="", ""right"": ""Ada"", ""offset"": 2}, {""left"": ""Ben"", ""op"": ""="", ""right"": ""Eva"", ""offset"": -1}], ""target"": ""Ada""}",,,,,0,1,,False
+logic-101-09,scouts_d_3_logic,1,logic,logic_solve,logic,,,,,"{""status"": ""unique"", ""target"": ""Ada"", ""target_values"": [1], ""solutions"": 1, ""complete"": true}",,,,2,273,"{""Dan"": 3, ""Eva"": 5, ""Ada"": 1, ""Ben"": 4, ""Cora"": 2}",,,,,,,,True,1,"[{""constraint"": ""Eva = Dan +2"", ""satisfied"": true}, {""constraint"": ""Dan = Ada +2"", ""satisfied"": true}, {""constraint"": ""Ben = Eva -1"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 5]"", ""satisfied"": true}]",37,1,,False
+logic-101-09,scouts_d_3_logic,1,logic,logic_result,logic,,,,,"{""status"": ""unique"", ""target"": ""Ada"", ""target_values"": [1], ""solutions"": 1, ""complete"": true}",,,"Exhaustive constraint search establishes that Ada = 1 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 1, Ben = 4, Cora = 2, Dan = 3, Eva = 5.
+Constraint checks:
+- Eva = Dan +2 (satisfied)
+- Dan = Ada +2 (satisfied)
+- Ben = Eva -1 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 5] (satisfied)
+
+FINAL: 1",2,273,"{""Dan"": 3, ""Eva"": 5, ""Ada"": 1, ""Ben"": 4, ""Cora"": 2}",,,,,,,,True,1,"[{""constraint"": ""Eva = Dan +2"", ""satisfied"": true}, {""constraint"": ""Dan = Ada +2"", ""satisfied"": true}, {""constraint"": ""Ben = Eva -1"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 5]"", ""satisfied"": true}]",37,1,1,True
+logic-101-10,scouts_d_3_logic,1,logic,logic_formulate_attempt,logic,,,,,Attempt 1,,,,1,167,,,,,,,"{
+  ""kind"": ""finite_domain"",
+  ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""],
+  ""lower"": 1,
+  ""upper"": 5,
+  ""all_different"": true,
+  ""constraints"": [
+    {
+      ""subject"": ""Ada"",
+      ""relation"": ""before"",
+      ""other"": ""Cora"",
+      ""number"": 0
+    },
+    {
+      ""subject"": ""Dan"",
+      ""relation"": ""before"",
+      ""other"": ""Ben"",
+      ""number"": 0
+    },
+    {
+      ""subject"": ""Eva"",
+      ""relation"": ""exactly_after"",
+      ""other"": ""Ada"",
+      ""number"": 3
+    }
+  ],
+  ""target"": ""Dan""
+}",,,,,0,2,,False
+logic-101-10,scouts_d_3_logic,1,logic,logic_validate,logic,,,,,accepted,,,,2,244,,,,,,,,"{
+  ""valid"": true,
+  ""reason"": ""The model correctly specifies the constraints: Ada < Cora, Dan < Ben, and Eva = Ada + 3. The target is Dan, and the model satisfies all constraints with valid positions (1 to 5) and all different values. The constraints are consistent and do not include any missing or changed clues.""
+}",,,,0,2,,False
+logic-101-10,scouts_d_3_logic,1,logic,logic_formulate,logic,,,,,,,,,2,244,,,,,,,"{""kind"": ""finite_domain"", ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""lower"": 1, ""upper"": 5, ""all_different"": true, ""constraints"": [{""left"": ""Ada"", ""op"": ""<"", ""right"": ""Cora"", ""offset"": 0}, {""left"": ""Dan"", ""op"": ""<"", ""right"": ""Ben"", ""offset"": 0}, {""left"": ""Eva"", ""op"": ""="", ""right"": ""Ada"", ""offset"": 3}], ""target"": ""Dan""}",,,,,0,2,,False
+logic-101-10,scouts_d_3_logic,1,logic,logic_solve,logic,,,,,"{""status"": ""ambiguous"", ""target"": ""Dan"", ""target_values"": [2, 3], ""solutions"": 2, ""complete"": false}",,,,2,244,"{""Ada"": 1, ""Ben"": 3, ""Cora"": 5, ""Dan"": 2, ""Eva"": 4}",,,,,,,,True,,"[{""constraint"": ""Ada < Cora"", ""satisfied"": true}, {""constraint"": ""Dan < Ben"", ""satisfied"": true}, {""constraint"": ""Eva = Ada +3"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 5]"", ""satisfied"": true}]",41,2,,False
+logic-101-10,scouts_d_3_logic,1,logic,logic_formulate_attempt,logic,,,,,Attempt 2,,,,3,411,,,,,,,"{
+  ""kind"": ""finite_domain"",
+  ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""],
+  ""lower"": 1,
+  ""upper"": 5,
+  ""all_different"": true,
+  ""constraints"": [
+    {
+      ""subject"": ""Ada"",
+      ""relation"": ""before"",
+      ""other"": ""Cora"",
+      ""number"": 0
+    },
+    {
+      ""subject"": ""Dan"",
+      ""relation"": ""before"",
+      ""other"": ""Ben"",
+      ""number"": 0
+    },
+    {
+      ""subject"": ""Eva"",
+      ""relation"": ""exactly_after"",
+      ""other"": ""Ada"",
+      ""number"": 3
+    }
+  ],
+  ""target"": ""Dan""
+}",,,,,41,2,,False
+logic-101-10,scouts_d_3_logic,1,logic,logic_validate,logic,,,,,accepted,,,,4,489,,,,,,,,"{
+  ""valid"": true,
+  ""reason"": ""The model correctly represents the constraints: Ada < Cora, Dan < Ben, and Eva = Ada + 3. The target is Dan, and the model satisfies all constraints with valid positions (1 to 5) and all different values. No missing or changed clues, variables, bounds, or conditions are present.""
+}",,,,41,2,,False
+logic-101-10,scouts_d_3_logic,1,logic,logic_formulate,logic,,,,,,,,,4,489,,,,,,,"{""kind"": ""finite_domain"", ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""lower"": 1, ""upper"": 5, ""all_different"": true, ""constraints"": [{""left"": ""Ada"", ""op"": ""<"", ""right"": ""Cora"", ""offset"": 0}, {""left"": ""Dan"", ""op"": ""<"", ""right"": ""Ben"", ""offset"": 0}, {""left"": ""Eva"", ""op"": ""="", ""right"": ""Ada"", ""offset"": 3}], ""target"": ""Dan""}",,,,,41,2,,False
+logic-101-10,scouts_d_3_logic,1,logic,logic_solve,logic,,,,,"{""status"": ""ambiguous"", ""target"": ""Dan"", ""target_values"": [2, 3], ""solutions"": 2, ""complete"": false}",,,,4,489,"{""Ada"": 1, ""Ben"": 3, ""Cora"": 5, ""Dan"": 2, ""Eva"": 4}",,,,,,,,True,,"[{""constraint"": ""Ada < Cora"", ""satisfied"": true}, {""constraint"": ""Dan < Ben"", ""satisfied"": true}, {""constraint"": ""Eva = Ada +3"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 5]"", ""satisfied"": true}]",82,2,,False
+logic-101-10,scouts_d_3_logic,1,logic,logic_fallback,logic,,,,,No certified finite-domain result,,,,4,489,,,,,,,,,,,,82,2,,False
+logic-101-10,scouts_d_3_logic,1,space,discover,coordinate,,,,,"Numeric dimensions require two bounds: {""name"": ""position"", ""meaning"": ""The exact position of Dan"", ""kind"": ""continuous"", ""values"": [""1"", ""2"", ""3"", ""4"", ""5""], ""initial"": ""3"", ""weight"": 1}",,,,5,685,"{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}",,"{""verification depth"": 0.5, ""solver choice"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How much we trust the logical consistency of the solution"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver choice"", ""meaning"": ""Which solver method to use"", ""kind"": ""categorical"", ""values"": [""backtracking"", ""constraint satisfaction"", ""recursive search""], ""initial"": ""backtracking"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How much we trust the logical consistency of the solution"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver choice"",
+      ""meaning"": ""Which solver method to use"",
+      ""kind"": ""categorical"",
+      ""values"": [""backtracking"", ""constraint satisfaction"", ""recursive search""],
+      ""initial"": ""backtracking"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""position"",
+      ""meaning"": ""The exact position of Dan"",
+      ""kind"": ""continuous"",
+      ""values"": [""1"", ""2"", ""3"", ""4"", ""5""],
+      ""initial"": ""3"",
+      ""weight"": 1
+    }
+  ]
+}",,,,,,,2,,False
+logic-101-10,scouts_d_3_logic,1,initial,evaluate,coordinate,,100,True,"Let's analyze the case where Eva is at position 1, Ada is at 4, and Cora is at 5. The remaining positions are 1, 2, 3, and the remaining people are Ben and Dan. The only valid arrangement where Dan is before Ben is: Dan at 1, Ben at 2. This satisfies all constraints: Ada is before Cora, Dan is before Ben, and Ada is exactly 3 positions after Eva. Thus, Dan is at position 1.",,,100,"We are given the following conditions:
+
+1. Ada is somewhere before Cora.
+2. Dan is somewhere before Ben.
+3. Ada is exactly 3 positions after Eva.
+
+We are to determine **which numbered position Dan occupies**.
+
+---
+
+### Step 1: Understand the constraints
+
+We have 5 people: Ada, Ben, Cora, Dan, Eva.
+
+Each person occupies a unique position from 1 to 5 (left to right).
+
+Let’s denote the positions as positions 1 to 5 (from left to right).
+
+Let’s define the constraints more formally:
+
+- **Ada is exactly 3 positions after Eva**  
+  → This means if Eva is at position $ x $, Ada is at position $ x + 3 $.
+
+- **Ada is before Cora**  
+  → If Ada is at position $ y $, then Cora is at position $ z > y $.
+
+- **Dan is before Ben**  
+  → If Dan is at position $ w $, then Ben is at position $ z > w $.
+
+We need to find the position of **Dan**.
+
+---
+
+### Step 2: Apply the first constraint
+
+Let’s consider all possible values for Eva’s position and compute Ada’s position.
+
+- If Eva is at position 1, Ada is at 4.
+- If Eva is at 2, Ada is at 5.
+- If Eva is at 3, Ada is at 6 → Not possible (only 5 positions).
+- If Eva is at 4, Ada is at 7 → Not possible.
+- If Eva is at 5, Ada is at 8 → Not possible.
+
+So the only valid possibilities are:
+
+- Eva at 1 → Ada at 4
+- Eva at 2 → Ada at 5
+
+Now consider these two cases:
+
+---
+
+### Case 1: Eva = 1, Ada = 4
+
+We now know:
+- Ada is at position 4
+- Cora must be after Ada → Cora is at 5
+- Dan must be before Ben
+
+Remaining positions: 1, 2, 3
+
+People left: Ben, Dan, Cora (Cora is at 5)
+
+So remaining positions to assign: 1, 2, 3
+
+We need to assign Ben and Dan such that Dan is before Ben.
+
+Possible assignments:
+- Dan = 1, Ben = 2
+- Dan = 1, Ben = 3
+- Dan = 2,",7,1319,"{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}",,"{""verification depth"": 0.5, ""solver choice"": 1.0}",,,,,,,,,,2,,False
+logic-101-10,scouts_d_3_logic,2,local,evaluate,coordinate,solver choice: backtracking -> constraint satisfaction,100,True,"The solution is correct. The reasoning is solid: the third fact restricts Ada and Eva to positions 1 and 2, leading to Ada in 4 and Eva in 1. Then, the first fact forces Cora to be in 5, and the second fact forces Dan to be in 2 and Ben in 3. The final arrangement is valid and satisfies all constraints.",,100,100,"We are given a problem involving 5 people: Ada, Ben, Cora, Dan, and Eva, each in a unique position from 1 to 5, left to right.
+
+### Facts:
+1. Ada is somewhere **before** Cora.
+2. Dan is somewhere **before** Ben.
+3. Ada is **exactly 3 positions after** Eva.
+
+We are to find **exactly which numbered position Dan occupies**.
+
+---
+
+### Step 1: Interpret the third fact
+
+""Ada is exactly 3 positions after Eva"" means:
+
+$$
+\text{Ada's position} = \text{Eva's position} + 3
+$$
+
+So, if Eva is in position $ x $, then Ada is in position $ x + 3 $. Since positions are from 1 to 5, $ x + 3 \leq 5 $, so $ x \leq 2 $.
+
+Thus, possible positions for Eva are 1 or 2, and their corresponding positions for Ada are:
+
+- If Eva is in 1 → Ada is in 4
+- If Eva is in 2 → Ada is in 5
+
+So the only possible pairs are:
+- (Eva, Ada) = (1, 4)
+- (Eva, Ada) = (2, 5)
+
+---
+
+### Step 2: Use the first fact
+
+""Ada is somewhere before Cora.""
+
+So, if Ada is in position 4, Cora must be in 5.
+
+If Ada is in position 5, Cora must be in a position after 5, which is impossible (since there are only 5 positions). So Ada cannot be in position 5.
+
+Hence, **Ada must be in position 4**, and **Cora must be in position 5**.
+
+So we now have:
+- Eva is in position 1
+- Ada is in position 4
+- Cora is in position 5
+
+---
+
+### Step 3: Use the second fact
+
+""Dan is somewhere before Ben.""
+
+We have so far:
+- Eva = 1
+- Ada = 4
+- Cora = 5
+
+Remaining positions: 2 and 3
+
+So Dan and Ben must be in positions 2 and 3, with Dan before Ben.
+
+Thus, the only valid arrangement is:
+
+- Position 1: Eva
+- Position 2: Dan
+- Position 3: Ben
+- Position 4: Ada",9,1927,"{""verification depth"": ""medium"", ""solver choice"": ""constraint satisfaction""}","{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}","{""verification depth"": 0.5, ""solver choice"": 1.0}",0.6,,,,,,,,,2,,False
+logic-101-10,scouts_d_3_logic,2,local,evaluate,coordinate,solver choice: backtracking -> recursive search,100,True,"The proposed solution correctly identifies the constraints and systematically explores the possible positions of Eva and Ada. It then considers the remaining positions for Dan and Ben, ensuring that Dan is before Ben. The final arrangement is valid and satisfies all constraints. The answer is correct.",,100,100,"We are given the following facts:
+
+1. There are 5 people: Ada, Ben, Cora, Dan, Eva.
+2. Each person occupies a different position from 1 to 5.
+3. Ada is somewhere before Cora.
+4. Dan is somewhere before Ben.
+5. Ada is exactly 3 positions after Eva.
+
+We are to determine **which numbered position does Dan occupy?**
+
+---
+
+### Step 1: Interpret the position constraints
+
+We are told:
+
+- **Ada is exactly 3 positions after Eva.**  
+  This means:  
+  $$
+  \text{Ada's position} = \text{Eva's position} + 3
+  $$
+
+- **Ada is somewhere before Cora.**  
+  So, Cora's position > Ada's position.
+
+- **Dan is somewhere before Ben.**  
+  So, Ben's position > Dan's position.
+
+We need to find a valid arrangement of the 5 people in positions 1 to 5 that satisfies all the above constraints.
+
+---
+
+### Step 2: Use the Ada-Eva relationship
+
+Let’s denote the positions as numbers from 1 to 5.
+
+Let’s consider all possible values for Eva's position and compute Ada's position:
+
+- If Eva is in position 1, Ada is in position 4  
+- If Eva is in position 2, Ada is in position 5  
+- If Eva is in position 3, Ada is in position 6 (invalid, since positions only go up to 5)
+
+So, only Eva in position 1 or 2 is valid.
+
+---
+
+### Step 3: Try possible positions for Eva and Ada
+
+#### Case 1: Eva is in position 1, Ada is in position 4
+
+- Ada is in position 4, so Cora must be in position > 4 → Cora must be in position 5  
+- Dan must be before Ben  
+- Remaining people: Ben, Cora, Dan  
+- Positions left: 2, 3  
+- Dan and Ben must be in positions 2 and 3, with Dan before Ben  
+- So possible arrangements:
+  - Dan in 2, Ben in 3  
+  - Dan in 3, Ben in 2 (invalid, since Dan must be before Ben)
+
+So only one valid arrangement:
+
+- Positions:
+  - 1: Eva  
+  - 2: Dan  
+  - 3: Ben  
+  - 4: Ada",11,2507,"{""verification depth"": ""medium"", ""solver choice"": ""recursive search""}","{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}","{""verification depth"": 0.5, ""solver choice"": 1.0}",0.6,,,,,,,,,2,,False
+logic-101-10,scouts_d_3_logic,2,local,evaluate,coordinate,verification depth: medium -> high,100,True,"The solution is correct. The reasoning is solid: the constraints are applied step-by-step, and the final position of Dan is determined uniquely. The logic is sound, and the answer is consistent with all given constraints.",,100,100,"We are given the following facts:
+
+1. There are 5 people: Ada, Ben, Cora, Dan, Eva.
+2. Each person occupies a different position from 1 to 5.
+3. Ada is somewhere before Cora.
+4. Dan is somewhere before Ben.
+5. Ada is exactly 3 positions after Eva.
+
+We are to determine **which numbered position Dan occupies**.
+
+---
+
+### Step 1: Understand the constraints
+
+From (5): Ada is exactly 3 positions after Eva.
+
+This means if Eva is in position $ x $, then Ada is in position $ x + 3 $.
+
+Since positions are from 1 to 5 and all are distinct, the only possible values for $ x $ are:
+
+- If $ x = 1 $, then Ada is in position 4
+- If $ x = 2 $, then Ada is in position 5
+
+So, the possible positions for Eva and Ada are:
+
+- (Eva, Ada) = (1, 4)
+- (Eva, Ada) = (2, 5)
+
+---
+
+### Step 2: Apply the first constraint
+
+From (3): Ada is somewhere before Cora.
+
+So, if Ada is in position 4, then Cora must be in position 5.
+
+If Ada is in position 5, then Cora must be in position 6, which is invalid.
+
+So, only the first possibility is valid:
+
+- Eva is in position 1
+- Ada is in position 4
+- Cora is in position 5
+
+---
+
+### Step 3: Apply the second constraint
+
+From (4): Dan is somewhere before Ben.
+
+We have already placed:
+
+- Eva = 1
+- Ada = 4
+- Cora = 5
+
+Remaining positions: 2 and 3
+
+So, the only remaining people are Ben and Dan.
+
+Since Dan must be before Ben, Dan must be in position 2, and Ben in position 3.
+
+---
+
+### Step 4: Final positions
+
+- Eva = 1
+- Ada = 4
+- Cora = 5
+- Dan = 2
+- Ben = 3
+
+---
+
+### Final Answer
+
+**Dan is in position 2.**
+
+---
+
+FINAL: **2**",13,3037,"{""verification depth"": ""high"", ""solver choice"": ""backtracking""}","{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}","{""verification depth"": 0.5, ""solver choice"": 1.0}",0.2,,,,,,,,,2,2,True
+logic-101-10,scouts_d_3_logic,2,local,evaluate,coordinate,verification depth: medium -> low,70,True,"Case 2: Eva = 2, Ada = 5 → Ada is in position 5. Cora must be after Ada, but there is no position after 5. So this case is invalid. Therefore, only Case 1 is valid.",,100,100,"We are given the following information:
+
+- There are 5 people: Ada, Ben, Cora, Dan, Eva.
+- Each occupies a different position from 1 to 5.
+- Ada is somewhere **before** Cora.
+- Dan is somewhere **before** Ben.
+- Ada is **exactly 3 positions after Eva**.
+
+We are to determine **which numbered position Dan occupies**.
+
+---
+
+### Step 1: Interpret the constraints
+
+Let’s denote the positions as 1 (leftmost) to 5 (rightmost).
+
+From the third condition:
+- Ada is **exactly 3 positions after Eva**  
+  → If Eva is in position $ x $, then Ada is in position $ x + 3 $.
+
+So, possible positions for Eva and Ada:
+- Eva in 1 → Ada in 4
+- Eva in 2 → Ada in 5
+- Eva in 3 → Ada in 6 → Not possible (only up to 5)
+- Eva in 4 → Ada in 7 → Not possible
+- Eva in 5 → Ada in 8 → Not possible
+
+So the only valid pairs are:
+- (Eva, Ada) = (1, 4), (2, 5)
+
+---
+
+### Step 2: Apply the other constraints
+
+- Ada is before Cora
+- Dan is before Ben
+
+Let’s consider both valid Eva-Ada pairs.
+
+---
+
+#### Case 1: Eva = 1, Ada = 4
+
+Then:
+- Ada is in position 4 → Cora must be in position > 4 → Cora = 5
+- Dan is before Ben → Dan < Ben
+
+So far:
+- Positions 1: ?, 2: ?, 3: ?, 4: Ada, 5: Cora
+
+Remaining people: Ben, Dan
+
+Remaining positions: 1, 2, 3
+
+So Dan and Ben must occupy positions 1, 2, 3 in some order, with Dan before Ben.
+
+Possible arrangements:
+- Dan = 1, Ben = 2
+- Dan = 1, Ben = 3
+- Dan = 2, Ben = 3
+
+All valid.
+
+So in this case, Dan can be in positions 1, 2, or 3.
+
+---
+
+#### Case 2: Eva = 2, Ada = 5
+
+Then:
+- Ada is in position 5 → Cora must be in position > 5 → Not possible",15,3617,"{""verification depth"": ""low"", ""solver choice"": ""backtracking""}","{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}","{""verification depth"": 0.5, ""solver choice"": 1.0}",0.2,,,,,,,,,2,,False
+logic-101-10,scouts_d_3_logic,2,local,unscored,coordinate,solver choice: backtracking -> constraint satisfaction; verification depth: medium -> high,,,,,100,100,"To solve the problem, we need to determine the position of **Dan** given the constraints:
+
+### Facts:
+1. There are 5 people: Ada, Ben, Cora, Dan, Eva.
+2. Each occupies a unique position from 1 to 5.
+3. Ada is somewhere **before** Cora.
+4. Dan is somewhere **before** Ben.
+5. Ada is **exactly 3 positions after** Eva.
+
+---
+
+### Step 1: Interpret the constraints
+
+We need to find the position of **Dan**, given these constraints.
+
+Let’s denote the positions as 1 (leftmost) to 5 (rightmost).
+
+From the fifth constraint:  
+**Ada is exactly 3 positions after Eva**  
+→ This means:  
+$$
+\text{Ada's position} = \text{Eva's position} + 3
+$$
+
+So, if Eva is in position $ x $, then Ada is in position $ x + 3 $.
+
+But since the positions are only from 1 to 5, and Ada must be in a position **after** Eva, we have:
+$$
+x + 3 \leq 5 \Rightarrow x \leq 2
+$$
+So, Eva can be in position 1 or 2.
+
+Let’s consider both cases:
+
+---
+
+### Case 1: Eva is in position 1  
+→ Ada is in position 4  
+→ Ada = 4, Eva = 1
+
+---
+
+### Case 2: Eva is in position 2  
+→ Ada is in position 5  
+→ Ada = 5, Eva = 2
+
+Now, we use the other constraints:
+
+- Ada is before Cora  
+- Dan is before Ben
+
+Let’s analyze both cases.
+
+---
+
+### Case 1: Ada = 4, Eva = 1  
+We now have:
+- Ada = 4
+- Eva = 1
+
+So, the positions so far are:
+- 1: Eva
+- 4: Ada
+
+Remaining positions: 2, 3, 5  
+Remaining people: Ben, Cora, Dan
+
+We must assign positions 2, 3, 5 to Ben, Cora, Dan, with the constraints:
+
+- Ada (4) is before Cora → Cora must be in position 5",16,4096,"{""verification depth"": ""high"", ""solver choice"": ""constraint satisfaction""}","{""verification depth"": ""medium"", ""solver choice"": ""backtracking""}","{""verification depth"": 0.5, ""solver choice"": 1.0}",0.8,,,,,,,,,2,,False

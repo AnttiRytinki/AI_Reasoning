@@ -1,0 +1,1946 @@
+problem_id,algorithm,generation,generation_complete,final,execution_order,llm_seed,expected,parsed,correct,answer,calls,input_tokens,output_tokens,cached_input_tokens,seconds
+logic-303-03,scouts_d_3_auto,1,True,True,1,366457811,2,2,True,"Exhaustive constraint search establishes that Cora = 2 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 4, Ben = 5, Cora = 2, Dan = 3, Eva = 1.
+Constraint checks:
+- Eva < Ben (satisfied)
+- Ada = Ben -1 (satisfied)
+- Dan = Ada -1 (satisfied)
+- Cora < Dan (satisfied)
+- Eva < Cora (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 5] (satisfied)
+
+FINAL: 2",3,1073,345,6,1.7133909150143154
+logic-303-03,direct,1,True,True,2,366457811,2,,False,"We are given the following constraints:
+
+1. **Eva is somewhere before Ben.**
+2. **Ada is immediately before Ben.**
+3. **Dan is immediately before Ada.**
+4. **Cora is somewhere before Dan.**
+5. **Eva is somewhere before Cora.**
+
+We are to determine **which position Cora occupies**, given that all 5 people are in positions 1 to 5, no two people are in the same position.
+
+---
+
+### Step-by-step deduction:
+
+Let’s denote the positions as 1 (leftmost) to 5 (rightmost).
+
+We are told:
+
+- **Ada is immediately before Ben** → Ada and Ben are consecutive, with Ada first.
+- **Dan is immediately before Ada** → Dan and Ada are consecutive, with Dan first.
+- So, **Dan → Ada → Ben** must be in order.
+
+So far, we have:
+
+- Dan → Ada → Ben
+
+Also, **Eva is before Ben** and **Eva is before Cora**.
+
+Also, **Cora is before Dan**.
+
+So:
+
+- Cora < Dan < Ada < Ben
+
+So far, we have:
+
+- Cora < Dan < Ada < Ben
+
+And we already have:
+
+- Dan → Ada → Ben
+
+So:
+
+- Cora < Dan < Ada < Ben
+
+So, Cora must be before Dan, and Dan is before Ada, who is before Ben.
+
+So, the order must be:
+
+- Cora < Dan < Ada < Ben
+
+But we also have:
+
+- **Ada is immediately before Ben**, so:
+
+- Ada and Ben are consecutive, with Ada first.
+
+So the full sequence is:
+
+- Cora < Dan < Ada < Ben
+
+And **Ada is immediately before Ben**, so:
+
+- Cora < Dan < Ada < Ben
+
+So the full sequence must be:
+
+- Cora < Dan < Ada < Ben
+
+And we have 5 people: Ada, Ben, Dan, Cora, Eva
+
+So the full sequence must be:
+
+- Cora, Dan, Ada, Ben, and Eva (in some order)
+
+But we also have:
+
+- Eva is before Ben (so Eva must be before Ben, and also before Cora)
+
+So Eva must be before Cora, and Cora is before Dan.
+
+So, the order must be:
+
+- Eva < Cora < Dan < Ada < Ben
+
+That gives us a possible full order:
+
+- Eva, Cora, Dan, Ada, Ben
+
+Let’s test",1,130,512,0,2.046260130999144
+arithmetic-303-01,direct,1,True,True,1,708911396,-3066,-3024,False,FINAL: -3024,1,57,8,0,0.14537240800564177
+arithmetic-303-01,scouts_d_3_auto,1,True,False,2,708911396,-3066,-3066,True,"We are asked to calculate:  
+**6 - 32 * 96 exactly.**
+
+### Step 1: Apply the order of operations (PEMDAS)  
+According to PEMDAS, we perform multiplication before subtraction.
+
+### Step 2: Perform the multiplication  
+First, calculate $ 32 \times 96 $.
+
+$$
+32 \times 96 = 3072
+$$
+
+### Step 3: Perform the subtraction  
+Now subtract the result from 6:
+
+$$
+6 - 3072 = -3066
+$$
+
+### Step 4: Verify the result  
+The calculation follows the order of operations and results in an exact integer.
+
+### Final Answer  
+FINAL: -3066",4,807,434,9,1.8378922230040189
+arithmetic-303-01,scouts_d_3_auto,2,False,True,2,708911396,-3066,-3066,True,"We are asked to calculate:  
+**6 - 32 * 96 exactly.**
+
+### Step 1: Apply the order of operations (PEMDAS)  
+According to PEMDAS, we perform multiplication before subtraction.
+
+### Step 2: Perform the multiplication  
+First, calculate $ 32 \times 96 $.
+
+$$
+32 \times 96 = 3072
+$$
+
+### Step 3: Perform the subtraction  
+Now subtract the result from 6:
+
+$$
+6 - 3072 = -3066
+$$
+
+### Step 4: Verify the result  
+The calculation follows the order of operations and results in an exact integer.
+
+### Final Answer  
+FINAL: -3066",8,1867,1024,21,4.24028745101532
+optimization-303-04,scouts_d_3_auto,1,True,False,1,1998605320,16,28,False,"Best feasible solution found: x = 2, y = 0, z = 0.
+cost (minimize): 28.
+Constraint checks:
+- material: 4 <= 15 (satisfied)
+- work: 8 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 28",3,1087,310,6,1.4235628580208868
+optimization-303-04,scouts_d_3_auto,2,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4240331500186585
+optimization-303-04,scouts_d_3_auto,3,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4244467320095282
+optimization-303-04,scouts_d_3_auto,4,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4247520930075552
+optimization-303-04,scouts_d_3_auto,5,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.425137315003667
+optimization-303-04,scouts_d_3_auto,6,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4338177320023533
+optimization-303-04,scouts_d_3_auto,7,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4341168930113781
+optimization-303-04,scouts_d_3_auto,8,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4344301350065507
+optimization-303-04,scouts_d_3_auto,9,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4345877450250555
+optimization-303-04,scouts_d_3_auto,10,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4348010060202796
+optimization-303-04,scouts_d_3_auto,11,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4379107300192118
+optimization-303-04,scouts_d_3_auto,12,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.438000230002217
+optimization-303-04,scouts_d_3_auto,13,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4380636600253638
+optimization-303-04,scouts_d_3_auto,14,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.438296121021267
+optimization-303-04,scouts_d_3_auto,15,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.438463441998465
+optimization-303-04,scouts_d_3_auto,16,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4386791730066761
+optimization-303-04,scouts_d_3_auto,17,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4388876740122214
+optimization-303-04,scouts_d_3_auto,18,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4390937350108288
+optimization-303-04,scouts_d_3_auto,19,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4393042560259346
+optimization-303-04,scouts_d_3_auto,20,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.440593011007877
+optimization-303-04,scouts_d_3_auto,21,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4406824920151848
+optimization-303-04,scouts_d_3_auto,22,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4407970420143101
+optimization-303-04,scouts_d_3_auto,23,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4409367630141787
+optimization-303-04,scouts_d_3_auto,24,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4411407730076462
+optimization-303-04,scouts_d_3_auto,25,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4413450240099337
+optimization-303-04,scouts_d_3_auto,26,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4415545750234742
+optimization-303-04,scouts_d_3_auto,27,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4417592360114213
+optimization-303-04,scouts_d_3_auto,28,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4423529890191276
+optimization-303-04,scouts_d_3_auto,29,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4424152290157508
+optimization-303-04,scouts_d_3_auto,30,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4425771300157066
+optimization-303-04,scouts_d_3_auto,31,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4426377500058152
+optimization-303-04,scouts_d_3_auto,32,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4428503210074268
+optimization-303-04,scouts_d_3_auto,33,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4430564820067957
+optimization-303-04,scouts_d_3_auto,34,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4432611130177975
+optimization-303-04,scouts_d_3_auto,35,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.444917209999403
+optimization-303-04,scouts_d_3_auto,36,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4450043300166726
+optimization-303-04,scouts_d_3_auto,37,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4451253010192886
+optimization-303-04,scouts_d_3_auto,38,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4452788610069547
+optimization-303-04,scouts_d_3_auto,39,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4454843720013741
+optimization-303-04,scouts_d_3_auto,40,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4456875330070034
+optimization-303-04,scouts_d_3_auto,41,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4459058040229138
+optimization-303-04,scouts_d_3_auto,42,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4463511159992777
+optimization-303-04,scouts_d_3_auto,43,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4464846960036084
+optimization-303-04,scouts_d_3_auto,44,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4465547669969965
+optimization-303-04,scouts_d_3_auto,45,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4468191680207383
+optimization-303-04,scouts_d_3_auto,46,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.4470327690069098
+optimization-303-04,scouts_d_3_auto,47,True,False,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+FINAL: 16",3,1087,310,6,1.447211740014609
+optimization-303-04,scouts_d_3_auto,48,True,True,1,1998605320,16,16,True,"Best feasible solution found: x = 0, y = 2, z = 0.
+cost (minimize): 16.
+Constraint checks:
+- material: 6 <= 15 (satisfied)
+- work: 6 <= 21 (satisfied)
+- total: 2 >= 2 (satisfied)
+
+Model explanation: The best feasible solution found is x = 0, y = 2, z = 0, which satisfies all constraints: material usage is 6 units (≤ 15), work time is 6 hours (≤ 21), and total production is 2 units (≥ 2). The total cost is 16, which is the minimum achievable under these constraints.
+
+FINAL: 16",4,1413,419,9,1.9200734140176792
+optimization-303-04,direct,1,True,True,2,1998605320,16,,False,"To solve this optimization problem, we need to minimize the total cost subject to the following constraints:
+
+### Variables:
+- $ x $: number of units of item x
+- $ y $: number of units of item y
+- $ z $: number of units of item z
+
+### Objective:
+Minimize the total cost:
+
+$$
+\text{Cost} = 14x + 8y + 27z
+$$
+
+### Constraints:
+1. **Material constraint**: $ 2x + 3y + 3z \leq 15 $
+2. **Work constraint**: $ 4x + 3y + 3z \leq 21 $
+3. **Production constraint**: $ x + y + z \geq 2 $
+4. **Non-negativity**: $ x, y, z \geq 0 $
+
+We will use **integer programming** and **brute-force search** over feasible values of $ x, y, z $ that satisfy the constraints.
+
+---
+
+### Step 1: Generate feasible values
+
+We'll iterate over all possible integer values of $ x, y, z $ that satisfy the constraints and find the one with the minimum cost.
+
+We can narrow down the search by considering the constraints:
+
+- $ 2x + 3y + 3z \leq 15 $
+- $ 4x + 3y + 3z \leq 21 $
+- $ x + y + z \geq 2 $
+
+Let’s try combinations where $ x + y + z = 2 $, since we need at least 2 units in total.
+
+Try $ x + y + z = 2 $:
+
+### Try $ x = 1, y = 1, z = 0 $:
+
+- Material: $ 2(1) + 3(1) + 3(0) = 5 \leq 15 $
+- Work: $ 4(1) + 3(1) + 3(0) = 7 \leq 21 $
+- Cost: $ 14(1) + 8(1) + 27(0) = 22 $
+
+Try $ x = 1, y = 0, z = 1 $:
+
+- Material: $ 2(1) + 3(0) + 3(1) = 5 \leq 15 $",1,203,512,0,2.0458774430153426
+logic-303-01,direct,1,True,True,1,1116163888,3,,False,"We are given:
+
+- There are 4 people: Ada, Ben, Cora, Dan.
+- Each occupies a different position from 1 to 4.
+- Cora is **exactly 2 positions after Ada**.
+- Cora is **immediately before Ben**.
+
+Let’s analyze step by step.
+
+---
+
+### Step 1: Interpret the constraints
+
+Let’s denote the positions as 1 (leftmost) to 4 (rightmost).
+
+#### Constraint 1:
+**Cora is exactly 2 positions after Ada**  
+This means:  
+$$
+\text{Cora's position} = \text{Ada's position} + 2
+$$
+
+#### Constraint 2:
+**Cora is immediately before Ben**  
+This means:  
+$$
+\text{Ben's position} = \text{Cora's position} + 1
+$$
+
+---
+
+### Step 2: Try all possible positions for Ada
+
+Let’s try all possible positions for Ada (from 1 to 3, since Cora must be 2 positions after, and the maximum position is 4).
+
+#### Case 1: Ada is in position 1  
+Then Cora is in position 3  
+Then Ben must be in position 4 (since Cora is immediately before Ben)  
+So the positions would be:  
+1: Ada  
+2: Dan  
+3: Cora  
+4: Ben
+
+This works.
+
+#### Case 2: Ada is in position 2  
+Then Cora is in position 4  
+But Ben would have to be in position 5, which is invalid.  
+So this case is **invalid**.
+
+#### Case 3: Ada is in position 3  
+Then Cora is in position 5, which is invalid.  
+So this case is **invalid**.
+
+---
+
+### Step 3: Only valid arrangement is:
+
+- Ada: 1  
+- Cora: 3  
+- Ben: 4  
+- Dan: 2
+
+---
+
+### Final Answer:
+
+$$
+\text{FINAL: } \boxed{3}
+$$",1,110,429,0,1.7446604070137255
+logic-303-01,scouts_d_3_auto,1,True,True,2,1116163888,3,3,True,"Exhaustive constraint search establishes that Cora = 3 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 1, Ben = 4, Cora = 3, Dan = 2.
+Constraint checks:
+- Cora = Ada +2 (satisfied)
+- Cora = Ben -1 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 3",3,924,237,6,1.2400019080087077
+optimization-303-02,scouts_d_3_auto,1,True,False,1,28409853,28,28,True,"Best feasible solution found: x = 4, y = 0.
+cost (minimize): 28.
+Constraint checks:
+- material: 20 <= 24 (satisfied)
+- work: 20 <= 21 (satisfied)
+- total: 4 >= 4 (satisfied)
+
+FINAL: 28",3,983,262,6,1.2648840069887228
+optimization-303-02,scouts_d_3_auto,2,True,False,1,28409853,28,28,True,"Best feasible solution found: x = 4, y = 0.
+cost (minimize): 28.
+Constraint checks:
+- material: 20 <= 24 (satisfied)
+- work: 20 <= 21 (satisfied)
+- total: 4 >= 4 (satisfied)
+
+FINAL: 28",3,983,262,6,1.2656045999901835
+optimization-303-02,scouts_d_3_auto,3,True,False,1,28409853,28,28,True,"Best feasible solution found: x = 4, y = 0.
+cost (minimize): 28.
+Constraint checks:
+- material: 20 <= 24 (satisfied)
+- work: 20 <= 21 (satisfied)
+- total: 4 >= 4 (satisfied)
+
+FINAL: 28",3,983,262,6,1.2658020109811332
+optimization-303-02,scouts_d_3_auto,4,True,False,1,28409853,28,28,True,"Best feasible solution found: x = 4, y = 0.
+cost (minimize): 28.
+Constraint checks:
+- material: 20 <= 24 (satisfied)
+- work: 20 <= 21 (satisfied)
+- total: 4 >= 4 (satisfied)
+
+FINAL: 28",3,983,262,6,1.2660723220033105
+optimization-303-02,scouts_d_3_auto,5,True,False,1,28409853,28,28,True,"Best feasible solution found: x = 4, y = 0.
+cost (minimize): 28.
+Constraint checks:
+- material: 20 <= 24 (satisfied)
+- work: 20 <= 21 (satisfied)
+- total: 4 >= 4 (satisfied)
+
+FINAL: 28",3,983,262,6,1.2662828729953617
+optimization-303-02,scouts_d_3_auto,6,True,False,1,28409853,28,28,True,"Best feasible solution found: x = 4, y = 0.
+cost (minimize): 28.
+Constraint checks:
+- material: 20 <= 24 (satisfied)
+- work: 20 <= 21 (satisfied)
+- total: 4 >= 4 (satisfied)
+
+FINAL: 28",3,983,262,6,1.2664629739883821
+optimization-303-02,scouts_d_3_auto,7,True,True,1,28409853,28,28,True,"Globally optimal for the formulated model (all grid positions checked): x = 4, y = 0.
+cost (minimize): 28.
+Constraint checks:
+- material: 20 <= 24 (satisfied)
+- work: 20 <= 21 (satisfied)
+- total: 4 >= 4 (satisfied)
+
+Model explanation: The optimal solution is x = 4, y = 0, which satisfies all constraints: material usage is 20 units (within 24 available), work hours are 20 (within 21 available), and total production is 4 units (meeting the minimum requirement). The total cost is 4 units of x at 7 each, totaling 28.
+
+FINAL: 28",4,1286,367,9,1.7632558360055555
+optimization-303-02,direct,1,True,True,2,28409853,28,,False,"We are given a linear programming problem with the following constraints:
+
+### Objective:
+Minimize the total cost:
+$$
+\text{Minimize } 7x + 13y
+$$
+
+### Constraints:
+1. Material constraint:
+$$
+5x + 3y \leq 24
+$$
+2. Work hours constraint:
+$$
+5x + 5y \leq 21
+$$
+3. Total items constraint:
+$$
+x + y \geq 4
+$$
+4. Nonnegative integers:
+$$
+x, y \geq 0
+$$
+
+---
+
+### Step 1: Solve the LP Problem
+
+We can solve this by trying integer combinations of $ x $ and $ y $ that satisfy the constraints.
+
+We want to minimize $ 7x + 13y $, so we want to **reduce the number of expensive items** (i.e., more expensive items are y).
+
+Let’s try different values of $ x $ and $ y $ that satisfy:
+
+- $ x + y \geq 4 $
+- $ 5x + 3y \leq 24 $
+- $ 5x + 5y \leq 21 $
+
+Try $ x = 0 $, then $ y \geq 4 $
+
+Try $ y = 4 $, then:
+
+- $ 5x + 3y \leq 24 \Rightarrow 5x + 12 \leq 24 \Rightarrow x \leq 2 $
+- $ 5x + 5y \leq 21 \Rightarrow 5x + 20 \leq 21 \Rightarrow x \leq 0.2 $
+
+So $ x = 0 $, $ y = 4 $ is valid.
+
+Check total cost:
+$$
+7(0) + 13(4) = 52
+$$
+
+Try $ x = 1 $, $ y = 3 $:
+
+- $ x + y = 4 $ ✅
+- $ 5x + 3y = 5 + 9 = 14 \leq 24 $ ✅
+- $ 5x + 5y = 5 + 15 = 20 \leq 21 $ ✅
+
+Total cost:
+$$
+7(1) + 13(3) = 7 + 39 =",1,174,512,0,2.058213504991727
+arithmetic-303-03,direct,1,True,True,1,1987377205,-3044,-3044,True,"First, calculate the values inside the parentheses:
+
+- $ 76 + 13 = 89 $
+- $ 34 - 69 = -35 $
+
+Now multiply:
+
+- $ 89 \times (-35) = -3115 $
+
+Add 71:
+
+- $ -3115 + 71 = -3044 $
+
+FINAL: -3044",1,68,89,0,0.4549065140017774
+arithmetic-303-03,scouts_d_3_auto,1,True,False,2,1987377205,-3044,-3044,True,"We are given the expression:
+
+$$
+(76 + 13) \times (34 - 69) + 71
+$$
+
+### Step 1: Perform the arithmetic operations inside the parentheses
+
+- $ 76 + 13 = 89 $
+- $ 34 - 69 = -35 $
+
+### Step 2: Multiply the results
+
+- $ 89 \times (-35) = -3115 $
+
+### Step 3: Add 71 to the result
+
+- $ -3115 + 71 = -3044 $
+
+### Final Answer:
+
+$$
+\boxed{-3044}
+$$
+
+FINAL: -3044",4,825,462,9,2.0180670190020464
+arithmetic-303-03,scouts_d_3_auto,2,False,True,2,1987377205,-3044,-3044,True,"We are given the expression:
+
+$$
+(76 + 13) \times (34 - 69) + 71
+$$
+
+### Step 1: Perform the arithmetic operations inside the parentheses
+
+- $ 76 + 13 = 89 $
+- $ 34 - 69 = -35 $
+
+### Step 2: Multiply the results
+
+- $ 89 \times (-35) = -3115 $
+
+### Step 3: Add 71 to the result
+
+- $ -3115 + 71 = -3044 $
+
+### Final Answer:
+
+$$
+\boxed{-3044}
+$$
+
+FINAL: -3044",9,1886,1024,232,4.408837231982034
+arithmetic-303-02,direct,1,True,True,1,106749783,312,312,True,"(74 - 68) * 52 = 6 * 52 = 312  
+
+FINAL: 312",1,59,32,0,0.238836361997528
+arithmetic-303-02,scouts_d_3_auto,1,True,False,2,106749783,312,312,True,"We are given the problem:  
+**Calculate (74 - 68) * 52 exactly.**
+
+---
+
+**Step 1: Evaluate the expression inside the parentheses**  
+$$
+74 - 68 = 6
+$$
+
+---
+
+**Step 2: Multiply the result by 52**  
+$$
+6 \times 52 = 312
+$$
+
+---
+
+**Step 3: Verify the calculation**  
+$$
+6 \times 52 = 312
+$$
+
+---
+
+**Final Answer:**  
+$$
+\boxed{312}
+$$  
+FINAL: 312",4,752,384,9,1.7083288269932382
+arithmetic-303-02,scouts_d_3_auto,2,False,True,2,106749783,312,312,True,"We are given the problem:  
+**Calculate (74 - 68) * 52 exactly.**
+
+---
+
+**Step 1: Evaluate the expression inside the parentheses**  
+$$
+74 - 68 = 6
+$$
+
+---
+
+**Step 2: Multiply the result by 52**  
+$$
+6 \times 52 = 312
+$$
+
+---
+
+**Step 3: Verify the calculation**  
+$$
+6 \times 52 = 312
+$$
+
+---
+
+**Final Answer:**  
+$$
+\boxed{312}
+$$  
+FINAL: 312",11,2140,1024,30,4.373720567993587
+optimization-303-03,direct,1,True,True,1,1494717446,156,,False,"To solve this optimization problem, we can use **linear programming**. The goal is to **maximize profit** subject to the given constraints.
+
+---
+
+### Problem Summary
+
+We are given:
+- **Decision variables**: $ x $, $ y $, $ z $ (all nonnegative integers)
+- **Objective**: Maximize profit = $ 26x + 18y + 13z $
+- **Constraints**:
+  - $ 2x + 2y + 5z \leq 12 $ (Material constraint)
+  - $ 3x + 5y + 4z \leq 21 $ (Work constraint)
+  - $ x, y, z \geq 0 $
+
+---
+
+### Step 1: Use the Simplex Method or Integer Programming
+
+Since the variables must be **nonnegative integers**, we can consider this as an **integer linear programming (ILP)** problem.
+
+However, it's often easier to **solve this with the simplex method** for continuous variables, then **check integer solutions**.
+
+---
+
+### Step 2: Solve as a Continuous LP
+
+We maximize:
+
+$$
+\text{Maximize: } 26x + 18y + 13z
+$$
+
+Subject to:
+
+$$
+\begin{align*}
+2x + 2y + 5z &\leq 12 \\
+3x + 5y + 4z &\leq 21 \\
+x, y, z &\geq 0
+\end{align*}
+$$
+
+We can use the **simplex method** or **graphical method** (but since we have 3 variables, it's complex). Instead, let's try to **find feasible integer solutions** manually.
+
+---
+
+### Step 3: Try Integer Solutions
+
+We'll try values of $ x, y, z $ that satisfy the constraints and maximize the profit.
+
+Try $ x = 0 $, $ y = 0 $, $ z = 2 $:
+
+- Material: $ 2(0) + 2(0) + 5(2) = 10 \leq 12 $
+- Work: $ 3(0) + 5(0) + 4(2) = 8 \leq 21 $
+- Profit: $ 26(0) + 18(0) + 13(2) =",1,192,512,0,2.054648883000482
+optimization-303-03,scouts_d_3_auto,1,True,False,2,1494717446,156,0,False,"Best feasible solution found: x = 0, y = 0, z = 0.
+profit (maximize): 0.
+Constraint checks:
+- material: 0 <= 12 (satisfied)
+- work: 0 <= 21 (satisfied)
+
+FINAL: 0",3,1016,254,6,1.2678357410186436
+optimization-303-03,scouts_d_3_auto,2,True,False,2,1494717446,156,52,False,"Best feasible solution found: x = 2, y = 0, z = 0.
+profit (maximize): 52.
+Constraint checks:
+- material: 4 <= 12 (satisfied)
+- work: 6 <= 21 (satisfied)
+
+FINAL: 52",3,1016,254,6,1.2679504420084413
+optimization-303-03,scouts_d_3_auto,3,True,False,2,1494717446,156,104,False,"Best feasible solution found: x = 4, y = 0, z = 0.
+profit (maximize): 104.
+Constraint checks:
+- material: 8 <= 12 (satisfied)
+- work: 12 <= 21 (satisfied)
+
+FINAL: 104",3,1016,254,6,1.268051232007565
+optimization-303-03,scouts_d_3_auto,4,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2681462129985448
+optimization-303-03,scouts_d_3_auto,5,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.268446924019372
+optimization-303-03,scouts_d_3_auto,6,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2709868160018232
+optimization-303-03,scouts_d_3_auto,7,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2712386670173146
+optimization-303-03,scouts_d_3_auto,8,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.271409297012724
+optimization-303-03,scouts_d_3_auto,9,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2725225129979663
+optimization-303-03,scouts_d_3_auto,10,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2729343840037473
+optimization-303-03,scouts_d_3_auto,11,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2738035680085886
+optimization-303-03,scouts_d_3_auto,12,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2740939000213984
+optimization-303-03,scouts_d_3_auto,13,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2743306110205594
+optimization-303-03,scouts_d_3_auto,14,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2744025110150687
+optimization-303-03,scouts_d_3_auto,15,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.274608111998532
+optimization-303-03,scouts_d_3_auto,16,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.27507823400083
+optimization-303-03,scouts_d_3_auto,17,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2754091850074474
+optimization-303-03,scouts_d_3_auto,18,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2757109870144632
+optimization-303-03,scouts_d_3_auto,19,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.275921708001988
+optimization-303-03,scouts_d_3_auto,20,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2760911980003584
+optimization-303-03,scouts_d_3_auto,21,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.27697836200241
+optimization-303-03,scouts_d_3_auto,22,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2773291540215723
+optimization-303-03,scouts_d_3_auto,23,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2775630750111304
+optimization-303-03,scouts_d_3_auto,24,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.277770115993917
+optimization-303-03,scouts_d_3_auto,25,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.277945876994636
+optimization-303-03,scouts_d_3_auto,26,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2783371190016624
+optimization-303-03,scouts_d_3_auto,27,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2785944700008258
+optimization-303-03,scouts_d_3_auto,28,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2788671310117934
+optimization-303-03,scouts_d_3_auto,29,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2789382210175972
+optimization-303-03,scouts_d_3_auto,30,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.279111832001945
+optimization-303-03,scouts_d_3_auto,31,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.279708385001868
+optimization-303-03,scouts_d_3_auto,32,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2797779650136363
+optimization-303-03,scouts_d_3_auto,33,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2799001460080035
+optimization-303-03,scouts_d_3_auto,34,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2801792170212138
+optimization-303-03,scouts_d_3_auto,35,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.280253956996603
+optimization-303-03,scouts_d_3_auto,36,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.280583119019866
+optimization-303-03,scouts_d_3_auto,37,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2808337699971162
+optimization-303-03,scouts_d_3_auto,38,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2810190610180143
+optimization-303-03,scouts_d_3_auto,39,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2811336610175204
+optimization-303-03,scouts_d_3_auto,40,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2813404420157894
+optimization-303-03,scouts_d_3_auto,41,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2819171250157524
+optimization-303-03,scouts_d_3_auto,42,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2819855849957094
+optimization-303-03,scouts_d_3_auto,43,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2820602050051093
+optimization-303-03,scouts_d_3_auto,44,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2822684760030825
+optimization-303-03,scouts_d_3_auto,45,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2824340670194943
+optimization-303-03,scouts_d_3_auto,46,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2828926490037702
+optimization-303-03,scouts_d_3_auto,47,True,False,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 156",3,1016,254,6,1.2829633000073954
+optimization-303-03,scouts_d_3_auto,48,True,True,2,1494717446,156,156,True,"Best feasible solution found: x = 6, y = 0, z = 0.
+profit (maximize): 156.
+Constraint checks:
+- material: 12 <= 12 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+Model explanation: The optimal solution is x = 6, y = 0, z = 0, which uses 6*2 + 0*2 + 0*5 = 12 units of material (within the limit) and 6*3 + 0*5 + 0*4 = 18 hours of work (within the limit). The total profit is 6*26 + 0*18 + 0*13 = 156.
+
+FINAL: 156",4,1322,386,9,1.8397702010115609
+optimization-303-01,scouts_d_3_auto,1,True,False,1,1106545943,161,0,False,"Best feasible solution found: x = 0, y = 0.
+profit (maximize): 0.
+Constraint checks:
+- material: 0 <= 21 (satisfied)
+- work: 0 <= 21 (satisfied)
+
+FINAL: 0",3,915,251,6,1.2101858530077152
+optimization-303-01,scouts_d_3_auto,2,True,False,1,1106545943,161,26,False,"Best feasible solution found: x = 2, y = 0.
+profit (maximize): 26.
+Constraint checks:
+- material: 4 <= 21 (satisfied)
+- work: 6 <= 21 (satisfied)
+
+FINAL: 26",3,915,251,6,1.2103031229926273
+optimization-303-01,scouts_d_3_auto,3,True,False,1,1106545943,161,52,False,"Best feasible solution found: x = 4, y = 0.
+profit (maximize): 52.
+Constraint checks:
+- material: 8 <= 21 (satisfied)
+- work: 12 <= 21 (satisfied)
+
+FINAL: 52",3,915,251,6,1.2104047540051397
+optimization-303-01,scouts_d_3_auto,4,True,False,1,1106545943,161,78,False,"Best feasible solution found: x = 6, y = 0.
+profit (maximize): 78.
+Constraint checks:
+- material: 12 <= 21 (satisfied)
+- work: 18 <= 21 (satisfied)
+
+FINAL: 78",3,915,251,6,1.2105005240009632
+optimization-303-01,scouts_d_3_auto,5,True,False,1,1106545943,161,91,False,"Best feasible solution found: x = 7, y = 0.
+profit (maximize): 91.
+Constraint checks:
+- material: 14 <= 21 (satisfied)
+- work: 21 <= 21 (satisfied)
+
+FINAL: 91",3,915,251,6,1.2106069849978667
+optimization-303-01,scouts_d_3_auto,6,True,False,1,1106545943,161,111,False,"Best feasible solution found: x = 5, y = 2.
+profit (maximize): 111.
+Constraint checks:
+- material: 16 <= 21 (satisfied)
+- work: 19 <= 21 (satisfied)
+
+FINAL: 111",3,915,251,6,1.2107769449939951
+optimization-303-01,scouts_d_3_auto,7,True,False,1,1106545943,161,131,False,"Best feasible solution found: x = 3, y = 4.
+profit (maximize): 131.
+Constraint checks:
+- material: 18 <= 21 (satisfied)
+- work: 17 <= 21 (satisfied)
+
+FINAL: 131",3,915,251,6,1.210974776011426
+optimization-303-01,scouts_d_3_auto,8,True,False,1,1106545943,161,151,False,"Best feasible solution found: x = 1, y = 6.
+profit (maximize): 151.
+Constraint checks:
+- material: 20 <= 21 (satisfied)
+- work: 15 <= 21 (satisfied)
+
+FINAL: 151",3,915,251,6,1.2111693670158274
+optimization-303-01,scouts_d_3_auto,9,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2113596580165904
+optimization-303-01,scouts_d_3_auto,10,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.211503269005334
+optimization-303-01,scouts_d_3_auto,11,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2116221589967608
+optimization-303-01,scouts_d_3_auto,12,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2131175360118505
+optimization-303-01,scouts_d_3_auto,13,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2133983770036139
+optimization-303-01,scouts_d_3_auto,14,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2135995879943948
+optimization-303-01,scouts_d_3_auto,15,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2168959230184555
+optimization-303-01,scouts_d_3_auto,16,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.217016173992306
+optimization-303-01,scouts_d_3_auto,17,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.217095353989862
+optimization-303-01,scouts_d_3_auto,18,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2171723539941013
+optimization-303-01,scouts_d_3_auto,19,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2173718250123784
+optimization-303-01,scouts_d_3_auto,20,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2174385850084946
+optimization-303-01,scouts_d_3_auto,21,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2174871659954078
+optimization-303-01,scouts_d_3_auto,22,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.217569086002186
+optimization-303-01,scouts_d_3_auto,23,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2177174870157614
+optimization-303-01,scouts_d_3_auto,24,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2178795170038939
+optimization-303-01,scouts_d_3_auto,25,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2180234880070202
+optimization-303-01,scouts_d_3_auto,26,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2181674890161958
+optimization-303-01,scouts_d_3_auto,27,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2182721190038137
+optimization-303-01,scouts_d_3_auto,28,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2183692590042483
+optimization-303-01,scouts_d_3_auto,29,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2186129509937018
+optimization-303-01,scouts_d_3_auto,30,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.218840342015028
+optimization-303-01,scouts_d_3_auto,31,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2189870119909756
+optimization-303-01,scouts_d_3_auto,32,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.219138243002817
+optimization-303-01,scouts_d_3_auto,33,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2192378329928033
+optimization-303-01,scouts_d_3_auto,34,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2193342440004926
+optimization-303-01,scouts_d_3_auto,35,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2196163350017741
+optimization-303-01,scouts_d_3_auto,36,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2196762050152756
+optimization-303-01,scouts_d_3_auto,37,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2197365759930108
+optimization-303-01,scouts_d_3_auto,38,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2199047070171218
+optimization-303-01,scouts_d_3_auto,39,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.220030377007788
+optimization-303-01,scouts_d_3_auto,40,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.2201606279995758
+optimization-303-01,scouts_d_3_auto,41,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.220248318015365
+optimization-303-01,scouts_d_3_auto,42,True,False,1,1106545943,161,161,True,"Best feasible solution found: x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+FINAL: 161",3,915,251,6,1.220332127995789
+optimization-303-01,scouts_d_3_auto,43,True,True,1,1106545943,161,161,True,"Globally optimal for the formulated model (all grid positions checked): x = 0, y = 7.
+profit (maximize): 161.
+Constraint checks:
+- material: 21 <= 21 (satisfied)
+- work: 14 <= 21 (satisfied)
+
+Model explanation: The optimal solution is x = 0, y = 7, which uses 0 units of x (no profit) and 7 units of y. This uses 7 * 3 = 21 units of material and 7 * 2 = 14 hours of work, satisfying the constraints. The total profit is 7 * 23 = 161.
+
+FINAL: 161",4,1196,359,9,1.6854001939937007
+optimization-303-01,direct,1,True,True,2,1106545943,161,,False,"We are given a linear programming problem where we want to maximize profit from producing two items, $ x $ and $ y $, with the following constraints:
+
+- Each unit of $ x $ uses 2 units of material and 3 hours of work, with profit 13.
+- Each unit of $ y $ uses 3 units of material and 2 hours of work, with profit 23.
+- Total material available: $ 21 $ units.
+- Total work hours available: $ 21 $ hours.
+
+Let’s define:
+- $ x $: number of units of item $ x $
+- $ y $: number of units of item $ y $
+
+### Objective Function:
+Maximize:
+$$
+\text{Profit} = 13x + 23y
+$$
+
+### Constraints:
+$$
+\begin{aligned}
+& 2x + 3y \leq 21 \quad \text{(Material constraint)} \\
+& 3x + 2y \leq 21 \quad \text{(Work hours constraint)} \\
+& x \geq 0, \quad y \geq 0 \quad \text{(Nonnegative quantities)}
+\end{aligned}
+$$
+
+---
+
+### Step 1: Solve the Problem Graphically or with Simplex
+
+We can use the **two-variable simplex method** or **graphical method** to find the optimal solution.
+
+### Step 2: Try Integer Values
+
+Since we are looking for **integer values** (nonnegative whole numbers), we can try all combinations of $ x $ and $ y $ that satisfy the constraints.
+
+Let’s try some combinations:
+
+#### Try $ x = 0 $:
+- From $ 2x + 3y \leq 21 $: $ 3y \leq 21 \Rightarrow y \leq 7 $
+- From $ 3x + 2y \leq 21 $: $ 2y \leq 21 \Rightarrow y \leq 10.5 \Rightarrow y \leq 10 $
+- So $ y \leq 7 $
+
+Try $ y = 7 $:
+- $ 2x + 3(7) = 2x + 21 \leq 21 \Rightarrow x = 0 $
+
+Profit: $ 13(0) + 23(7) = 161 $
+
+Try $ y =",1,163,512,0,2.0163926380046178
+logic-303-02,scouts_d_3_auto,1,True,True,1,1188266058,2,2,True,"Exhaustive constraint search establishes that Dan = 2 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 4, Ben = 1, Cora = 3, Dan = 2.
+Constraint checks:
+- Ben = 1 (satisfied)
+- Ada = Dan +2 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 2",3,907,217,6,1.0984009550011251
+logic-303-02,direct,1,True,True,2,1188266058,2,2,True,"We are given the following constraints:
+
+- Ben is in position **1**.
+- Ada is **exactly 2 positions after** Dan.
+
+Let’s denote the positions as 1, 2, 3, 4 from left to right.
+
+We are to find **Dan's position**, given that Ada is **exactly 2 positions after** Dan.
+
+Let’s define:
+
+- Let $ D $ be Dan's position.
+- Then Ada's position is $ D + 2 $.
+- Since Ada and Dan are in different positions, $ D + 2 \leq 4 $ (because the positions are 1 to 4).
+
+Now, Ben is in position 1, and all 4 people are in different positions.
+
+So we need to assign positions 1, 2, 3, 4 to Ada, Ben, Cora, Dan, such that:
+
+- Ben is in position 1.
+- Ada is exactly 2 positions after Dan.
+
+Let’s try possible values for Dan’s position:
+
+### Try Dan in position 1:
+- Ada would be in position 3 (1 + 2 = 3).
+- Ben is in 1, Dan in 1 → conflict (both in 1).
+→ Not valid.
+
+### Try Dan in position 2:
+- Ada would be in position 4 (2 + 2 = 4).
+- Ben is in 1, Dan in 2, Ada in 4 → possible.
+→ Valid.
+
+### Try Dan in position 3:
+- Ada would be in position 5 → invalid (no position 5).
+→ Not valid.
+
+### Try Dan in position 4:
+- Ada would be in position 6 → invalid.
+→ Not valid.
+
+### So only valid case is:
+- Dan in position **2**
+- Ada in position **4**
+- Ben in position **1**
+
+Therefore, Dan is in position:
+
+$$
+\boxed{2}
+$$
+
+---
+
+**FINAL: 2**",1,107,408,0,1.657623840001179
+logic-303-04,direct,1,True,True,1,12986135,2,,False,"We are given the following constraints:
+
+1. **Ada is somewhere before Dan.**
+2. **Dan occupies position 5.**
+3. **Dan is exactly 4 positions after Ben.**
+4. **Cora occupies position 3.**
+5. **Eva is exactly 2 positions after Ada.**
+
+Let’s solve this step by step.
+
+---
+
+### Step 1: Fix known positions
+
+From constraint (2):  
+**Dan is in position 5**.
+
+From constraint (3):  
+**Dan is exactly 4 positions after Ben** →  
+This means Ben is in position:  
+$$
+5 - 4 = 1
+$$
+
+So **Ben is in position 1**.
+
+From constraint (4):  
+**Cora is in position 3**.
+
+From constraint (5):  
+**Eva is exactly 2 positions after Ada** →  
+So if Ada is in position $ x $, then Eva is in position $ x + 2 $.
+
+From constraint (1):  
+**Ada is before Dan** (who is in position 5), so Ada is in position 1–4.
+
+---
+
+### Step 2: Try placing Ada
+
+We already know Ben is in position 1, Dan is in position 5, and Cora is in position 3.
+
+So the occupied positions are:
+
+- 1: Ben  
+- 3: Cora  
+- 5: Dan  
+
+Remaining positions: 2, 4.
+
+So Ada and Eva must be in positions 2 and 4 (in some order).
+
+Let’s test both possibilities:
+
+---
+
+#### Case 1: Ada is in position 2  
+Then Eva is in position 4 (since 2 + 2 = 4)
+
+So positions:
+
+- 1: Ben  
+- 2: Ada  
+- 3: Cora  
+- 4: Eva  
+- 5: Dan
+
+Check all constraints:
+
+- Ada is before Dan: ✅  
+- Dan is in 5: ✅  
+- Dan is 4 positions after Ben (Ben is 1, Dan is 5): 5 - 1 = 4 → ✅  
+- Cora is in 3: ✅  
+- Eva is 2 positions after Ada (Ada is 2, Eva is 4): 4 - 2 = 2 → ✅  
+
+All constraints are satisfied.
+
+---
+
+### Final Answer:
+
+$$
+\boxed{2}
+$$",1,134,507,0,2.0577049150015227
+logic-303-04,scouts_d_3_auto,1,False,True,2,12986135,2,,False,"We are given the following constraints:
+
+1. Ada is somewhere before Dan.
+2. Dan occupies position 5.
+3. Dan is exactly 4 positions after Ben.
+4. Cora occupies position 3.
+5. Eva is exactly 2 positions after Ada.
+
+We are to determine **which numbered position Ada occupies",6,1750,1024,411,4.594052684988128
+arithmetic-303-04,direct,1,True,True,1,452988534,-2317,-2317,True,"First, calculate the expression inside the parentheses:
+
+$ 90 + 52 = 142 $
+
+Now substitute back into the original expression:
+
+$ 78 - 17 \times 142 + 19 $
+
+Next, perform the multiplication:
+
+$ 17 \times 142 = 2414 $
+
+Now substitute back:
+
+$ 78 - 2414 + 19 $
+
+Perform the subtraction and addition from left to right:
+
+$ 78 - 2414 = -2336 $
+
+$ -2336 + 19 = -2317 $
+
+Final result:
+
+$ \boxed{-2317} $
+
+FINAL: -2317",1,67,157,0,0.7086577139853034
+arithmetic-303-04,scouts_d_3_auto,1,True,False,2,452988534,-2317,-2317,True,"We are given the expression:
+
+$$
+78 - 17 \times (90 + 52) + 19
+$$
+
+### Step 1: Apply the calculation order (parentheses first)
+
+First, compute the value inside the parentheses:
+
+$$
+90 + 52 = 142
+$$
+
+Now substitute back into the expression:
+
+$$
+78 - 17 \times 142 + 19
+$$
+
+### Step 2: Perform multiplication
+
+$$
+17 \times 142 = 2414
+$$
+
+Now substitute back:
+
+$$
+78 - 2414 + 19
+$$
+
+### Step 3: Perform addition and subtraction from left to right
+
+$$
+78 - 2414 = -2336
+$$
+$$
+-2336 + 19 = -2317
+$$
+
+### Final Answer:
+
+$$
+\boxed{-2317}
+$$
+
+FINAL: -2317",4,919,555,9,2.3642039020196535
+arithmetic-303-04,scouts_d_3_auto,2,False,True,2,452988534,-2317,-2317,True,"We are given the expression:
+
+$$
+78 - 17 \times (90 + 52) + 19
+$$
+
+### Step 1: Apply the calculation order (parentheses first)
+
+First, compute the value inside the parentheses:
+
+$$
+90 + 52 = 142
+$$
+
+Now substitute back into the expression:
+
+$$
+78 - 17 \times 142 + 19
+$$
+
+### Step 2: Perform multiplication
+
+$$
+17 \times 142 = 2414
+$$
+
+Now substitute back:
+
+$$
+78 - 2414 + 19
+$$
+
+### Step 3: Perform addition and subtraction from left to right
+
+$$
+78 - 2414 = -2336
+$$
+$$
+-2336 + 19 = -2317
+$$
+
+### Final Answer:
+
+$$
+\boxed{-2317}
+$$
+
+FINAL: -2317",7,1629,1024,18,4.318871997995302

@@ -1,0 +1,56 @@
+id,question,expected,family,difficulty,metadata,llm_seed,algorithm_order
+logic-101-01,"There are 4 people, Ada, Ben, Cora, Dan, in a line. Each person occupies a different position from 1 to 4, numbered from left to right.
+- Ben is immediately before Cora.
+- Ada is exactly 3 positions after Ben.
+Exactly which numbered position does Ada occupy?",4,logic,standard,"{""clues"": [[""gap"", ""Ben"", ""Cora"", 1], [""gap"", ""Ben"", ""Ada"", 3]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""solutions"": 1, ""target"": ""Ada""}",186786925,native_thinking scouts_d sequential direct beam_search evolutionary self_consistency scouts_d_2 scouts_d_3
+logic-101-02,"There are 4 people, Ada, Ben, Cora, Dan, in a line. Each person occupies a different position from 1 to 4, numbered from left to right.
+- Ada is somewhere before Dan.
+- Cora is immediately before Dan.
+- Ada is somewhere before Ben.
+- Ben is somewhere before Cora.
+Exactly which numbered position does Dan occupy?",4,logic,standard,"{""clues"": [[""before"", ""Ada"", ""Dan"", 0], [""gap"", ""Cora"", ""Dan"", 1], [""before"", ""Ada"", ""Ben"", 0], [""before"", ""Ben"", ""Cora"", 0]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""solutions"": 1, ""target"": ""Dan""}",2007383800,self_consistency native_thinking evolutionary beam_search sequential direct scouts_d_3 scouts_d_2 scouts_d
+logic-101-03,"There are 4 people, Ada, Ben, Cora, Dan, in a line. Each person occupies a different position from 1 to 4, numbered from left to right.
+- Ben is immediately before Dan.
+- Dan is somewhere before Ada.
+- Ada occupies position 4.
+- Ada is exactly 3 positions after Cora.
+Exactly which numbered position does Dan occupy?",3,logic,standard,"{""clues"": [[""gap"", ""Ben"", ""Dan"", 1], [""before"", ""Dan"", ""Ada"", 0], [""position"", ""Ada"", """", 4], [""gap"", ""Cora"", ""Ada"", 3]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""solutions"": 1, ""target"": ""Dan""}",1744592404,evolutionary scouts_d_3 direct beam_search self_consistency scouts_d native_thinking sequential scouts_d_2
+logic-101-04,"There are 4 people, Ada, Ben, Cora, Dan, in a line. Each person occupies a different position from 1 to 4, numbered from left to right.
+- Cora is exactly 2 positions after Ben.
+- Ada is somewhere before Ben.
+Exactly which numbered position does Dan occupy?",3,logic,standard,"{""clues"": [[""gap"", ""Ben"", ""Cora"", 2], [""before"", ""Ada"", ""Ben"", 0]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""solutions"": 1, ""target"": ""Dan""}",1574854900,scouts_d_2 native_thinking beam_search evolutionary scouts_d sequential scouts_d_3 direct self_consistency
+logic-101-05,"There are 4 people, Ada, Ben, Cora, Dan, in a line. Each person occupies a different position from 1 to 4, numbered from left to right.
+- Ada is somewhere before Ben.
+- Dan is immediately before Cora.
+- Ada is somewhere before Dan.
+- Cora is exactly 2 positions after Ada.
+Exactly which numbered position does Dan occupy?",2,logic,standard,"{""clues"": [[""before"", ""Ada"", ""Ben"", 0], [""gap"", ""Dan"", ""Cora"", 1], [""before"", ""Ada"", ""Dan"", 0], [""gap"", ""Ada"", ""Cora"", 2]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""solutions"": 1, ""target"": ""Dan""}",478597058,beam_search self_consistency scouts_d_2 sequential evolutionary scouts_d_3 scouts_d direct native_thinking
+logic-101-06,"There are 5 people, Ada, Ben, Cora, Dan, Eva, in a line. Each person occupies a different position from 1 to 5, numbered from left to right.
+- Eva is somewhere before Dan.
+- Dan is exactly 2 positions after Cora.
+- Dan is somewhere before Ada.
+- Cora is somewhere before Eva.
+- Ben is somewhere before Cora.
+Exactly which numbered position does Ada occupy?",5,logic,hard,"{""clues"": [[""before"", ""Eva"", ""Dan"", 0], [""gap"", ""Cora"", ""Dan"", 2], [""before"", ""Dan"", ""Ada"", 0], [""before"", ""Cora"", ""Eva"", 0], [""before"", ""Ben"", ""Cora"", 0]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""solutions"": 1, ""target"": ""Ada""}",1753688062,native_thinking sequential evolutionary self_consistency scouts_d_2 scouts_d_3 beam_search scouts_d direct
+logic-101-07,"There are 5 people, Ada, Ben, Cora, Dan, Eva, in a line. Each person occupies a different position from 1 to 5, numbered from left to right.
+- Ada is exactly 2 positions after Eva.
+- Eva is somewhere before Ben.
+- Cora is exactly 2 positions after Dan.
+- Ben is exactly 4 positions after Dan.
+Exactly which numbered position does Ben occupy?",5,logic,hard,"{""clues"": [[""gap"", ""Eva"", ""Ada"", 2], [""before"", ""Eva"", ""Ben"", 0], [""gap"", ""Dan"", ""Cora"", 2], [""gap"", ""Dan"", ""Ben"", 4]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""solutions"": 1, ""target"": ""Ben""}",181571379,self_consistency scouts_d scouts_d_2 beam_search sequential scouts_d_3 native_thinking evolutionary direct
+logic-101-08,"There are 5 people, Ada, Ben, Cora, Dan, Eva, in a line. Each person occupies a different position from 1 to 5, numbered from left to right.
+- Ben is somewhere before Cora.
+- Cora is exactly 3 positions after Ben.
+- Ada is somewhere before Ben.
+- Cora is exactly 2 positions after Dan.
+Exactly which numbered position does Ada occupy?",1,logic,hard,"{""clues"": [[""before"", ""Ben"", ""Cora"", 0], [""gap"", ""Ben"", ""Cora"", 3], [""before"", ""Ada"", ""Ben"", 0], [""gap"", ""Dan"", ""Cora"", 2]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""solutions"": 1, ""target"": ""Ada""}",1404660313,scouts_d_2 self_consistency sequential native_thinking beam_search direct scouts_d evolutionary scouts_d_3
+logic-101-09,"There are 5 people, Ada, Ben, Cora, Dan, Eva, in a line. Each person occupies a different position from 1 to 5, numbered from left to right.
+- Eva is exactly 2 positions after Dan.
+- Dan is exactly 2 positions after Ada.
+- Ben is immediately before Eva.
+Exactly which numbered position does Ada occupy?",1,logic,hard,"{""clues"": [[""gap"", ""Dan"", ""Eva"", 2], [""gap"", ""Ada"", ""Dan"", 2], [""gap"", ""Ben"", ""Eva"", 1]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""solutions"": 1, ""target"": ""Ada""}",1271371117,beam_search native_thinking self_consistency sequential scouts_d_2 direct evolutionary scouts_d_3 scouts_d
+logic-101-10,"There are 5 people, Ada, Ben, Cora, Dan, Eva, in a line. Each person occupies a different position from 1 to 5, numbered from left to right.
+- Ada is somewhere before Cora.
+- Dan is somewhere before Ben.
+- Ada is exactly 3 positions after Eva.
+Exactly which numbered position does Dan occupy?",2,logic,hard,"{""clues"": [[""before"", ""Ada"", ""Cora"", 0], [""before"", ""Dan"", ""Ben"", 0], [""gap"", ""Eva"", ""Ada"", 3]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""solutions"": 1, ""target"": ""Dan""}",1676471578,scouts_d_3 native_thinking beam_search evolutionary scouts_d_2 self_consistency sequential direct scouts_d

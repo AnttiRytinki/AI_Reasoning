@@ -1,0 +1,1382 @@
+problem_id,algorithm,generation,generation_complete,final,execution_order,llm_seed,expected,parsed,correct,answer,calls,input_tokens,output_tokens,cached_input_tokens,seconds
+p0001,direct,1,True,True,1,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",1,57,31,0,0.2200100900081452
+p0001,scouts_d,1,True,False,2,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",2,225,80,3,0.4541381130111404
+p0001,scouts_d,2,True,False,2,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",18,3616,1788,228,7.63528762300848
+p0001,scouts_d,3,True,False,2,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",42,8344,3950,974,17.607926832017256
+p0001,scouts_d,4,False,True,2,329194353,137,137,True,"6 * 38 = 228  
+228 - 91 = 137  
+
+FINAL: 137",45,8834,4096,1169,18.31573424200178
+p0001,scouts_d_2,1,True,False,3,329194353,137,137,True,"We are asked to calculate $ 6 \times 38 - 91 $ exactly.
+
+### Step 1: Perform the multiplication
+$$
+6 \times 38 = 228
+$$
+
+### Step 2: Subtract 91 from the result
+$$
+228 - 91 = 137
+$$
+
+### Final Answer:
+$$
+\boxed{137}
+$$
+
+FINAL: 137",3,542,338,6,1.6197763780073728
+p0001,scouts_d_2,2,True,True,3,329194353,137,137,True,"We are asked to calculate $ 6 \times 38 - 91 $ exactly.
+
+### Step 1: Perform the multiplication
+$$
+6 \times 38 = 228
+$$
+
+### Step 2: Subtract 91 from the result
+$$
+228 - 91 = 137
+$$
+
+### Final Answer:
+$$
+\boxed{137}
+$$
+
+FINAL: 137",13,2509,1263,122,5.584873173997039
+p0002,scouts_d,1,True,False,1,937555357,9570,11286,False,Final: 11286,2,207,76,3,0.4616033369966317
+p0002,scouts_d,2,True,False,1,937555357,9570,9570,True,"To calculate $(61 + 49) \times 87$ exactly, we follow these steps:
+
+1. Add 61 and 49:
+   $$
+   61 + 49 = 110
+   $$
+
+2. Multiply the result by 87:
+   $$
+   110 \times 87
+   $$
+
+To compute $110 \times 87$, we can break it down:
+$$
+110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7)
+$$
+$$
+= 8800 + 770 = 9570
+$$
+
+Final: 9570
+
+FINAL: 9570",4,642,325,66,1.4951248980069067
+p0002,scouts_d,3,True,False,1,937555357,9570,9570,True,"To calculate $(61 + 49) \times 87$ exactly, we follow these steps:
+
+1. Add 61 and 49:
+   $$
+   61 + 49 = 110
+   $$
+
+2. Multiply the result by 87:
+   $$
+   110 \times 87
+   $$
+
+To compute $110 \times 87$, we can break it down:
+$$
+110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7)
+$$
+$$
+= 8800 + 770 = 9570
+$$
+
+Final: 9570
+
+FINAL: 9570",20,5550,2353,1926,10.183430114004295
+p0002,scouts_d,4,False,True,1,937555357,9570,9570,True,"To calculate $(61 + 49) \times 87$ exactly, we follow these steps:
+
+1. Add 61 and 49:
+   $$
+   61 + 49 = 110
+   $$
+
+2. Multiply the result by 87:
+   $$
+   110 \times 87
+   $$
+
+To compute $110 \times 87$, we can break it down:
+$$
+110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7)
+$$
+$$
+= 8800 + 770 = 9570
+$$
+
+Final: 9570
+
+FINAL: 9570",35,9977,4096,4050,17.70619140099734
+p0002,direct,1,True,True,2,937555357,9570,11286,False,Final: 11286,1,59,9,0,0.15630619099829346
+p0002,scouts_d_2,1,True,False,3,937555357,9570,9570,True,"We are given the problem:  
+Calculate $(61 + 49) \times 87$ exactly.
+
+### Step 1: Perform the addition  
+First, calculate the sum inside the parentheses:  
+$$
+61 + 49 = 110
+$$
+
+### Step 2: Multiply the result by 87  
+Now, multiply:  
+$$
+110 \times 87
+$$
+
+We can break this multiplication into smaller parts for clarity:  
+$$
+110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7)
+$$
+
+Calculate each part:  
+$$
+110 \times 80 = 8800
+$$
+$$
+110 \times 7 = 770
+$$
+
+Add the two results:  
+$$
+8800 + 770 = 9570
+$$
+
+### Step 3: Final Answer  
+$$
+\boxed{9570}
+$$
+
+FINAL: 9570",3,695,501,6,2.1866501290060114
+p0002,scouts_d_2,2,True,False,3,937555357,9570,9570,True,"We are given the problem:  
+Calculate $(61 + 49) \times 87$ exactly.
+
+### Step 1: Perform the addition  
+First, calculate the sum inside the parentheses:  
+$$
+61 + 49 = 110
+$$
+
+### Step 2: Multiply the result by 87  
+Now, multiply:  
+$$
+110 \times 87
+$$
+
+We can break this multiplication into smaller parts for clarity:  
+$$
+110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7)
+$$
+
+Calculate each part:  
+$$
+110 \times 80 = 8800
+$$
+$$
+110 \times 7 = 770
+$$
+
+Add the two results:  
+$$
+8800 + 770 = 9570
+$$
+
+### Step 3: Final Answer  
+$$
+\boxed{9570}
+$$
+
+FINAL: 9570",15,3579,2162,42,9.151667068013921
+p0002,scouts_d_2,3,True,False,3,937555357,9570,9570,True,"We are given the problem:  
+Calculate $(61 + 49) \times 87$ exactly.
+
+### Step 1: Perform the addition  
+First, calculate the sum inside the parentheses:  
+$$
+61 + 49 = 110
+$$
+
+### Step 2: Multiply the result by 87  
+Now, multiply:  
+$$
+110 \times 87
+$$
+
+We can break this multiplication into smaller parts for clarity:  
+$$
+110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7)
+$$
+
+Calculate each part:  
+$$
+110 \times 80 = 8800
+$$
+$$
+110 \times 7 = 770
+$$
+
+Add the two results:  
+$$
+8800 + 770 = 9570
+$$
+
+### Step 3: Final Answer  
+$$
+\boxed{9570}
+$$
+
+FINAL: 9570",19,4602,2780,54,11.69899852699018
+p0002,scouts_d_2,4,True,True,3,937555357,9570,9570,True,"We are given the problem:  
+Calculate $(61 + 49) \times 87$ exactly.
+
+### Step 1: Perform the addition  
+First, calculate the sum inside the parentheses:  
+$$
+61 + 49 = 110
+$$
+
+### Step 2: Multiply the result by 87  
+Now, multiply:  
+$$
+110 \times 87
+$$
+
+We can break this multiplication into smaller parts for clarity:  
+$$
+110 \times 87 = 110 \times (80 + 7) = (110 \times 80) + (110 \times 7)
+$$
+
+Calculate each part:  
+$$
+110 \times 80 = 8800
+$$
+$$
+110 \times 7 = 770
+$$
+
+Add the two results:  
+$$
+8800 + 770 = 9570
+$$
+
+### Step 3: Final Answer  
+$$
+\boxed{9570}
+$$
+
+FINAL: 9570",19,4602,2780,54,11.699117587995715
+p0003,scouts_d_2,1,True,False,1,710490152,8970,,False,"Problem: Calculate $(60 + 78) \times 65$ exactly.
+
+Reasoning settings:
+- **verification depth: medium**  
+  We will check the calculation step-by-step to ensure accuracy.
+- **calculation method: direct**  
+  We will compute the expression directly.
+- **precision: exact**  
+  We will provide the exact result without rounding or truncation.
+
+Step-by-step calculation:
+1. Add $60 + 78$:  
+   $60 + 78 = 138$
+
+2. Multiply the result by 65:  
+   $138 \times 65$
+
+   Break down the multiplication:
+   $$
+   138 \times 65 = (130 + 8) \times 65 = 130 \times 65 + 8 \times 65
+   $$
+
+   Compute each part:
+   $$
+   130 \times 65 = 8450
+   $$
+   $$
+   8 \times 65 = 520
+   $$
+
+   Add the results:
+   $$
+   8450 + 520",3,728,538,6,2.2900130249909125
+p0003,scouts_d_2,2,True,False,1,710490152,8970,,False,"Problem: Calculate $(60 + 78) \times 65$ exactly.
+
+Reasoning settings:
+- **verification depth: medium**  
+  We will check the calculation step-by-step to ensure accuracy.
+- **calculation method: direct**  
+  We will compute the expression directly.
+- **precision: exact**  
+  We will provide the exact result without rounding or truncation.
+
+Step-by-step calculation:
+1. Add $60 + 78$:  
+   $60 + 78 = 138$
+
+2. Multiply the result by 65:  
+   $138 \times 65$
+
+   Break down the multiplication:
+   $$
+   138 \times 65 = (130 + 8) \times 65 = 130 \times 65 + 8 \times 65
+   $$
+
+   Compute each part:
+   $$
+   130 \times 65 = 8450
+   $$
+   $$
+   8 \times 65 = 520
+   $$
+
+   Add the results:
+   $$
+   8450 + 520",17,4449,2519,48,10.788849653996294
+p0003,scouts_d_2,3,False,True,1,710490152,8970,,False,"Problem: Calculate $(60 + 78) \times 65$ exactly.
+
+Reasoning settings:
+- **verification depth: medium**  
+  We will check the calculation step-by-step to ensure accuracy.
+- **calculation method: direct**  
+  We will compute the expression directly.
+- **precision: exact**  
+  We will provide the exact result without rounding or truncation.
+
+Step-by-step calculation:
+1. Add $60 + 78$:  
+   $60 + 78 = 138$
+
+2. Multiply the result by 65:  
+   $138 \times 65$
+
+   Break down the multiplication:
+   $$
+   138 \times 65 = (130 + 8) \times 65 = 130 \times 65 + 8 \times 65
+   $$
+
+   Compute each part:
+   $$
+   130 \times 65 = 8450
+   $$
+   $$
+   8 \times 65 = 520
+   $$
+
+   Add the results:
+   $$
+   8450 + 520",28,7322,4096,81,17.443899195990525
+p0003,direct,1,True,True,2,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",1,59,172,0,0.7364946059824433
+p0003,scouts_d,1,True,False,3,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",2,370,271,3,1.174834813020425
+p0003,scouts_d,2,True,False,3,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",18,5496,2678,1479,11.394384560000617
+p0003,scouts_d,3,False,True,3,710490152,8970,8970,True,"First, calculate the sum inside the parentheses:
+
+$$
+60 + 78 = 138
+$$
+
+Now multiply by 65:
+
+$$
+138 \times 65
+$$
+
+Break it down:
+
+$$
+138 \times 65 = (140 - 2) \times 65 = 140 \times 65 - 2 \times 65
+$$
+
+$$
+140 \times 65 = 9100
+$$
+$$
+2 \times 65 = 130
+$$
+
+$$
+9100 - 130 = 8970
+$$
+
+Final answer:
+
+$$
+\boxed{8970}
+$$
+
+FINAL: 8970",27,8366,4096,2734,17.353306195000187
+p0004,scouts_d_2,1,True,False,1,1259508728,-4208,,False,"We are given the expression:  
+**67 - 57 * 75**
+
+We need to evaluate this expression exactly using the following reasoning settings:
+
+### Reasoning Settings:
+- **verification depth: medium** – We will check the correctness of the intermediate steps.
+- **calculation order: order of operations (PEMDAS/BODMAS)** – We will follow the standard order of operations.
+- **precision: none** – We will provide the exact integer result.
+
+---
+
+### Step-by-Step Solution:
+
+1. **Evaluate the multiplication first** (PEMDAS/BODMAS):  
+   $ 57 \times 75 $
+
+   Perform the multiplication:
+   $$
+   57 \times 75 = 4275
+   $$
+
+2. **Subtract the result from 67**:  
+   $$
+   67 - 4275 = -4208
+   $$
+
+3. **Verify the result** (verification depth: medium):  
+   - Check the multiplication: $ 57 \times 75 = 4275 $ ✅  
+   - Check the subtraction: $ 67 - 4275 = -420",3,737,559,6,2.378069718979532
+p0004,scouts_d_2,2,True,False,1,1259508728,-4208,,False,"We are given the expression:  
+**67 - 57 * 75**
+
+We need to evaluate this expression exactly using the following reasoning settings:
+
+### Reasoning Settings:
+- **verification depth: medium** – We will check the correctness of the intermediate steps.
+- **calculation order: order of operations (PEMDAS/BODMAS)** – We will follow the standard order of operations.
+- **precision: none** – We will provide the exact integer result.
+
+---
+
+### Step-by-Step Solution:
+
+1. **Evaluate the multiplication first** (PEMDAS/BODMAS):  
+   $ 57 \times 75 $
+
+   Perform the multiplication:
+   $$
+   57 \times 75 = 4275
+   $$
+
+2. **Subtract the result from 67**:  
+   $$
+   67 - 4275 = -4208
+   $$
+
+3. **Verify the result** (verification depth: medium):  
+   - Check the multiplication: $ 57 \times 75 = 4275 $ ✅  
+   - Check the subtraction: $ 67 - 4275 = -420",17,4247,2360,48,9.985970759997144
+p0004,scouts_d_2,3,True,False,1,1259508728,-4208,,False,"We are given the expression:  
+**67 - 57 * 75**
+
+We need to evaluate this expression exactly using the following reasoning settings:
+
+### Reasoning Settings:
+- **verification depth: medium** – We will check the correctness of the intermediate steps.
+- **calculation order: order of operations (PEMDAS/BODMAS)** – We will follow the standard order of operations.
+- **precision: none** – We will provide the exact integer result.
+
+---
+
+### Step-by-Step Solution:
+
+1. **Evaluate the multiplication first** (PEMDAS/BODMAS):  
+   $ 57 \times 75 $
+
+   Perform the multiplication:
+   $$
+   57 \times 75 = 4275
+   $$
+
+2. **Subtract the result from 67**:  
+   $$
+   67 - 4275 = -4208
+   $$
+
+3. **Verify the result** (verification depth: medium):  
+   - Check the multiplication: $ 57 \times 75 = 4275 $ ✅  
+   - Check the subtraction: $ 67 - 4275 = -420",29,7330,4067,347,17.184971164999297
+p0004,scouts_d_2,4,False,True,1,1259508728,-4208,,False,"We are given the expression:  
+**67 - 57 * 75**
+
+We need to evaluate this expression exactly using the following reasoning settings:
+
+### Reasoning Settings:
+- **verification depth: medium** – We will check the correctness of the intermediate steps.
+- **calculation order: order of operations (PEMDAS/BODMAS)** – We will follow the standard order of operations.
+- **precision: none** – We will provide the exact integer result.
+
+---
+
+### Step-by-Step Solution:
+
+1. **Evaluate the multiplication first** (PEMDAS/BODMAS):  
+   $ 57 \times 75 $
+
+   Perform the multiplication:
+   $$
+   57 \times 75 = 4275
+   $$
+
+2. **Subtract the result from 67**:  
+   $$
+   67 - 4275 = -4208
+   $$
+
+3. **Verify the result** (verification depth: medium):  
+   - Check the multiplication: $ 57 \times 75 = 4275 $ ✅  
+   - Check the subtraction: $ 67 - 4275 = -420",30,7490,4096,350,17.352471248974325
+p0004,scouts_d,1,True,False,2,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,2,226,118,3,0.606576154998038
+p0004,scouts_d,2,True,False,2,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,18,3227,1431,485,6.3599080690182745
+p0004,scouts_d,3,True,False,2,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,42,7831,3573,1449,15.555227464996278
+p0004,scouts_d,4,False,True,2,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,48,8950,4096,1752,17.78057624300709
+p0004,direct,1,True,True,3,1259508728,-4208,,False,Final: 67 - 57 * 75 = 67 - 4275 = -4208,1,58,30,0,0.2363873840076849
+p0005,direct,1,True,True,1,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",1,59,43,0,0.2835133770131506
+p0005,scouts_d,1,True,False,2,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",2,241,106,3,0.56001072700019
+p0005,scouts_d,2,True,False,2,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",18,3326,1307,626,5.829149940982461
+p0005,scouts_d,3,True,False,2,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",42,8034,3256,1845,14.255467281996971
+p0005,scouts_d,4,False,True,2,806431949,882,882,True,"First, calculate the difference:  
+81 - 72 = 9
+
+Now multiply by 98:  
+9 * 98 = 882
+
+FINAL: 882",48,9149,3683,2166,16.090643745003035
+p0005,scouts_d_2,1,True,False,3,806431949,882,882,True,"We are given the expression:  
+$$
+(81 - 72) \times 98
+$$
+
+### Step 1: Perform the subtraction  
+$$
+81 - 72 = 9
+$$
+
+### Step 2: Multiply the result by 98  
+$$
+9 \times 98
+$$
+
+### Step 3: Perform the multiplication  
+$$
+9 \times 98 = 882
+$$
+
+### Final Answer:  
+$$
+\boxed{882}
+$$
+
+FINAL: 882",3,582,370,6,1.6113412190170493
+p0005,scouts_d_2,2,True,False,3,806431949,882,882,True,"We are given the expression:  
+$$
+(81 - 72) \times 98
+$$
+
+### Step 1: Perform the subtraction  
+$$
+81 - 72 = 9
+$$
+
+### Step 2: Multiply the result by 98  
+$$
+9 \times 98
+$$
+
+### Step 3: Perform the multiplication  
+$$
+9 \times 98 = 882
+$$
+
+### Final Answer:  
+$$
+\boxed{882}
+$$
+
+FINAL: 882",21,4612,2359,502,10.008090652001556
+p0005,scouts_d_2,3,True,False,3,806431949,882,882,True,"We are given the expression:  
+$$
+(81 - 72) \times 98
+$$
+
+### Step 1: Perform the subtraction  
+$$
+81 - 72 = 9
+$$
+
+### Step 2: Multiply the result by 98  
+$$
+9 \times 98
+$$
+
+### Step 3: Perform the multiplication  
+$$
+9 \times 98 = 882
+$$
+
+### Final Answer:  
+$$
+\boxed{882}
+$$
+
+FINAL: 882",35,7595,3756,822,15.961000656010583
+p0005,scouts_d_2,4,False,True,3,806431949,882,882,True,"We are given the expression:  
+$$
+(81 - 72) \times 98
+$$
+
+### Step 1: Perform the subtraction  
+$$
+81 - 72 = 9
+$$
+
+### Step 2: Multiply the result by 98  
+$$
+9 \times 98
+$$
+
+### Step 3: Perform the multiplication  
+$$
+9 \times 98 = 882
+$$
+
+### Final Answer:  
+$$
+\boxed{882}
+$$
+
+FINAL: 882",38,8172,4096,918,17.38926039499347
+p0006,scouts_d_2,1,True,False,1,755862680,684,684,True,"We are given the problem:  
+**Calculate (52 + 24) * 9 exactly.**
+
+### Step 1: Evaluate the expression inside the parentheses  
+$$
+52 + 24 = 76
+$$
+
+### Step 2: Multiply the result by 9  
+$$
+76 \times 9
+$$
+
+### Step 3: Perform the multiplication  
+$$
+76 \times 9 = 684
+$$
+
+### Verification:
+- **Verification depth:** Medium  
+  - We checked the addition and multiplication steps carefully.
+  - The intermediate step (52 + 24 = 76) is correct.
+  - The multiplication (76 × 9) is correct.
+- **Calculation method:** Direct  
+  - We directly computed the result without using approximation or rounding.
+- **Precision level:** Exact  
+  - The result is an exact integer (684).
+
+### Final Answer:
+FINAL: 684",3,676,463,6,2.0091363079845905
+p0006,scouts_d_2,2,True,False,1,755862680,684,684,True,"We are given the problem:  
+**Calculate (52 + 24) * 9 exactly.**
+
+### Step 1: Evaluate the expression inside the parentheses  
+$$
+52 + 24 = 76
+$$
+
+### Step 2: Multiply the result by 9  
+$$
+76 \times 9
+$$
+
+### Step 3: Perform the multiplication  
+$$
+76 \times 9 = 684
+$$
+
+### Verification:
+- **Verification depth:** Medium  
+  - We checked the addition and multiplication steps carefully.
+  - The intermediate step (52 + 24 = 76) is correct.
+  - The multiplication (76 × 9) is correct.
+- **Calculation method:** Direct  
+  - We directly computed the result without using approximation or rounding.
+- **Precision level:** Exact  
+  - The result is an exact integer (684).
+
+### Final Answer:
+FINAL: 684",19,4316,2264,132,9.631715800001984
+p0006,scouts_d_2,3,True,False,1,755862680,684,684,True,"We are given the problem:  
+**Calculate (52 + 24) * 9 exactly.**
+
+### Step 1: Evaluate the expression inside the parentheses  
+$$
+52 + 24 = 76
+$$
+
+### Step 2: Multiply the result by 9  
+$$
+76 \times 9
+$$
+
+### Step 3: Perform the multiplication  
+$$
+76 \times 9 = 684
+$$
+
+### Verification:
+- **Verification depth:** Medium  
+  - We checked the addition and multiplication steps carefully.
+  - The intermediate step (52 + 24 = 76) is correct.
+  - The multiplication (76 × 9) is correct.
+- **Calculation method:** Direct  
+  - We directly computed the result without using approximation or rounding.
+- **Precision level:** Exact  
+  - The result is an exact integer (684).
+
+### Final Answer:
+FINAL: 684",33,7720,4011,642,17.14535169498413
+p0006,scouts_d_2,4,False,True,1,755862680,684,684,True,"We are given the problem:  
+**Calculate (52 + 24) * 9 exactly.**
+
+### Step 1: Evaluate the expression inside the parentheses  
+$$
+52 + 24 = 76
+$$
+
+### Step 2: Multiply the result by 9  
+$$
+76 \times 9
+$$
+
+### Step 3: Perform the multiplication  
+$$
+76 \times 9 = 684
+$$
+
+### Verification:
+- **Verification depth:** Medium  
+  - We checked the addition and multiplication steps carefully.
+  - The intermediate step (52 + 24 = 76) is correct.
+  - The multiplication (76 × 9) is correct.
+- **Calculation method:** Direct  
+  - We directly computed the result without using approximation or rounding.
+- **Precision level:** Exact  
+  - The result is an exact integer (684).
+
+### Final Answer:
+FINAL: 684",34,7871,4096,645,17.5253153659869
+p0006,scouts_d,1,True,False,2,755862680,684,696,False,Final: 696,2,203,60,3,0.39435816698824055
+p0006,scouts_d,2,True,False,2,755862680,684,684,True,"Direction: Continue the current approach and independently recompute its result.
+
+Proposed solution:  
+First, compute the sum inside the parentheses:  
+$ 52 + 24 = 76 $
+
+Now multiply by 9:  
+$ 76 \times 9 $
+
+Break it down:  
+$ 70 \times 9 + 6 \times 9 = 630 + 54 = 684 $
+
+Final:  
+FINAL: 684",4,552,185,65,0.9544062439817935
+p0006,scouts_d,3,True,False,2,755862680,684,684,True,"Direction: Continue the current approach and independently recompute its result.
+
+Proposed solution:  
+First, compute the sum inside the parentheses:  
+$ 52 + 24 = 76 $
+
+Now multiply by 9:  
+$ 76 \times 9 $
+
+Break it down:  
+$ 70 \times 9 + 6 \times 9 = 630 + 54 = 684 $
+
+Final:  
+FINAL: 684",20,4119,1423,1417,6.365079777984647
+p0006,scouts_d,4,True,False,2,755862680,684,684,True,"Direction: Continue the current approach and independently recompute its result.
+
+Proposed solution:  
+First, compute the sum inside the parentheses:  
+$ 52 + 24 = 76 $
+
+Now multiply by 9:  
+$ 76 \times 9 $
+
+Break it down:  
+$ 70 \times 9 + 6 \times 9 = 630 + 54 = 684 $
+
+Final:  
+FINAL: 684",44,9376,3294,3704,14.549461727001471
+p0006,scouts_d,5,True,False,2,755862680,684,684,True,"Direction: Continue the current approach and independently recompute its result.
+
+Proposed solution:  
+First, compute the sum inside the parentheses:  
+$ 52 + 24 = 76 $
+
+Now multiply by 9:  
+$ 76 \times 9 $
+
+Break it down:  
+$ 70 \times 9 + 6 \times 9 = 630 + 54 = 684 $
+
+Final:  
+FINAL: 684",46,9737,3459,3884,15.21350587697816
+p0006,scouts_d,6,False,True,2,755862680,684,684,True,"Direction: Continue the current approach and independently recompute its result.
+
+Proposed solution:  
+First, compute the sum inside the parentheses:  
+$ 52 + 24 = 76 $
+
+Now multiply by 9:  
+$ 76 \times 9 $
+
+Break it down:  
+$ 70 \times 9 + 6 \times 9 = 630 + 54 = 684 $
+
+Final:  
+FINAL: 684",48,10193,3619,3946,15.924272687989287
+p0006,direct,1,True,True,3,755862680,684,696,False,Final: 696,1,58,7,0,0.14798868400976062
+p0007,scouts_d,1,True,False,1,120144152,1407,1674,False,Final: 1674,2,206,64,3,0.4038100129982922
+p0007,scouts_d,2,True,False,1,120144152,1407,1407,True,"To calculate $(17 + 50) \times 21$ exactly:
+
+1. First, compute the sum inside the parentheses:
+   $$
+   17 + 50 = 67
+   $$
+
+2. Then multiply the result by 21:
+   $$
+   67 \times 21
+   $$
+
+3. Perform the multiplication:
+   $$
+   67 \times 21 = (60 \times 21) + (7 \times 21) = 1260 + 147 = 1407
+   $$
+
+Final: 1407
+
+FINAL: 1407",4,605,273,66,1.2785937180160545
+p0007,scouts_d,3,True,False,1,120144152,1407,1407,True,"To calculate $(17 + 50) \times 21$ exactly:
+
+1. First, compute the sum inside the parentheses:
+   $$
+   17 + 50 = 67
+   $$
+
+2. Then multiply the result by 21:
+   $$
+   67 \times 21
+   $$
+
+3. Perform the multiplication:
+   $$
+   67 \times 21 = (60 \times 21) + (7 \times 21) = 1260 + 147 = 1407
+   $$
+
+Final: 1407
+
+FINAL: 1407",20,5217,2261,1381,10.372429191018455
+p0007,scouts_d,4,False,True,1,120144152,1407,1407,True,"To calculate $(17 + 50) \times 21$ exactly:
+
+1. First, compute the sum inside the parentheses:
+   $$
+   17 + 50 = 67
+   $$
+
+2. Then multiply the result by 21:
+   $$
+   67 \times 21
+   $$
+
+3. Perform the multiplication:
+   $$
+   67 \times 21 = (60 \times 21) + (7 \times 21) = 1260 + 147 = 1407
+   $$
+
+Final: 1407
+
+FINAL: 1407",36,9773,4096,2877,18.499016923015006
+p0007,scouts_d_2,1,True,False,2,120144152,1407,1407,True,"Given the problem:  
+**Calculate (17 + 50) * 21 exactly.**
+
+### Step 1: Perform the addition  
+$$
+17 + 50 = 67
+$$
+
+### Step 2: Multiply the result by 21  
+$$
+67 \times 21
+$$
+
+### Step 3: Perform the multiplication  
+$$
+67 \times 21 = 1407
+$$
+
+### Check for correctness:
+- The calculation is straightforward and uses the **direct** method.
+- The result is **exact** and matches the expected precision.
+
+### Final Answer:
+FINAL: 1407",3,606,375,6,1.7717420020198915
+p0007,scouts_d_2,2,True,False,2,120144152,1407,1407,True,"Given the problem:  
+**Calculate (17 + 50) * 21 exactly.**
+
+### Step 1: Perform the addition  
+$$
+17 + 50 = 67
+$$
+
+### Step 2: Multiply the result by 21  
+$$
+67 \times 21
+$$
+
+### Step 3: Perform the multiplication  
+$$
+67 \times 21 = 1407
+$$
+
+### Check for correctness:
+- The calculation is straightforward and uses the **direct** method.
+- The result is **exact** and matches the expected precision.
+
+### Final Answer:
+FINAL: 1407",19,4357,2359,307,10.48490537001635
+p0007,scouts_d_2,3,True,False,2,120144152,1407,1407,True,"Given the problem:  
+**Calculate (17 + 50) * 21 exactly.**
+
+### Step 1: Perform the addition  
+$$
+17 + 50 = 67
+$$
+
+### Step 2: Multiply the result by 21  
+$$
+67 \times 21
+$$
+
+### Step 3: Perform the multiplication  
+$$
+67 \times 21 = 1407
+$$
+
+### Check for correctness:
+- The calculation is straightforward and uses the **direct** method.
+- The result is **exact** and matches the expected precision.
+
+### Final Answer:
+FINAL: 1407",33,7490,3920,624,17.72638493499835
+p0007,scouts_d_2,4,False,True,2,120144152,1407,1407,True,"Given the problem:  
+**Calculate (17 + 50) * 21 exactly.**
+
+### Step 1: Perform the addition  
+$$
+17 + 50 = 67
+$$
+
+### Step 2: Multiply the result by 21  
+$$
+67 \times 21
+$$
+
+### Step 3: Perform the multiplication  
+$$
+67 \times 21 = 1407
+$$
+
+### Check for correctness:
+- The calculation is straightforward and uses the **direct** method.
+- The result is **exact** and matches the expected precision.
+
+### Final Answer:
+FINAL: 1407",34,7634,4096,627,18.52562833900447
+p0007,direct,1,True,True,3,120144152,1407,1674,False,Final: 1674,1,59,8,0,0.16188308101845905
+p0008,scouts_d_2,1,True,False,1,807632717,1409,1409,True,"**Problem:** Calculate $ 22 \times 67 - 65 $ exactly.
+
+**Reasoning Settings:**
+- **Verification depth: medium** – The solver will check the calculation step-by-step.
+- **Calculation strategy: direct** – The solver will perform the multiplication and subtraction directly.
+- **Exact answer requirement: enforced** – The solver will ensure the result is an exact integer.
+
+---
+
+**Step-by-step Calculation:**
+
+1. **Multiply 22 by 67:**
+   $$
+   22 \times 67 = 1474
+   $$
+
+2. **Subtract 65 from the result:**
+   $$
+   1474 - 65 = 1409
+   $$
+
+**Verification:**
+- The multiplication was performed correctly.
+- The subtraction was performed correctly.
+- The result is an exact integer.
+
+**Final Answer:**
+
+FINAL: 1409",3,667,457,6,2.0487113839772064
+p0008,scouts_d_2,2,True,False,1,807632717,1409,1409,True,"**Problem:** Calculate $ 22 \times 67 - 65 $ exactly.
+
+**Reasoning Settings:**
+- **Verification depth: medium** – The solver will check the calculation step-by-step.
+- **Calculation strategy: direct** – The solver will perform the multiplication and subtraction directly.
+- **Exact answer requirement: enforced** – The solver will ensure the result is an exact integer.
+
+---
+
+**Step-by-step Calculation:**
+
+1. **Multiply 22 by 67:**
+   $$
+   22 \times 67 = 1474
+   $$
+
+2. **Subtract 65 from the result:**
+   $$
+   1474 - 65 = 1409
+   $$
+
+**Verification:**
+- The multiplication was performed correctly.
+- The subtraction was performed correctly.
+- The result is an exact integer.
+
+**Final Answer:**
+
+FINAL: 1409",17,4174,2432,258,10.079581317986595
+p0008,scouts_d_2,3,False,True,1,807632717,1409,1409,True,"**Problem:** Calculate $ 22 \times 67 - 65 $ exactly.
+
+**Reasoning Settings:**
+- **Verification depth: medium** – The solver will check the calculation step-by-step.
+- **Calculation strategy: direct** – The solver will perform the multiplication and subtraction directly.
+- **Exact answer requirement: enforced** – The solver will ensure the result is an exact integer.
+
+---
+
+**Step-by-step Calculation:**
+
+1. **Multiply 22 by 67:**
+   $$
+   22 \times 67 = 1474
+   $$
+
+2. **Subtract 65 from the result:**
+   $$
+   1474 - 65 = 1409
+   $$
+
+**Verification:**
+- The multiplication was performed correctly.
+- The subtraction was performed correctly.
+- The result is an exact integer.
+
+**Final Answer:**
+
+FINAL: 1409",28,6877,4096,291,16.826359144004527
+p0008,direct,1,True,True,2,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",1,58,36,0,0.24531697999918833
+p0008,scouts_d,1,True,False,3,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",2,232,102,3,0.5301133060129359
+p0008,scouts_d,2,True,False,3,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",18,3898,2069,118,8.688459992990829
+p0008,scouts_d,3,False,True,3,807632717,1409,1409,True,"22 * 67 = 1474  
+1474 - 65 = 1409  
+
+FINAL: 1409",36,7906,4096,706,17.12060308700893
+p0009,scouts_d_2,1,True,False,1,1160070190,-5097,-5097,True,"Problem: Calculate 51 - 78 * 66 exactly.
+
+Reasoning settings applied:
+- **calculation order**: order of operations (PEMDAS/BODMAS)
+- **verification depth**: basic
+
+Step-by-step solution:
+
+1. Follow the order of operations (PEMDAS/BODMAS):  
+   First, calculate the multiplication:  
+   $ 78 \times 66 $
+
+   $ 78 \times 66 = 5148 $
+
+2. Substitute back into the original expression:  
+   $ 51 - 5148 $
+
+3. Perform the subtraction:  
+   $ 51 - 5148 = -5097 $
+
+Final: -5097
+
+FINAL: -5097",3,650,445,6,1.973525476991199
+p0009,scouts_d_2,2,True,False,1,1160070190,-5097,-5097,True,"Problem: Calculate 51 - 78 * 66 exactly.
+
+Reasoning settings applied:
+- **calculation order**: order of operations (PEMDAS/BODMAS)
+- **verification depth**: basic
+
+Step-by-step solution:
+
+1. Follow the order of operations (PEMDAS/BODMAS):  
+   First, calculate the multiplication:  
+   $ 78 \times 66 $
+
+   $ 78 \times 66 = 5148 $
+
+2. Substitute back into the original expression:  
+   $ 51 - 5148 $
+
+3. Perform the subtraction:  
+   $ 51 - 5148 = -5097 $
+
+Final: -5097
+
+FINAL: -5097",15,3770,2199,206,9.219686977012316
+p0009,scouts_d_2,3,True,True,1,1160070190,-5097,-5097,True,"Problem: Calculate 51 - 78 * 66 exactly.
+
+Reasoning settings applied:
+- **calculation order**: order of operations (PEMDAS/BODMAS)
+- **verification depth**: basic
+
+Step-by-step solution:
+
+1. Follow the order of operations (PEMDAS/BODMAS):  
+   First, calculate the multiplication:  
+   $ 78 \times 66 $
+
+   $ 78 \times 66 = 5148 $
+
+2. Substitute back into the original expression:  
+   $ 51 - 5148 $
+
+3. Perform the subtraction:  
+   $ 51 - 5148 = -5097 $
+
+Final: -5097
+
+FINAL: -5097",25,6255,3538,318,14.790829697012668
+p0009,scouts_d,1,True,False,2,1160070190,-5097,-3888,False,FINAL: -3888,2,204,85,3,0.48190248300670646
+p0009,scouts_d,2,True,False,2,1160070190,-5097,-3888,False,FINAL: -3888,18,3344,1793,194,7.467692072008504
+p0009,scouts_d,3,False,True,2,1160070190,-5097,-3888,False,FINAL: -3888,39,7810,4096,538,16.91651149999234
+p0009,direct,1,True,True,3,1160070190,-5097,-3888,False,FINAL: -3888,1,58,8,0,0.14081005900516175
+p0010,scouts_d,1,True,False,1,558735920,5000,5000,True,Final: 5000,2,206,72,3,0.4299117299960926
+p0010,scouts_d,2,True,False,1,558735920,5000,5000,True,Final: 5000,18,3080,1410,189,6.20788870198885
+p0010,scouts_d,3,True,False,1,558735920,5000,5000,True,Final: 5000,42,7490,3501,1174,15.17392226899392
+p0010,scouts_d,4,False,True,1,558735920,5000,5000,True,Final: 5000,48,8523,3925,1511,16.99319343600655
+p0010,scouts_d_2,1,True,False,2,558735920,5000,5000,True,"We are given the expression:  
+$(75 + 25) \times 50$
+
+Step 1: Perform the addition inside the parentheses:  
+$75 + 25 = 100$
+
+Step 2: Multiply the result by 50:  
+$100 \times 50 = 5000$
+
+Evidence of correctness:  
+- The addition is straightforward and correct.  
+- The multiplication is also straightforward and correct.  
+- The final result is a valid integer.
+
+Final: 5000",3,567,343,6,1.553876109974226
+p0010,scouts_d_2,2,True,False,2,558735920,5000,5000,True,"We are given the expression:  
+$(75 + 25) \times 50$
+
+Step 1: Perform the addition inside the parentheses:  
+$75 + 25 = 100$
+
+Step 2: Multiply the result by 50:  
+$100 \times 50 = 5000$
+
+Evidence of correctness:  
+- The addition is straightforward and correct.  
+- The multiplication is also straightforward and correct.  
+- The final result is a valid integer.
+
+Final: 5000",15,3049,1549,283,6.686642922984902
+p0010,scouts_d_2,3,True,False,2,558735920,5000,5000,True,"We are given the expression:  
+$(75 + 25) \times 50$
+
+Step 1: Perform the addition inside the parentheses:  
+$75 + 25 = 100$
+
+Step 2: Multiply the result by 50:  
+$100 \times 50 = 5000$
+
+Evidence of correctness:  
+- The addition is straightforward and correct.  
+- The multiplication is also straightforward and correct.  
+- The final result is a valid integer.
+
+Final: 5000",19,4038,2099,378,8.985524696996436
+p0010,scouts_d_2,4,True,True,2,558735920,5000,5000,True,"We are given the expression:  
+$(75 + 25) \times 50$
+
+Step 1: Perform the addition inside the parentheses:  
+$75 + 25 = 100$
+
+Step 2: Multiply the result by 50:  
+$100 \times 50 = 5000$
+
+Evidence of correctness:  
+- The addition is straightforward and correct.  
+- The multiplication is also straightforward and correct.  
+- The final result is a valid integer.
+
+Final: 5000",19,4038,2099,378,8.985636357974727
+p0010,direct,1,True,True,3,558735920,5000,5000,True,Final: 5000,1,59,8,0,0.15240341701428406

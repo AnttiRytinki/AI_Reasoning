@@ -1,0 +1,92 @@
+problem_id,algorithm,generation,generation_complete,final,execution_order,llm_seed,expected,parsed,correct,answer,calls,input_tokens,output_tokens,cached_input_tokens,seconds
+logic-999-01,scouts_d_3_logic,1,True,False,1,484805173,3,3,True,"We are given the following facts:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+We are to determine **which numbered position does Ben occupy?**
+
+---
+
+### Step-by-step reasoning:
+
+- From fact (4): **Cora is in position 2.**
+- From fact (3): **Cora is immediately before Ben**, so **Ben must be in position 3**.
+- From fact (5): **Cora is before Dan**, so **Dan must be in position 4** (since Cora is in 2, and Dan must be after Cora).
+
+So far, we have:
+
+| Position | Person |
+|----------|--------|
+| 1        | Ada    |
+| 2        | Cora   |
+| 3        | Ben    |
+| 4        | Dan    |
+
+All positions are filled, and all conditions are satisfied.
+
+---
+
+### Final Answer:
+
+FINAL: **3**",7,2143,958,626,4.486854546004906
+logic-999-01,scouts_d_3_logic,2,False,True,1,484805173,3,3,True,"We are given the following facts:
+
+1. There are 4 people: Ada, Ben, Cora, Dan.
+2. Each person occupies a different position from 1 to 4.
+3. Cora is immediately before Ben.
+4. Cora occupies position 2.
+5. Cora is somewhere before Dan.
+
+We are to determine **which numbered position does Ben occupy?**
+
+---
+
+### Step-by-step reasoning:
+
+- From fact (4): **Cora is in position 2.**
+- From fact (3): **Cora is immediately before Ben**, so **Ben must be in position 3**.
+- From fact (5): **Cora is before Dan**, so **Dan must be in position 4** (since Cora is in 2, and Dan must be after Cora).
+
+So far, we have:
+
+| Position | Person |
+|----------|--------|
+| 1        | Ada    |
+| 2        | Cora   |
+| 3        | Ben    |
+| 4        | Dan    |
+
+All positions are filled, and all conditions are satisfied.
+
+---
+
+### Final Answer:
+
+FINAL: **3**",8,2324,1024,734,4.806437160004862
+logic-999-02,scouts_d_3_logic,1,True,True,1,935306931,3,3,True,"Exhaustive constraint search establishes that Ben = 3 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 2, Ben = 3, Cora = 4, Dan = 1.
+Constraint checks:
+- Ada < Cora (satisfied)
+- Ada < Ben (satisfied)
+- Dan < Ada (satisfied)
+- Ben < Cora (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 3",2,665,246,3,1.2565876150038093
+logic-999-03,scouts_d_3_logic,1,True,True,1,1398470514,2,2,True,"Exhaustive constraint search establishes that Ada = 2 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 2, Ben = 5, Cora = 3, Dan = 1, Eva = 4.
+Constraint checks:
+- Ada < Cora +1 (satisfied)
+- Ben = Ada +3 (satisfied)
+- Dan < Eva +1 (satisfied)
+- Dan < Ada +1 (satisfied)
+- Ada = 2 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 5] (satisfied)
+
+FINAL: 2",2,696,321,3,1.4910970130003989

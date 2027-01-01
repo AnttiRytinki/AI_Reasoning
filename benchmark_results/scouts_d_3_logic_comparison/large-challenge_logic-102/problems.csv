@@ -1,0 +1,58 @@
+id,question,expected,family,difficulty,metadata,llm_seed,algorithm_order
+logic-102-01,"There are 4 people, Ada, Ben, Cora, Dan, in a line. Each person occupies a different position from 1 to 4, numbered from left to right.
+- Dan occupies position 3.
+- Cora is somewhere before Ada.
+- Cora is immediately before Dan.
+Exactly which numbered position does Ben occupy?",1,logic,standard,"{""clues"": [[""position"", ""Dan"", """", 3], [""before"", ""Cora"", ""Ada"", 0], [""gap"", ""Cora"", ""Dan"", 1]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""solutions"": 1, ""target"": ""Ben""}",1551104199,scouts_d_3_logic
+logic-102-02,"There are 4 people, Ada, Ben, Cora, Dan, in a line. Each person occupies a different position from 1 to 4, numbered from left to right.
+- Cora is exactly 2 positions after Ada.
+- Cora occupies position 3.
+- Cora is somewhere before Ben.
+Exactly which numbered position does Ben occupy?",4,logic,standard,"{""clues"": [[""gap"", ""Ada"", ""Cora"", 2], [""position"", ""Cora"", """", 3], [""before"", ""Cora"", ""Ben"", 0]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""solutions"": 1, ""target"": ""Ben""}",1167126824,scouts_d_3_logic
+logic-102-03,"There are 4 people, Ada, Ben, Cora, Dan, in a line. Each person occupies a different position from 1 to 4, numbered from left to right.
+- Ben is somewhere before Cora.
+- Cora occupies position 2.
+- Dan is immediately before Ada.
+Exactly which numbered position does Dan occupy?",3,logic,standard,"{""clues"": [[""before"", ""Ben"", ""Cora"", 0], [""position"", ""Cora"", """", 2], [""gap"", ""Dan"", ""Ada"", 1]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""solutions"": 1, ""target"": ""Dan""}",653535550,scouts_d_3_logic
+logic-102-04,"There are 4 people, Ada, Ben, Cora, Dan, in a line. Each person occupies a different position from 1 to 4, numbered from left to right.
+- Ada is exactly 3 positions after Cora.
+- Cora is immediately before Dan.
+Exactly which numbered position does Ben occupy?",3,logic,standard,"{""clues"": [[""gap"", ""Cora"", ""Ada"", 3], [""gap"", ""Cora"", ""Dan"", 1]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""solutions"": 1, ""target"": ""Ben""}",1138803606,scouts_d_3_logic
+logic-102-05,"There are 4 people, Ada, Ben, Cora, Dan, in a line. Each person occupies a different position from 1 to 4, numbered from left to right.
+- Dan is somewhere before Ada.
+- Cora is exactly 2 positions after Ada.
+Exactly which numbered position does Dan occupy?",1,logic,standard,"{""clues"": [[""before"", ""Dan"", ""Ada"", 0], [""gap"", ""Ada"", ""Cora"", 2]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""solutions"": 1, ""target"": ""Dan""}",1342484485,scouts_d_3_logic
+logic-102-06,"There are 5 people, Ada, Ben, Cora, Dan, Eva, in a line. Each person occupies a different position from 1 to 5, numbered from left to right.
+- Eva is somewhere before Dan.
+- Cora occupies position 3.
+- Eva occupies position 2.
+- Dan occupies position 4.
+- Dan is somewhere before Ada.
+Exactly which numbered position does Ada occupy?",5,logic,hard,"{""clues"": [[""before"", ""Eva"", ""Dan"", 0], [""position"", ""Cora"", """", 3], [""position"", ""Eva"", """", 2], [""position"", ""Dan"", """", 4], [""before"", ""Dan"", ""Ada"", 0]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""solutions"": 1, ""target"": ""Ada""}",2122098722,scouts_d_3_logic
+logic-102-07,"There are 5 people, Ada, Ben, Cora, Dan, Eva, in a line. Each person occupies a different position from 1 to 5, numbered from left to right.
+- Eva is exactly 2 positions after Cora.
+- Ada occupies position 4.
+- Dan is somewhere before Ada.
+- Dan is somewhere before Cora.
+- Eva is exactly 4 positions after Ben.
+Exactly which numbered position does Cora occupy?",3,logic,hard,"{""clues"": [[""gap"", ""Cora"", ""Eva"", 2], [""position"", ""Ada"", """", 4], [""before"", ""Dan"", ""Ada"", 0], [""before"", ""Dan"", ""Cora"", 0], [""gap"", ""Ben"", ""Eva"", 4]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""solutions"": 1, ""target"": ""Cora""}",1440196651,scouts_d_3_logic
+logic-102-08,"There are 5 people, Ada, Ben, Cora, Dan, Eva, in a line. Each person occupies a different position from 1 to 5, numbered from left to right.
+- Dan is exactly 3 positions after Ben.
+- Ada is somewhere before Cora.
+- Dan is exactly 2 positions after Ada.
+- Ben is somewhere before Eva.
+- Ada is immediately before Cora.
+Exactly which numbered position does Ben occupy?",1,logic,hard,"{""clues"": [[""gap"", ""Ben"", ""Dan"", 3], [""before"", ""Ada"", ""Cora"", 0], [""gap"", ""Ada"", ""Dan"", 2], [""before"", ""Ben"", ""Eva"", 0], [""gap"", ""Ada"", ""Cora"", 1]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""solutions"": 1, ""target"": ""Ben""}",1184231536,scouts_d_3_logic
+logic-102-09,"There are 5 people, Ada, Ben, Cora, Dan, Eva, in a line. Each person occupies a different position from 1 to 5, numbered from left to right.
+- Ben is exactly 4 positions after Ada.
+- Cora is exactly 2 positions after Ada.
+- Eva is somewhere before Dan.
+Exactly which numbered position does Ada occupy?",1,logic,hard,"{""clues"": [[""gap"", ""Ada"", ""Ben"", 4], [""gap"", ""Ada"", ""Cora"", 2], [""before"", ""Eva"", ""Dan"", 0]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""solutions"": 1, ""target"": ""Ada""}",1648688144,scouts_d_3_logic
+logic-102-10,"There are 5 people, Ada, Ben, Cora, Dan, Eva, in a line. Each person occupies a different position from 1 to 5, numbered from left to right.
+- Cora is somewhere before Eva.
+- Ada is somewhere before Eva.
+- Cora is immediately before Dan.
+- Dan is immediately before Eva.
+- Ben is somewhere before Cora.
+- Ada is immediately before Cora.
+Exactly which numbered position does Ben occupy?",1,logic,hard,"{""clues"": [[""before"", ""Cora"", ""Eva"", 0], [""before"", ""Ada"", ""Eva"", 0], [""gap"", ""Cora"", ""Dan"", 1], [""gap"", ""Dan"", ""Eva"", 1], [""before"", ""Ben"", ""Cora"", 0], [""gap"", ""Ada"", ""Cora"", 1]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""solutions"": 1, ""target"": ""Ben""}",1938193684,scouts_d_3_logic

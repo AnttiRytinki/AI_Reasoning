@@ -1,0 +1,2 @@
+id,question,expected,family,difficulty,metadata,llm_seed,algorithm_order
+arithmetic-999-01,Calculate (88 - 12) * 74 exactly.,5624,arithmetic,standard,"{""expression"": ""(88 - 12) * 74""}",484805173,scouts_d_3 self_consistency direct beam_search scouts_d_2 native_thinking scouts_d sequential evolutionary

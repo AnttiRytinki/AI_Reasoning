@@ -1,0 +1,28 @@
+model,problem_id,axis,name,meaning,kind,values,initial,weight,grid_intervals,domain_size
+qwen3:1.7b,p0001,1,verification depth,How thoroughly the solver checks the correctness of intermediate steps,ordinal,"[""low"", ""medium"", ""high""]",medium,2,2,3
+qwen3:1.7b,p0001,2,calculation strategy,The method used to perform the arithmetic operations,ordinal,"[""direct"", ""optimized""]",direct,1,1,2
+qwen3:1.7b,p0002,1,verification depth,How thoroughly the solution is checked for correctness,ordinal,"[""low"", ""medium"", ""high""]",medium,2,2,3
+qwen3:1.7b,p0002,2,calculation method,The specific algorithm or approach used to solve the problem,ordinal,"[""direct"", ""stepwise"", ""optimized""]",direct,3,2,3
+qwen3:1.7b,p0003,1,verification depth,How thoroughly the solution is checked for correctness,ordinal,"[""low"", ""medium"", ""high""]",medium,2,2,3
+qwen3:1.7b,p0003,2,calculation method,The specific algorithm or approach used to compute the result,categorical,"[""direct"", ""stepwise"", ""optimized""]",direct,1,2,3
+qwen3:1.7b,p0003,3,precision,"The exactness of the result (e.g., rounding or truncation)",ordinal,"[""exact"", ""rounded"", ""truncated""]",exact,3,2,3
+qwen3:1.7b,p0004,1,verification depth,How thoroughly the solver checks the correctness of intermediate steps,ordinal,"[""low"", ""medium"", ""high""]",medium,2,2,3
+qwen3:1.7b,p0004,2,calculation order,Whether the solver follows the order of operations (PEMDAS/BODMAS) or evaluates from left to right,ordinal,"[""order of operations"", ""left to right""]",order of operations,3,1,2
+qwen3:1.7b,p0004,3,precision,How many decimal places the answer should be rounded to,ordinal,"[""none"", ""one"", ""two""]",none,1,2,3
+qwen3:1.7b,p0005,1,verification depth,How thoroughly the solution is verified,ordinal,"[""low"", ""medium"", ""high""]",medium,2,2,3
+qwen3:1.7b,p0005,2,calculation method,The specific method used to compute the result,categorical,"[""direct calculation"", ""step-by-step"", ""optimized""]",direct calculation,1,2,3
+qwen3:1.7b,p0005,3,precision,The level of precision required in the result,ordinal,"[""low"", ""medium"", ""high""]",medium,2,2,3
+qwen3:1.7b,p0006,1,verification depth,How thoroughly the solver checks the correctness of intermediate steps,ordinal,"[""low"", ""medium"", ""high""]",medium,2,2,3
+qwen3:1.7b,p0006,2,calculation method,The specific algorithm or technique used to compute the result,categorical,"[""direct"", ""stepwise"", ""optimized""]",direct,1,2,3
+qwen3:1.7b,p0006,3,precision level,"How exact the result should be (e.g., integer vs. decimal)",ordinal,"[""exact"", ""rounded""]",exact,1,1,2
+qwen3:1.7b,p0007,1,verification depth,How thoroughly the solution is checked for correctness,ordinal,"[""low"", ""medium"", ""high""]",medium,2,2,3
+qwen3:1.7b,p0007,2,calculation method,The specific algorithm or approach used to solve the problem,categorical,"[""direct"", ""stepwise"", ""optimized""]",direct,1,2,3
+qwen3:1.7b,p0007,3,precision,How exact the result is expected to be,ordinal,"[""exact"", ""rounded"", ""approximate""]",exact,3,2,3
+qwen3:1.7b,p0008,1,verification depth,How thoroughly the solver checks the correctness of the calculation,ordinal,"[""low"", ""medium"", ""high""]",medium,2,2,3
+qwen3:1.7b,p0008,2,calculation strategy,The method used to perform the arithmetic operations,ordinal,"[""direct"", ""optimized"", ""parallel""]",direct,3,2,3
+qwen3:1.7b,p0008,3,exact answer requirement,Whether the solver ensures the result is an exact integer,ordinal,"[""enforced"", ""optional""]",enforced,1,1,2
+qwen3:1.7b,p0009,1,verification depth,How deeply the solver verifies the correctness of the calculation,ordinal,"[""basic"", ""deep"", ""extreme""]",basic,2,2,3
+qwen3:1.7b,p0009,2,calculation order,Whether the solver follows the order of operations (PEMDAS/BODMAS) or evaluates from left to right,ordinal,"[""order of operations"", ""left to right""]",order of operations,3,1,2
+qwen3:1.7b,p0009,3,exact answer,Whether the solver ensures the result is an exact integer (no decimal points),ordinal,"[""exact"", ""approximate""]",exact,1,1,2
+qwen3:1.7b,p0010,1,verification depth,How thoroughly the solution is checked for correctness,ordinal,"[""low"", ""medium"", ""high""]",medium,2,2,3
+qwen3:1.7b,p0010,2,calculation method,The specific algorithm or approach used to solve the problem,ordinal,"[""direct"", ""stepwise"", ""optimized""]",direct,1,2,3

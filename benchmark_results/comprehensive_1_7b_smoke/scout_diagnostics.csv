@@ -1,0 +1,13 @@
+tier,family,algorithm,problems,formal_modes,formal_fallbacks,formal_true_optimal_results,formal_result_mapped,mean_numeric_point_evaluations,spaces_discovered,mean_discovered_dimensions,valid_judgments,semantic_evaluations,mean_judge_score_correct,mean_judge_score_wrong,judge_rank_accuracy,total_cache_hits,total_local_moves,total_scope_reductions,total_valleys_recorded,total_ridge_crossings,total_restarts,total_correct_candidate_found,total_missed_correct_candidate
+small,all,scouts_d,3,0,0,0,0,0,0,,7,9,100.0,100.0,0.5,0,0,0,0,0,0,2,1
+small,all,scouts_d_2,3,0,0,0,0,0,3,2.6666666666666665,5,5,100.0,40.0,,0,0,0,0,0,0,2,0
+small,all,scouts_d_3,3,1,2,1,1,8.333333333333334,2,2,2,2,,100.0,,48,15,0,3,1,1,1,0
+small,arithmetic,scouts_d,1,0,0,0,0,0,0,,5,5,100.0,,,0,0,0,0,0,0,1,0
+small,arithmetic,scouts_d_2,1,0,0,0,0,0,1,3,2,2,100.0,,,0,0,0,0,0,0,1,0
+small,arithmetic,scouts_d_3,1,0,1,0,0,0,1,2,2,2,,100.0,,0,0,0,0,0,0,0,0
+small,logic,scouts_d,1,0,0,0,0,0,0,,2,3,100.0,100.0,0.5,0,0,0,0,0,0,1,1
+small,logic,scouts_d_2,1,0,0,0,0,0,1,2,2,2,100.0,,,0,0,0,0,0,0,1,0
+small,logic,scouts_d_3,1,0,1,0,0,0,1,2,0,0,,,,0,0,0,0,0,0,0,0
+small,optimization,scouts_d,1,0,0,0,0,0,0,,0,1,,,,0,0,0,0,0,0,0,0
+small,optimization,scouts_d_2,1,0,0,0,0,0,1,3,1,1,,40.0,,0,0,0,0,0,0,0,0
+small,optimization,scouts_d_3,1,1,0,1,1,25,0,,0,0,,,,48,15,0,3,1,1,1,0

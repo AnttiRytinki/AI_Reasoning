@@ -1,0 +1,11 @@
+id,question,expected,llm_seed,algorithm_order
+p0001,Calculate 6 * 38 - 91 exactly.,137,329194353,direct scouts_d scouts_d_2
+p0002,Calculate (61 + 49) * 87 exactly.,9570,937555357,scouts_d direct scouts_d_2
+p0003,Calculate (60 + 78) * 65 exactly.,8970,710490152,scouts_d_2 direct scouts_d
+p0004,Calculate 67 - 57 * 75 exactly.,-4208,1259508728,scouts_d_2 scouts_d direct
+p0005,Calculate (81 - 72) * 98 exactly.,882,806431949,direct scouts_d scouts_d_2
+p0006,Calculate (52 + 24) * 9 exactly.,684,755862680,scouts_d_2 scouts_d direct
+p0007,Calculate (17 + 50) * 21 exactly.,1407,120144152,scouts_d scouts_d_2 direct
+p0008,Calculate 22 * 67 - 65 exactly.,1409,807632717,scouts_d_2 direct scouts_d
+p0009,Calculate 51 - 78 * 66 exactly.,-5097,1160070190,scouts_d_2 scouts_d direct
+p0010,Calculate (75 + 25) * 50 exactly.,5000,558735920,scouts_d scouts_d_2 direct

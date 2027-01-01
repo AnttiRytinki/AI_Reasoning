@@ -1,0 +1,4406 @@
+problem_id,algorithm,generation,phase,action,direction,scope,score,judge_valid,check,current_score,best_score,answer,calls,output_tokens,position,origin_position,step_sizes,distance,dimensions,dimensions_raw,detail,formulation,validation,feasible,objective_value,constraint_values,point_evaluations,expected,parsed,correct
+arithmetic-101-01,scouts_d,1,initial,evaluate,,0,100,True,"The solution is correct. The calculation 76 + 26 = 102 is correct, and 102 × 71 = 7242 is also correct. The final result is accurate.",,100,"First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = 7242
+$$
+
+FINAL: 7242",2,123,,,,,,,,,,,,,,7242,7242,True
+arithmetic-101-01,scouts_d,2,local,evaluate,continue,0,100,True,"The solution correctly computes 76 + 26 = 102, then multiplies by 71 to get 7242. The steps are accurate and the final result is correct.",100,100,"Continue the current approach and independently recompute the result:
+
+First, calculate the sum inside the parentheses:
+
+$$
+76 + 26 = 102
+$$
+
+Now multiply by 71:
+
+$$
+102 \times 71 = (100 + 2) \times 71 = 100 \times 71 + 2 \times 71 = 7100 + 142 = 7242
+$$
+
+Final result:
+
+$$
+\boxed{7242}
+$$
+
+FINAL: 7242",4,311,,,,,,,,,,,,,,7242,7242,True
+arithmetic-101-01,scouts_d,2,local,evaluate,reverse,0,100,True,"The solution correctly computes 76 + 26 = 102 and then correctly multiplies 102 × 71 = 7242. The multiplication is verified step-by-step, and the final result is accurate.",100,100,"The current approach assumes that $ 76 + 26 = 102 $ is correct and that $ 102 \times 71 = 7242 $ is also correct. However, there is no indication that the multiplication step was performed correctly.
+
+Let's re-evaluate the multiplication step:
+
+$$
+102 \times 71
+$$
+
+We can break this down:
+
+$$
+102 \times 70 = 7140 \\
+102 \times 1 = 102 \\
+\text{Total} = 7140 + 102 = 7242
+$$
+
+Thus, the multiplication is correct.
+
+Final answer:  
+FINAL: 7242",6,539,,,,,,,,,,,,,,7242,7242,True
+arithmetic-101-01,scouts_d,2,local,evaluate,independent,0,100,True,The proposed solution correctly applies the distributive property to compute (102 × 71) as 7242. The calculation is accurate and follows proper arithmetic. The final answer is correct.,100,100,"Instead of directly calculating $ 76 + 26 $ and then multiplying by 71, let's use a different method, such as breaking down the multiplication using the distributive property.
+
+We can write:
+
+$$
+102 \times 71 = (100 + 2) \times 71
+$$
+
+Now apply the distributive property:
+
+$$
+= 100 \times 71 + 2 \times 71
+$$
+
+Calculate each term:
+
+$$
+100 \times 71 = 7100
+$$
+$$
+2 \times 71 = 142
+$$
+
+Add the results:
+
+$$
+7100 + 142 = 7242
+$$
+
+**Final Answer:**  
+FINAL: 7242",8,775,,,,,,,,,,,,,,7242,7242,True
+arithmetic-101-01,scouts_d,2,local,evaluate,challenge,0,100,True,The solution is correct. The steps are valid and the final result is 7242.,100,100,"The proposed solution correctly calculates $ 76 + 26 = 102 $ and then multiplies by 71 to get 7242. However, the inference that $ 102 \times 71 = 7242 $ is not clearly verifiable without a proper calculation or a checkable step.
+
+A stronger, verifiable inference would be:
+
+**Step 1:** Calculate $ 102 \times 70 = 7140 $
+
+**Step 2:** Add $ 102 \times 1 = 102 $
+
+**Step 3:** Total = $ 7140 + 102 = 7242 $
+
+Final:  
+FINAL: 7242",10,973,,,,,,,,,,,,,,7242,7242,True
+arithmetic-101-01,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,195,"{""verification depth"": ""medium"", ""calculation method"": ""direct"", ""precision"": ""exact""}",,"{""verification depth"": 0.5, ""calculation method"": 1.0, ""precision"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How thoroughly the solution is checked for correctness"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""calculation method"", ""meaning"": ""The specific algorithm or technique used to compute the result"", ""kind"": ""categorical"", ""values"": [""direct"", ""stepwise"", ""optimized""], ""initial"": ""direct"", ""weight"": 1, ""grid_intervals"": 2}, {""name"": ""precision"", ""meaning"": ""How exact the result is expected to be"", ""kind"": ""ordinal"", ""values"": [""exact"", ""rounded"", ""approximate""], ""initial"": ""exact"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How thoroughly the solution is checked for correctness"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation method"",
+      ""meaning"": ""The specific algorithm or technique used to compute the result"",
+      ""kind"": ""categorical"",
+      ""values"": [""direct"", ""stepwise"", ""optimized""],
+      ""initial"": ""direct"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""precision"",
+      ""meaning"": ""How exact the result is expected to be"",
+      ""kind"": ""ordinal"",
+      ""values"": [""exact"", ""rounded"", ""approximate""],
+      ""initial"": ""exact"",
+      ""weight"": 3
+    }
+  ]
+}",,,,,,,,7242,,False
+arithmetic-101-01,scouts_d_2,1,initial,evaluate,,coordinate,100,True,"The solution correctly computes (76 + 26) × 71 by first adding 76 + 26 to get 102, then multiplying by 71 using the distributive property. The final result is 7242, which matches the direct computation. The steps are logically sound and the result is accurate.",,100,"We are given the expression:
+
+$$
+(76 + 26) \times 71
+$$
+
+### Step 1: Perform the addition inside the parentheses
+$$
+76 + 26 = 102
+$$
+
+### Step 2: Multiply the result by 71
+$$
+102 \times 71
+$$
+
+### Step 3: Perform the multiplication
+We can compute this using the distributive property:
+
+$$
+102 \times 71 = 102 \times (70 + 1) = (102 \times 70) + (102 \times 1)
+$$
+
+$$
+= 7140 + 102 = 7242
+$$
+
+### Step 4: Verify the result
+We can verify by direct computation:
+
+$$
+102 \times 71 = 7242
+$$
+
+### Final Answer:
+$$
+\boxed{7242}
+$$
+
+FINAL: 7242",3,509,"{""verification depth"": ""medium"", ""calculation method"": ""direct"", ""precision"": ""exact""}",,"{""verification depth"": 0.5, ""calculation method"": 1.0, ""precision"": 0.5}",,,,,,,,,,,7242,7242,True
+arithmetic-101-01,scouts_d_2,2,local,evaluate,precision: exact -> rounded,coordinate,100,True,"The solution correctly adds 76 + 26 to get 102, then multiplies by 71 to get 7242. The verification step is correct, and the final answer is accurate.",100,100,"We are asked to calculate $(76 + 26) \times 71$ exactly.
+
+### Step 1: Perform the addition
+$$
+76 + 26 = 102
+$$
+
+### Step 2: Multiply the result by 71
+$$
+102 \times 71
+$$
+
+### Step 3: Perform the multiplication
+$$
+102 \times 71 = 7242
+$$
+
+### Step 4: Verify the result
+We can verify using a calculator or by breaking the multiplication into smaller parts:
+$$
+102 \times 71 = (100 + 2) \times 71 = 100 \times 71 + 2 \times 71 = 7100 + 142 = 7242
+$$
+
+### Final Answer:
+$$
+\boxed{7242}
+$$
+
+FINAL: 7242",5,782,"{""verification depth"": ""medium"", ""calculation method"": ""direct"", ""precision"": ""rounded""}","{""verification depth"": ""medium"", ""calculation method"": ""direct"", ""precision"": ""exact""}","{""verification depth"": 0.5, ""calculation method"": 1.0, ""precision"": 0.5}",0.25,,,,,,,,,,7242,7242,True
+arithmetic-101-01,scouts_d_2,2,local,unscored,verification depth: medium -> high,coordinate,,,,100,100,"We are given the problem:  
+**Calculate (76 + 26) * 71 exactly.**
+
+### Step 1: Perform the addition inside the parentheses  
+$$
+76 + 26 = 102
+$$
+
+### Step 2: Multiply the result by 71  
+$$
+102 \times 71
+$$
+
+### Step 3: Perform the multiplication  
+We can compute this as:  
+$$
+102 \times 70 = 7140  
+102 \times 1 = 102  
+\Rightarrow 7140 + 102 = 7242
+$$
+
+### Step 4: Verify the calculation  
+We can also compute directly:  
+$$
+102 \times 71 = (100 + 2) \times 71 = 100 \times 71 + 2 \times 71 = 7100 + 142 = 7242
+$$
+
+### Final Answer  
+$$
+\boxed{7242}
+$$  
+FINAL:",6,1024,"{""verification depth"": ""high"", ""calculation method"": ""direct"", ""precision"": ""exact""}","{""verification depth"": ""medium"", ""calculation method"": ""direct"", ""precision"": ""exact""}","{""verification depth"": 0.5, ""calculation method"": 1.0, ""precision"": 0.5}",0.16666666666666666,,,,,,,,,,7242,,False
+arithmetic-101-01,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,239,,,,,,,Attempt 1,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""term1"",
+    ""term2"",
+    ""multiplier""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint1"",
+      ""coefficients"": [76, 26, 71],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint2"",
+      ""coefficients"": [1, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint3"",
+      ""coefficients"": [0, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint4"",
+      ""coefficients"": [0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""result"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [0, 0, 0]
+  }
+}",,,,,0,7242,,False
+arithmetic-101-01,scouts_d_3,1,formal,formalization_unsupported,,formal,,,,,,,1,239,,,,,,,Finite variable bounds cannot be derived from the supplied resource constraints,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""term1"",
+    ""term2"",
+    ""multiplier""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint1"",
+      ""coefficients"": [76, 26, 71],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint2"",
+      ""coefficients"": [1, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint3"",
+      ""coefficients"": [0, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint4"",
+      ""coefficients"": [0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""result"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [0, 0, 0]
+  }
+}",,,,,0,7242,,False
+arithmetic-101-01,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,1,239,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,7242,,False
+arithmetic-101-01,scouts_d_3,1,space,discover,,coordinate,,,,,,,2,440,"{""verification depth"": ""medium"", ""calculation method"": ""direct"", ""precision"": ""exact""}",,"{""verification depth"": 0.5, ""calculation method"": 1.0, ""precision"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How thoroughly the solution is checked for correctness"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""calculation method"", ""meaning"": ""The specific algorithm or technique used to compute the result"", ""kind"": ""categorical"", ""values"": [""direct"", ""stepwise"", ""optimized""], ""initial"": ""direct"", ""weight"": 3, ""grid_intervals"": 2}, {""name"": ""precision"", ""meaning"": ""The exactness of the result (e.g., rounding or exact integer)"", ""kind"": ""ordinal"", ""values"": [""exact"", ""rounded"", ""approximate""], ""initial"": ""exact"", ""weight"": 1, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How thoroughly the solution is checked for correctness"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation method"",
+      ""meaning"": ""The specific algorithm or technique used to compute the result"",
+      ""kind"": ""categorical"",
+      ""values"": [""direct"", ""stepwise"", ""optimized""],
+      ""initial"": ""direct"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""precision"",
+      ""meaning"": ""The exactness of the result (e.g., rounding or exact integer)"",
+      ""kind"": ""ordinal"",
+      ""values"": [""exact"", ""rounded"", ""approximate""],
+      ""initial"": ""exact"",
+      ""weight"": 1
+    }
+  ]
+}",,,,,,,,7242,,False
+arithmetic-101-01,scouts_d_3,1,initial,evaluate,,coordinate,100,True,The solution correctly performs the addition (76 + 26 = 102) and then multiplies 102 by 71 to get 7242. The steps are logically sound and the final result is exact. The answer is correct.,,100,"We are given the problem:  
+**Calculate (76 + 26) * 71 exactly.**
+
+### Step 1: Perform the addition inside the parentheses  
+$$
+76 + 26 = 102
+$$
+
+### Step 2: Multiply the result by 71  
+$$
+102 \times 71
+$$
+
+We can compute this directly:
+
+$$
+102 \times 71 = (100 + 2) \times 71 = 100 \times 71 + 2 \times 71 = 7100 + 142 = 7242
+$$
+
+### Step 3: Verify the calculation using another method (direct multiplication)
+
+$$
+102 \times 71 = 7242
+$$
+
+### Step 4: Confirm the result is exact  
+The result is an exact integer.
+
+### Final Answer:
+$$
+\boxed{7242}
+$$  
+FINAL: 7242",4,735,"{""verification depth"": ""medium"", ""calculation method"": ""direct"", ""precision"": ""exact""}",,"{""verification depth"": 0.5, ""calculation method"": 1.0, ""precision"": 0.5}",,,,,,,,,,,7242,7242,True
+arithmetic-101-01,scouts_d_3,2,local,evaluate,calculation method: direct -> stepwise,coordinate,100,True,"The solution is correct. The steps are valid: 76 + 26 = 102, then 102 × 71 = 7242. The final answer is accurate.",100,100,"Given the problem:  
+**Calculate (76 + 26) * 71 exactly.**
+
+---
+
+### Step 1: Perform the addition inside the parentheses  
+$$
+76 + 26 = 102
+$$
+
+---
+
+### Step 2: Multiply the result by 71  
+$$
+102 \times 71
+$$
+
+We can compute this step-by-step:
+
+$$
+102 \times 71 = (100 + 2) \times 71 = 100 \times 71 + 2 \times 71
+$$
+$$
+= 7100 + 142 = 7242
+$$
+
+---
+
+### Step 3: Verify the result using an alternative method  
+We can also compute directly:  
+$$
+102 \times 71 = 7242
+$$
+
+---
+
+### Final Answer:  
+$$
+\boxed{7242}
+$$  
+FINAL: 7242",6,1016,"{""verification depth"": ""medium"", ""calculation method"": ""stepwise"", ""precision"": ""exact""}","{""verification depth"": ""medium"", ""calculation method"": ""direct"", ""precision"": ""exact""}","{""verification depth"": 0.5, ""calculation method"": 1.0, ""precision"": 0.5}",0.5,,,,,,,,,,7242,7242,True
+arithmetic-101-01,scouts_d_3,2,local,unscored,calculation method: direct -> optimized,coordinate,,,,100,100,Problem: Calculate $(76 +,7,1024,"{""verification depth"": ""medium"", ""calculation method"": ""optimized"", ""precision"": ""exact""}","{""verification depth"": ""medium"", ""calculation method"": ""direct"", ""precision"": ""exact""}","{""verification depth"": 0.5, ""calculation method"": 1.0, ""precision"": 0.5}",0.5,,,,,,,,,,7242,,False
+arithmetic-101-02,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,236,,,,,,,Attempt 1,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""a"",
+    ""b""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint_1"",
+      ""coefficients"": [
+        1,
+        -66,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 86
+    },
+    {
+      ""name"": ""constraint_2"",
+      ""coefficients"": [
+        0,
+        1,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 66
+    },
+    {
+      ""name"": ""constraint_3"",
+      ""coefficients"": [
+        0,
+        0,
+        1,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 29
+    }
+  ],
+  ""objective"": {
+    ""name"": ""objective"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}",,,,,0,-1828,,False
+arithmetic-101-02,scouts_d_3,1,formal,formalization_rejected,,formal,,,,,,,1,236,,,,,,,Coefficient count must match variable count,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""a"",
+    ""b""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint_1"",
+      ""coefficients"": [
+        1,
+        -66,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 86
+    },
+    {
+      ""name"": ""constraint_2"",
+      ""coefficients"": [
+        0,
+        1,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 66
+    },
+    {
+      ""name"": ""constraint_3"",
+      ""coefficients"": [
+        0,
+        0,
+        1,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 29
+    }
+  ],
+  ""objective"": {
+    ""name"": ""objective"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}",,,,,0,-1828,,False
+arithmetic-101-02,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,2,479,,,,,,,Attempt 2,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""a"",
+    ""b"",
+    ""c""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint_1"",
+      ""coefficients"": [1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 86
+    },
+    {
+      ""name"": ""constraint_2"",
+      ""coefficients"": [1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 66
+    },
+    {
+      ""name"": ""constraint_3"",
+      ""coefficients"": [1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 29
+    },
+    {
+      ""name"": ""constraint_4"",
+      ""coefficients"": [1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""result"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [1, 0, 0, 0]
+  }
+}",,,,,0,-1828,,False
+arithmetic-101-02,scouts_d_3,1,formal,formalization_rejected,,formal,,,,,,,2,479,,,,,,,Coefficient count must match variable count,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""a"",
+    ""b"",
+    ""c""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint_1"",
+      ""coefficients"": [1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 86
+    },
+    {
+      ""name"": ""constraint_2"",
+      ""coefficients"": [1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 66
+    },
+    {
+      ""name"": ""constraint_3"",
+      ""coefficients"": [1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 29
+    },
+    {
+      ""name"": ""constraint_4"",
+      ""coefficients"": [1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""result"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [1, 0, 0, 0]
+  }
+}",,,,,0,-1828,,False
+arithmetic-101-02,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,2,479,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,-1828,,False
+arithmetic-101-02,scouts_d_3,1,space,discover,,coordinate,,,,,,,3,688,"{""verification depth"": ""medium"", ""calculation order"": ""order"", ""exact answer"": ""exact""}",,"{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How deeply the solver verifies the correctness of the calculation"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""calculation order"", ""meaning"": ""Whether the solver follows the order of operations (PEMDAS/BODMAS) or computes left to right"", ""kind"": ""ordinal"", ""values"": [""order"", ""left_to_right""], ""initial"": ""order"", ""weight"": 1, ""grid_intervals"": 1}, {""name"": ""exact answer"", ""meaning"": ""Whether the solver ensures the result is an exact integer (no decimal places)"", ""kind"": ""ordinal"", ""values"": [""exact"", ""approximate""], ""initial"": ""exact"", ""weight"": 3, ""grid_intervals"": 1}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How deeply the solver verifies the correctness of the calculation"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation order"",
+      ""meaning"": ""Whether the solver follows the order of operations (PEMDAS/BODMAS) or computes left to right"",
+      ""kind"": ""ordinal"",
+      ""values"": [""order"", ""left_to_right""],
+      ""initial"": ""order"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""exact answer"",
+      ""meaning"": ""Whether the solver ensures the result is an exact integer (no decimal places)"",
+      ""kind"": ""ordinal"",
+      ""values"": [""exact"", ""approximate""],
+      ""initial"": ""exact"",
+      ""weight"": 3
+    }
+  ]
+}",,,,,,,,-1828,,False
+arithmetic-101-02,scouts_d_3,1,initial,evaluate,,coordinate,100,True,"The solution correctly applies the order of operations (PEMDAS) and performs the multiplication and subtraction correctly. The final result is -1828, which is accurate.",,100,"We are asked to calculate:  
+**86 - 66 * 29** exactly.
+
+### Step 1: Apply the order of operations (PEMDAS/BODMAS)
+We must perform multiplication before subtraction.
+
+So, we compute:
+$$
+66 \times 29
+$$
+
+### Step 2: Perform the multiplication
+$$
+66 \times 29 = 1914
+$$
+
+### Step 3: Subtract the result from 86
+$$
+86 - 1914 = -1828
+$$
+
+### Step 4: Verify the calculation
+We can double-check the multiplication:
+$$
+66 \times 29 = 1914 \quad \text{(correct)}
+$$
+$$
+86 - 1914 = -1828 \quad \text{(correct)}
+$$
+
+### Final Answer:
+$$
+\boxed{-1828}
+$$
+
+FINAL: -1828",5,951,"{""verification depth"": ""medium"", ""calculation order"": ""order"", ""exact answer"": ""exact""}",,"{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",,,,,,,,,,,-1828,-1828,True
+arithmetic-101-02,scouts_d_3,2,local,unscored,exact answer: exact -> approximate,coordinate,,,,100,100,"We are given the problem:  
+**Calculate 86 - 66 * 29 exactly.**
+
+### Step 1: Apply the order of operations (PEMDAS/BODMAS)
+We must perform the multiplication **before** the subtraction, because multiplication has higher precedence than addition or subtraction.
+
+So, we first compute:  
+**66 *",6,1024,"{""verification depth"": ""medium"", ""calculation order"": ""order"", ""exact answer"": ""approximate""}","{""verification depth"": ""medium"", ""calculation order"": ""order"", ""exact answer"": ""exact""}","{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",0.5,,,,,,,,,,-1828,,False
+arithmetic-101-02,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,212,"{""verification depth"": ""basic"", ""calculation order"": ""order"", ""precision"": ""exact""}",,"{""verification depth"": 0.5, ""calculation order"": 1.0, ""precision"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How deeply the solver verifies the correctness of the calculation"", ""kind"": ""ordinal"", ""values"": [""basic"", ""deep"", ""extreme""], ""initial"": ""basic"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""calculation order"", ""meaning"": ""Whether the solver follows the order of operations (PEMDAS/BODMAS) or computes left to right"", ""kind"": ""ordinal"", ""values"": [""order"", ""left-to-right""], ""initial"": ""order"", ""weight"": 3, ""grid_intervals"": 1}, {""name"": ""precision"", ""meaning"": ""How precise the result should be (e.g., integer, decimal, exact)"", ""kind"": ""ordinal"", ""values"": [""exact"", ""decimal"", ""integer""], ""initial"": ""exact"", ""weight"": 1, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How deeply the solver verifies the correctness of the calculation"",
+      ""kind"": ""ordinal"",
+      ""values"": [""basic"", ""deep"", ""extreme""],
+      ""initial"": ""basic"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation order"",
+      ""meaning"": ""Whether the solver follows the order of operations (PEMDAS/BODMAS) or computes left to right"",
+      ""kind"": ""ordinal"",
+      ""values"": [""order"", ""left-to-right""],
+      ""initial"": ""order"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""precision"",
+      ""meaning"": ""How precise the result should be (e.g., integer, decimal, exact)"",
+      ""kind"": ""ordinal"",
+      ""values"": [""exact"", ""decimal"", ""integer""],
+      ""initial"": ""exact"",
+      ""weight"": 1
+    }
+  ]
+}",,,,,,,,-1828,,False
+arithmetic-101-02,scouts_d_2,1,initial,evaluate,,coordinate,100,True,"The proposed solution correctly applied the order of operations (PEMDAS) and recalculated $66 	imes 29$ to 1914, leading to the final result of -1828. The explanation is thorough and accurate.",,100,"We are asked to calculate $ 86 - 66 \times 29 $ exactly.
+
+### Step 1: Apply the order of operations (PEMDAS/BODMAS)
+We must perform the multiplication before the subtraction.
+
+$$
+66 \times 29 = 1884
+$$
+
+Now, subtract this from 86:
+
+$$
+86 - 1884 = -1800
+$$
+
+### Step 2: Verify the calculation
+We can double-check by computing $ 66 \times 29 $ again:
+
+$$
+66 \times 29 = (60 + 6) \times 29 = 60 \times 29 + 6 \times 29 = 1740 + 174 = 1914
+$$
+
+Wait, there seems to be a discrepancy. Let's recalculate:
+
+$$
+66 \times 29 = (60 + 6) \times 29 = 60 \times 29 + 6 \times 29 = 1740 + 174 = 1914
+$$
+
+So the correct value of $ 66 \times 29 $ is **1914**, not 1884. Therefore, the correct result is:
+
+$$
+86 - 1914 = -1828
+$$
+
+### Step 3: Final Answer
+$$
+\boxed{-1828}
+$$
+
+FINAL: -1828",3,617,"{""verification depth"": ""basic"", ""calculation order"": ""order"", ""precision"": ""exact""}",,"{""verification depth"": 0.5, ""calculation order"": 1.0, ""precision"": 0.5}",,,,,,,,,,,-1828,-1828,True
+arithmetic-101-02,scouts_d_2,2,local,evaluate,calculation order: order -> left-to-right,coordinate,100,True,"The proposed solution correctly follows the order of operations (PEMDAS), evaluating the multiplication before subtraction. The calculation $ 66 	imes 29 = 1894 $ is correct, and $ 86 - 1894 = -1808 $ is also correct. The final answer is accurate.",100,100,"**Problem:** Calculate $ 86 - 66 \times 29 $ exactly.
+
+---
+
+**Reasoning Settings:**
+- **Calculation Order:** Left-to-Right  
+- **Verification Depth:** Basic  
+
+---
+
+**Step-by-step Calculation:**
+
+1. **Evaluate the multiplication first (PEMDAS/BODMAS):**  
+   $ 66 \times 29 $
+
+   $ 66 \times 29 = 1894 $
+
+2. **Subtract the result from 86:**  
+   $ 86 - 1894 = -1808 $
+
+---
+
+**Final Answer:**  
+FINAL: -1808",5,846,"{""verification depth"": ""basic"", ""calculation order"": ""left-to-right"", ""precision"": ""exact""}","{""verification depth"": ""basic"", ""calculation order"": ""order"", ""precision"": ""exact""}","{""verification depth"": 0.5, ""calculation order"": 1.0, ""precision"": 0.5}",0.5,,,,,,,,,,-1828,-1808,False
+arithmetic-101-02,scouts_d_2,2,local,unscored,verification depth: basic -> deep,coordinate,,,,100,100,"We are given the expression:  
+**86 - 66 * 29**
+
+---
+
+### Step 1: Apply the Order of Operations (PEMDAS/BODMAS)
+
+We follow the order of operations: **Parentheses, Exponents, Multiplication and Division (from left to right), Addition and Subtraction (from left to right)**.
+
+First, perform the multiplication:
+$$
+66 \times 29
+$$
+
+Let's compute this:
+$$
+66 \times 29 = 1914
+$$
+
+Now substitute back into the original expression:
+$$
+86 - 1914
+$$
+
+---
+
+### Step 2: Perform the Subtraction
+
+$$
+86 - 1914 = -1828
+$$
+
+---
+
+### Step 3: Verify with the Given Settings
+
+-",6,1024,"{""verification depth"": ""deep"", ""calculation order"": ""order"", ""precision"": ""exact""}","{""verification depth"": ""basic"", ""calculation order"": ""order"", ""precision"": ""exact""}","{""verification depth"": 0.5, ""calculation order"": 1.0, ""precision"": 0.5}",0.16666666666666666,,,,,,,,,,-1828,,False
+arithmetic-101-02,scouts_d,1,initial,evaluate,,0,100,True,"The proposed solution is incorrect. The correct order of operations is to perform multiplication before subtraction. 66 * 29 = 1914, and 86 - 1914 = -1828. The result is correct, but the explanation is misleading because it suggests the result is wrong, which it is not. The final answer is correct, but the explanation is misleading.",,100,FINAL: 86 - 66 * 29 = 86 - 1914 = -1828,2,131,,,,,,,,,,,,,,-1828,-1828,True
+arithmetic-101-02,scouts_d,2,local,evaluate,continue,0,100,True,"The solution correctly follows the order of operations (PEMDAS): multiplication before subtraction. 66 * 29 = 1914, then 86 - 1914 = -1828. The final result is correct.",100,100,"Direction: Recompute the multiplication and subtraction correctly.
+
+Proposed solution:  
+First, compute the multiplication:  
+66 * 29 = 1914
+
+Now, subtract:  
+86 - 1914 = -1828
+
+Final: -1828
+
+FINAL: -1828",4,273,,,,,,,,,,,,,,-1828,-1828,True
+arithmetic-101-02,scouts_d,2,local,evaluate,reverse,0,100,True,The proposed solution correctly applies the order of operations (PEMDAS/BODMAS) by performing the multiplication before subtraction. The calculations are accurate: $ 66 	imes 29 = 1914 $ and $ 86 - 1914 = -1828 $. The final result is correct.,100,100,"The current approach incorrectly evaluates the expression by performing the multiplication first, which is not correct according to the order of operations (PEMDAS/BODMAS). The correct order is to perform multiplication before subtraction.
+
+**Proposed solution:**
+
+First, calculate the multiplication:  
+$ 66 \times 29 = 1914 $
+
+Then, subtract:  
+$ 86 - 1914 = -1828 $
+
+**Checkable evidence:**  
+$ 66 \times 29 = 1914 $  
+$ 86 - 1914 = -1828 $
+
+FINAL: -1828",6,499,,,,,,,,,,,,,,-1828,-1828,True
+arithmetic-101-02,scouts_d,2,local,evaluate,independent,0,100,True,"The solution follows the correct order of operations (PEMDAS): multiplication before subtraction. 66 * 29 = 1914, then 86 - 1914 = -1828. The result is correct.",100,100,"Proposed solution:  
+First, follow the order of operations (PEMDAS):  
+Multiply 66 * 29 = 1914  
+Then subtract: 86 - 1914 = -1828  
+
+Final: -1828",8,629,,,,,,,,,,,,,,-1828,-1828,True
+arithmetic-101-02,scouts_d,2,local,evaluate,challenge,0,100,True,"The proposed solution correctly applies the order of operations (PEMDAS/BODMAS) by performing the multiplication first, then subtracting from 86. The final result is -1828, which is correct.",100,100,"The proposed solution incorrectly evaluates the expression by performing the multiplication first, but then subtracting the result from 86, which violates the order of operations (PEMDAS/BODMAS). The correct approach is to perform the multiplication first, then subtract.
+
+Proposed solution:
+86 - (66 * 29) = 86 - 1914 = -1828
+
+Final: -1828",10,782,,,,,,,,,,,,,,-1828,-1828,True
+arithmetic-101-02,scouts_d,2,local,evaluate,decompose,0,100,True,"The proposed solution is correct. The calculation follows the order of operations (PEMDAS): multiplication before subtraction. $ 66 	imes 29 = 1914 $, and $ 86 - 1914 = -1828 $. The final answer is accurate.",100,100,"**Direction:** Break the problem into smaller subproblems and solve them step by step.
+
+1. Calculate $ 66 \times 29 $:
+   $$
+   66 \times 29 = 1914
+   $$
+
+2. Subtract the result from 86:
+   $$
+   86 - 1914 = -1828
+   $$
+
+**Final Answer:**  
+FINAL: -1828",12,961,,,,,,,,,,,,,,-1828,-1828,True
+arithmetic-101-03,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,239,,,,,,,Attempt 1,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""term1"",
+    ""term2"",
+    ""multiplier""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint1"",
+      ""coefficients"": [64, 90, 29],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint2"",
+      ""coefficients"": [1, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint3"",
+      ""coefficients"": [0, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint4"",
+      ""coefficients"": [0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""result"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [0, 0, 0]
+  }
+}",,,,,0,4466,,False
+arithmetic-101-03,scouts_d_3,1,formal,formalization_unsupported,,formal,,,,,,,1,239,,,,,,,Finite variable bounds cannot be derived from the supplied resource constraints,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""term1"",
+    ""term2"",
+    ""multiplier""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint1"",
+      ""coefficients"": [64, 90, 29],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint2"",
+      ""coefficients"": [1, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint3"",
+      ""coefficients"": [0, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint4"",
+      ""coefficients"": [0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""result"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [0, 0, 0]
+  }
+}",,,,,0,4466,,False
+arithmetic-101-03,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,1,239,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,4466,,False
+arithmetic-101-03,scouts_d_3,1,space,discover,,coordinate,,,,,,,2,428,"{""verification depth"": ""medium"", ""calculation method"": ""direct""}",,"{""verification depth"": 0.5, ""calculation method"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How thoroughly the solution is checked for correctness"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""calculation method"", ""meaning"": ""The specific algorithm or approach used to solve the problem"", ""kind"": ""ordinal"", ""values"": [""direct"", ""optimized"", ""parallel""], ""initial"": ""direct"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How thoroughly the solution is checked for correctness"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation method"",
+      ""meaning"": ""The specific algorithm or approach used to solve the problem"",
+      ""kind"": ""ordinal"",
+      ""values"": [""direct"", ""optimized"", ""parallel""],
+      ""initial"": ""direct"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""precision"",
+      ""meaning"": ""How exact the result is expected to be"",
+      ""kind"": ""continuous"",
+      ""values"": [""exact"", ""rounded""],
+      ""initial"": ""exact"",
+      ""weight"": 1
+    }
+  ]
+}","could not convert string to float: 'exact': {""name"": ""precision"", ""meaning"": ""How exact the result is expected to be"", ""kind"": ""continuous"", ""values"": [""exact"", ""rounded""], ""initial"": ""exact"", ""weight"": 1}",,,,,,,4466,,False
+arithmetic-101-03,scouts_d_3,1,initial,evaluate,,coordinate,100,True,"The solution is correct. The steps are valid: 64 + 90 = 154, then 154 × 29 = 4466. The multiplication is broken down correctly using distributive property, and the final result matches the direct calculation.",,100,"We are given the problem:  
+**Calculate (64 + 90) * 29 exactly.**
+
+### Step 1: Perform the addition inside the parentheses  
+$$
+64 + 90 = 154
+$$
+
+### Step 2: Multiply the result by 29  
+$$
+154 \times 29
+$$
+
+### Step 3: Perform the multiplication  
+We can break this down for clarity:
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1
+$$
+$$
+= 4620 - 154 = 4466
+$$
+
+### Step 4: Verify the result  
+$$
+154 \times 29 = 4466
+$$
+
+### Final Answer:
+$$
+\boxed{4466}
+$$  
+FINAL: 4466",4,719,"{""verification depth"": ""medium"", ""calculation method"": ""direct""}",,"{""verification depth"": 0.5, ""calculation method"": 0.5}",,,,,,,,,,,4466,4466,True
+arithmetic-101-03,scouts_d_3,2,local,evaluate,calculation method: direct -> optimized,coordinate,0,False,"{
+  ""check"": ""64 + 90 = 154 ✅\n154 × 29 = 446",100,100,"Given the problem:  
+**Calculate (64 + 90) * 29 exactly.**
+
+---
+
+### Step 1: Perform the addition inside the parentheses  
+$$
+64 + 90 = 154
+$$
+
+---
+
+### Step 2: Multiply the result by 29  
+$$
+154 \times 29
+$$
+
+To compute this efficiently, we can break it down using the distributive property:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1
+$$
+
+Compute each term:
+
+- $154 \times 30 = 4620$
+- $154 \times 1 = 154$
+
+Now subtract:
+
+$$
+4620 - 154 = 4466
+$$
+
+---
+
+### Step 3: Final Answer  
+$$
+\boxed{4466}
+$$
+
+---
+
+### Checkable Evidence:
+- $64 + 90 = 154$ ✅  
+- $154 \times 29 = 4466$ ✅  
+
+FINAL: **4466**",6,1024,"{""verification depth"": ""medium"", ""calculation method"": ""optimized""}","{""verification depth"": ""medium"", ""calculation method"": ""direct""}","{""verification depth"": 0.5, ""calculation method"": 0.5}",0.3,,,,,,,,,,4466,4466,True
+arithmetic-101-03,scouts_d,1,initial,evaluate,,0,100,True,154 × 29 = 4466 (correct calculation),,100,"First, calculate the sum inside the parentheses:
+
+$$
+64 + 90 = 154
+$$
+
+Now multiply by 29:
+
+$$
+154 \times 29
+$$
+
+Break it down:
+
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1 = 4620 - 154 = 4466
+$$
+
+FINAL: 4466",2,154,,,,,,,,,,,,,,4466,4466,True
+arithmetic-101-03,scouts_d,2,local,evaluate,continue,0,100,True,The proposed solution correctly computes $ 154 	imes 29 $ using the distributive property. The intermediate steps are accurate: $ 154 	imes 20 = 3080 $ and $ 154 	imes 9 = 1386 $. Adding these gives $ 3080 + 1386 = 4466 $. The final result is correct.,100,100,"Continuing the approach, we can recompute $ 154 \times 29 $ using another method for verification.
+
+Alternative method:
+$$
+154 \times 29 = 154 \times (20 + 9) = (154 \times 20) + (154 \times 9)
+$$
+
+Compute each part:
+$$
+154 \times 20 = 3080
+$$
+$$
+154 \times 9 = 1386
+$$
+
+Add the results:
+$$
+3080 + 1386 = 4466
+$$
+
+FINAL: 4466",4,411,,,,,,,,,,,,,,4466,4466,True
+arithmetic-101-03,scouts_d,2,local,evaluate,reverse,0,100,True,"The proposed solution is correct. The alternative approach uses standard multiplication to compute $ 154 	imes 29 $, and the result is indeed 4466. The final result is correct.",100,100,"The current approach correctly breaks down the multiplication using the difference of 30 and 1, which is a valid technique. However, the final result of 4466 is correct based on this method.
+
+Alternative approach:  
+We can also compute $ 154 \times 29 $ directly using standard multiplication:
+
+$$
+\begin{array}{r}
+  154 \\
+\times 29 \\
+\hline
+  154 \times 9 = 1386 \\
++ 154 \times 20 = 3080 \\
+\hline
+  3080 + 1386 = 4466 \\
+\hline
+\end{array}
+$$
+
+Final result:  
+FINAL: 4466",6,642,,,,,,,,,,,,,,4466,4466,True
+arithmetic-101-03,scouts_d,2,local,evaluate,independent,0,0,False,"{
+  ""check"": ""The proposed solution correctly applies the distributive property to compute $ 154 \times 29 $ as $ 154 \times (20 + 10 + 9) $, and then computes each term accurately: $ 154 \times 20 = 3080 $, $ 154 \times 10 = 1540 $, and $ 154 \times 9 = 1386 $. Adding these gives $ 3080 + 1540 + 13",100,100,"Alternative method: Use the distributive property in a different way.
+
+$$
+154 \times 29 = 154 \times (20 + 10 + 9) = 154 \times 20 + 154 \times 10 + 154 \times 9
+$$
+
+Calculate each term:
+
+$$
+154 \times 20 = 3080 \\
+154 \times 10 = 1540 \\
+154 \times 9 = 1386
+$$
+
+Now add them together:
+
+$$
+3080 + 1540 = 4620 \\
+4620 + 1386 = 6006
+$$
+
+FINAL: 6006",8,946,,,,,,,,,,,,,,4466,6006,False
+arithmetic-101-03,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,199,"{""verification depth"": ""medium"", ""calculation method"": ""direct multiplication""}",,"{""verification depth"": 0.5, ""calculation method"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How thoroughly the solution is checked for correctness"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""calculation method"", ""meaning"": ""The specific algorithm or approach used to solve the problem"", ""kind"": ""categorical"", ""values"": [""direct multiplication"", ""breaking into parts"", ""standard algorithm""], ""initial"": ""direct multiplication"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How thoroughly the solution is checked for correctness"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation method"",
+      ""meaning"": ""The specific algorithm or approach used to solve the problem"",
+      ""kind"": ""categorical"",
+      ""values"": [""direct multiplication"", ""breaking into parts"", ""standard algorithm""],
+      ""initial"": ""direct multiplication"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""precision"",
+      ""meaning"": ""How exact the result is expected to be"",
+      ""kind"": ""continuous"",
+      ""values"": [""exact"", ""rounded"", ""approximate""],
+      ""initial"": ""exact"",
+      ""weight"": 1
+    }
+  ]
+}","Numeric dimensions require two bounds: {""name"": ""precision"", ""meaning"": ""How exact the result is expected to be"", ""kind"": ""continuous"", ""values"": [""exact"", ""rounded"", ""approximate""], ""initial"": ""exact"", ""weight"": 1}",,,,,,,4466,,False
+arithmetic-101-03,scouts_d_2,1,initial,evaluate,,coordinate,100,True,"The solution correctly adds 64 + 90 to get 154, then multiplies by 29 using the distributive property. The calculation 154 × 29 = 4466 is verified by breaking it into 154 × 30 - 154 × 1, which gives 4620 - 154 = 4466. The final answer is correct.",,100,"We are asked to calculate $(64 + 90) \times 29$ exactly.
+
+### Step 1: Perform the addition
+$$
+64 + 90 = 154
+$$
+
+### Step 2: Multiply the result by 29
+$$
+154 \times 29
+$$
+
+We can break this multiplication into simpler parts:
+$$
+154 \times 29 = 154 \times (30 - 1) = 154 \times 30 - 154 \times 1
+$$
+
+Calculate each term:
+$$
+154 \times 30 = 4620
+$$
+$$
+154 \times 1 = 154
+$$
+
+Subtract:
+$$
+4620 - 154 = 4466
+$$
+
+### Step 3: Verify the calculation
+We can also directly compute:
+$$
+154 \times 29 = 4466
+$$
+
+### Final Answer:
+$$
+\boxed{4466}
+$$
+
+FINAL: 4466",3,559,"{""verification depth"": ""medium"", ""calculation method"": ""direct multiplication""}",,"{""verification depth"": 0.5, ""calculation method"": 1.0}",,,,,,,,,,,4466,4466,True
+arithmetic-101-03,scouts_d_2,2,local,evaluate,calculation method: direct multiplication -> breaking into parts,coordinate,100,True,"The solution is correct. The steps are logically sound: 64 + 90 = 154, then 154 × 29 is calculated as 154 × (30 - 1) = 4620 - 154 = 4466. The final answer is accurate.",100,100,"We are given the problem:  
+**Calculate (64 + 90) * 29 exactly.**
+
+### Step 1: Break the problem into parts  
+We can break the calculation into two parts:  
+1. Calculate $ 64 + 90 $  
+2. Multiply the result by 29  
+
+### Step 2: Perform the addition  
+$$
+64 + 90 = 154
+$$
+
+### Step 3: Multiply the result by 29  
+$$
+154 \times 29
+$$
+
+We can break this multiplication into parts for easier calculation:  
+$$
+154 \times 29 = 154 \times (30 - 1) = (154 \times 30) - (154 \times 1)
+$$
+
+### Step 4: Perform the multiplications  
+$$
+154 \times 30 = 4620
+$$
+$$
+154 \times 1 = 154
+$$
+
+### Step 5: Subtract  
+$$
+4620 - 154 = 4466
+$$
+
+### Step 6: Final Answer  
+$$
+\boxed{4466}
+$$
+
+FINAL: 4466",5,927,"{""verification depth"": ""medium"", ""calculation method"": ""breaking into parts""}","{""verification depth"": ""medium"", ""calculation method"": ""direct multiplication""}","{""verification depth"": 0.5, ""calculation method"": 1.0}",0.6,,,,,,,,,,4466,4466,True
+arithmetic-101-03,scouts_d_2,2,local,unscored,calculation method: direct multiplication -> standard algorithm,coordinate,,,,100,100,"We are given the problem:  
+Calculate $(64 + 90) \times 29$ exactly.
+
+### Step 1: Perform the addition inside the parentheses  
+$$
+64 + 90 = 154
+$$
+
+### Step 2: Multiply the result by 29  
+$$
+154 \times 29
+$$
+
+### Step 3: Use the standard algorithm for multiplication  
+We can break this down as:",6,1024,"{""verification depth"": ""medium"", ""calculation method"": ""standard algorithm""}","{""verification depth"": ""medium"", ""calculation method"": ""direct multiplication""}","{""verification depth"": 0.5, ""calculation method"": 1.0}",0.6,,,,,,,,,,4466,,False
+arithmetic-101-04,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,209,"{""verification depth"": ""medium"", ""calculation order"": ""order"", ""exact answer"": ""exact""}",,"{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How thoroughly the solver checks the correctness of intermediate steps"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""calculation order"", ""meaning"": ""Whether the solver follows the order of operations (PEMDAS/BODMAS) or computes left-to-right"", ""kind"": ""ordinal"", ""values"": [""order"", ""left-to-right""], ""initial"": ""order"", ""weight"": 1, ""grid_intervals"": 1}, {""name"": ""exact answer"", ""meaning"": ""Whether the solver ensures the result is an exact integer (no decimal points)"", ""kind"": ""ordinal"", ""values"": [""exact"", ""allow decimals""], ""initial"": ""exact"", ""weight"": 3, ""grid_intervals"": 1}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How thoroughly the solver checks the correctness of intermediate steps"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation order"",
+      ""meaning"": ""Whether the solver follows the order of operations (PEMDAS/BODMAS) or computes left-to-right"",
+      ""kind"": ""ordinal"",
+      ""values"": [""order"", ""left-to-right""],
+      ""initial"": ""order"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""exact answer"",
+      ""meaning"": ""Whether the solver ensures the result is an exact integer (no decimal points)"",
+      ""kind"": ""ordinal"",
+      ""values"": [""exact"", ""allow decimals""],
+      ""initial"": ""exact"",
+      ""weight"": 3
+    }
+  ]
+}",,,,,,,,-538,,False
+arithmetic-101-04,scouts_d_2,1,initial,evaluate,,coordinate,100,True,"The solution correctly applies the order of operations (PEMDAS), performs the multiplication accurately, and then subtracts the result. The final answer is -538, which is an exact integer. The reasoning is sound and the steps are logically correct.",,100,"We are given the problem:  
+**Calculate 34 - 26 * 22 exactly.**
+
+### Step 1: Apply the Order of Operations (PEMDAS/BODMAS)
+
+We must perform multiplication before subtraction.
+
+$$
+34 - (26 \times 22)
+$$
+
+### Step 2: Perform the Multiplication
+
+$$
+26 \times 22 = 572
+$$
+
+### Step 3: Perform the Subtraction
+
+$$
+34 - 572 = -538
+$$
+
+### Step 4: Verify the Calculation
+
+We can check the multiplication again:
+
+$$
+26 \times 22 = (20 + 6) \times 22 = 20 \times 22 + 6 \times 22 = 440 + 132 = 572
+$$
+
+So the multiplication is correct.
+
+Now, subtract:
+
+$$
+34 - 572 = -538
+$$
+
+### Step 5: Ensure the Result is an Exact Integer
+
+The result is an exact integer:  
+$$
+\boxed{-538}
+$$
+
+### Final Answer:
+
+FINAL: -538",3,538,"{""verification depth"": ""medium"", ""calculation order"": ""order"", ""exact answer"": ""exact""}",,"{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",,,,,,,,,,,-538,-538,True
+arithmetic-101-04,scouts_d_2,2,local,evaluate,exact answer: exact -> allow decimals,coordinate,100,True,"The solution correctly applies the order of operations (PEMDAS), performs the multiplication first, and then subtracts. The result is -538, which is an exact integer. The final answer is correct.",100,100,"We are given the problem:  
+**Calculate 34 - 26 * 22 exactly.**
+
+---
+
+### Step 1: Understand the problem  
+We need to evaluate the expression:  
+**34 - 26 * 22**  
+This involves multiplication and subtraction, so we must follow the **order of operations** (PEMDAS/BODMAS), which means we do **multiplication before subtraction**.
+
+---
+
+### Step 2: Perform the multiplication  
+First, calculate:  
+**26 * 22**
+
+We can compute this as:  
+**26 * 22 = 572**
+
+---
+
+### Step 3: Perform the subtraction  
+Now, subtract the result from 34:  
+**34 - 572**
+
+This is a **negative number**, and the result is not an exact integer (since 572 > 34).  
+However, the problem allows for **decimals** in the final answer (as per the ""exact answer: allow decimals"" setting).
+
+So, we compute:  
+**34 - 572 = -538**
+
+---
+
+### Step 4: Final Answer  
+**FINAL: -538**",5,852,"{""verification depth"": ""medium"", ""calculation order"": ""order"", ""exact answer"": ""allow decimals""}","{""verification depth"": ""medium"", ""calculation order"": ""order"", ""exact answer"": ""exact""}","{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",0.5,,,,,,,,,,-538,-538,True
+arithmetic-101-04,scouts_d_2,2,local,unscored,verification depth: medium -> high,coordinate,,,,100,100,"We are given the problem:  
+**Calculate 34 - 26 * 22 exactly.**
+
+---
+
+### Step 1: Apply the order of operations (PEMDAS/BODMAS)  
+We must follow the order of operations, which means we perform multiplication before subtraction.
+
+So, we first compute the multiplication:  
+**26 * 22**
+
+Let's calculate this:  
+**26 * 22 = 572**
+
+---
+
+### Step 2: Perform the subtraction  
+Now, subtract the result from 34:  
+**34 - 572**
+
+This is a negative number:  
+**-538**
+
+---
+
+### Step 3: Verify the calculation  
+We can verify by rechecking the multiplication and subtraction:
+
+- **26 * 22 = 572",6,1024,"{""verification depth"": ""high"", ""calculation order"": ""order"", ""exact answer"": ""exact""}","{""verification depth"": ""medium"", ""calculation order"": ""order"", ""exact answer"": ""exact""}","{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",0.16666666666666666,,,,,,,,,,-538,,False
+arithmetic-101-04,scouts_d,1,initial,evaluate,,0,100,True,"The proposed solution is correct. The calculation follows the order of operations (PEMDAS): multiplication before subtraction. 26 * 22 = 572, and 34 - 572 = -538.",,100,FINAL: 34 - 26 * 22 = 34 - 572 = -538,2,95,,,,,,,,,,,,,,-538,-538,True
+arithmetic-101-04,scouts_d,2,local,evaluate,continue,0,100,True,"The solution is correct. The multiplication 26 × 22 = 572 is correct, and 34 - 572 = -538 is also correct.",100,100,"Direction: Recompute the multiplication and subtraction correctly.
+
+Proposed solution:  
+34 - (26 × 22)  
+First, compute the multiplication:  
+26 × 22 = 572  
+Then, subtract:  
+34 - 572 = -538  
+
+Final: -538",4,223,,,,,,,,,,,,,,-538,-538,True
+arithmetic-101-04,scouts_d,2,local,evaluate,reverse,0,100,True,"The solution correctly applies the order of operations (PEMDAS/BODMAS) and computes 26 * 22 = 572, then 34 - 572 = -538. The final result is correct.",100,100,"The main assumption in the current solution is that multiplication is performed before subtraction, which is correct according to the order of operations (PEMDAS/BODMAS). However, the calculation was done incorrectly:  
+26 * 22 = 572, and 34 - 572 = -538.  
+
+This is correct, but the question asks us to **reverse** the approach if appropriate. Since the calculation is correct, we should **not** reverse it.  
+
+Final: 34 - 26 * 22 = -538",6,413,,,,,,,,,,,,,,-538,-538,True
+arithmetic-101-04,scouts_d,2,local,evaluate,independent,0,100,True,"The solution correctly applies the order of operations (PEMDAS) and computes 26 * 22 = 572, then subtracts from 34 to get -538. The final result is correct.",100,100,"Proposed solution:  
+We can use the order of operations (PEMDAS) to solve this expression.  
+First, calculate the multiplication:  
+26 * 22 = 572  
+Then subtract from 34:  
+34 - 572 = -538  
+
+Final: -538",8,548,,,,,,,,,,,,,,-538,-538,True
+arithmetic-101-04,scouts_d,2,local,evaluate,challenge,0,100,True,"The proposed solution correctly identifies the order of operations error, and the final answer is computed correctly as -538.",100,100,"The proposed solution incorrectly applies the order of operations by subtracting 26 * 22 from 34 instead of performing the multiplication first. The correct order of operations requires that multiplication be performed before subtraction.
+
+**Weakened inference:** ""34 - 26 * 22 = 34 - 572"" is incorrect because multiplication should be done before subtraction.
+
+**Correct inference:** ""34 - (26 * 22) = 34 - 572"" is still incorrect, but the error is in the interpretation of the order of operations. The correct calculation should be:
+
+**Correct calculation:**  
+First, compute the multiplication: 26 * 22 = 572  
+Then, subtract: 34 - 572 = -538
+
+**Final Answer:**  
+FINAL: -538",10,772,,,,,,,,,,,,,,-538,-538,True
+arithmetic-101-04,scouts_d,2,local,evaluate,decompose,0,100,True,"The solution correctly follows the order of operations (PEMDAS): multiplication before subtraction. The calculation $ 26 	imes 22 = 572 $ is correct, and $ 34 - 572 = -538 $ is also correct.",100,100,"Direction: First, calculate the multiplication before subtracting.  
+Subproblem 1: Calculate $ 26 \times 22 $.  
+Subproblem 2: Subtract the result from 34.  
+Final: $ 34 - (26 \times 22) = 34 - 572 = -538 $
+
+FINAL: -538",12,927,,,,,,,,,,,,,,-538,-538,True
+arithmetic-101-04,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,127,,,,,,,Attempt 1,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""a"",
+    ""b""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint_1"",
+      ""coefficients"": [
+        34,
+        -26,
+        22
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""objective_1"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [
+      0,
+      0,
+      0
+    ]
+  }
+}",,,,,0,-538,,False
+arithmetic-101-04,scouts_d_3,1,formal,formalization_rejected,,formal,,,,,,,1,127,,,,,,,Coefficient count must match variable count,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""a"",
+    ""b""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint_1"",
+      ""coefficients"": [
+        34,
+        -26,
+        22
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""objective_1"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [
+      0,
+      0,
+      0
+    ]
+  }
+}",,,,,0,-538,,False
+arithmetic-101-04,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,2,325,,,,,,,Attempt 2,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""a"",
+    ""b"",
+    ""c""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint_1"",
+      ""coefficients"": [1, -1, 0],
+      ""relation"": "">="",
+      ""rhs"": 34
+    },
+    {
+      ""name"": ""constraint_2"",
+      ""coefficients"": [0, 1, -44],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint_3"",
+      ""coefficients"": [0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""objective"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [0, 0, 0]
+  }
+}",,,,,0,-538,,False
+arithmetic-101-04,scouts_d_3,1,formal,formalization_unsupported,,formal,,,,,,,2,325,,,,,,,Finite variable bounds cannot be derived from the supplied resource constraints,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""a"",
+    ""b"",
+    ""c""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint_1"",
+      ""coefficients"": [1, -1, 0],
+      ""relation"": "">="",
+      ""rhs"": 34
+    },
+    {
+      ""name"": ""constraint_2"",
+      ""coefficients"": [0, 1, -44],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint_3"",
+      ""coefficients"": [0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""objective"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [0, 0, 0]
+  }
+}",,,,,0,-538,,False
+arithmetic-101-04,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,2,325,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,-538,,False
+arithmetic-101-04,scouts_d_3,1,space,discover,,coordinate,,,,,,,3,533,"{""verification depth"": ""medium"", ""calculation order"": ""pemdas"", ""exact answer"": ""exact""}",,"{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How thoroughly the solver checks the correctness of intermediate steps"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""calculation order"", ""meaning"": ""Whether the solver follows the order of operations (PEMDAS) or computes left to right"", ""kind"": ""ordinal"", ""values"": [""order"", ""pemdas""], ""initial"": ""pemdas"", ""weight"": 1, ""grid_intervals"": 1}, {""name"": ""exact answer"", ""meaning"": ""Whether the solver ensures the result is an exact integer (no decimal points)"", ""kind"": ""ordinal"", ""values"": [""exact"", ""approximate""], ""initial"": ""exact"", ""weight"": 3, ""grid_intervals"": 1}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How thoroughly the solver checks the correctness of intermediate steps"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation order"",
+      ""meaning"": ""Whether the solver follows the order of operations (PEMDAS) or computes left to right"",
+      ""kind"": ""ordinal"",
+      ""values"": [""order"", ""pemdas""],
+      ""initial"": ""pemdas"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""exact answer"",
+      ""meaning"": ""Whether the solver ensures the result is an exact integer (no decimal points)"",
+      ""kind"": ""ordinal"",
+      ""values"": [""exact"", ""approximate""],
+      ""initial"": ""exact"",
+      ""weight"": 3
+    }
+  ]
+}",,,,,,,,-538,,False
+arithmetic-101-04,scouts_d_3,1,initial,evaluate,,coordinate,100,True,"The solution correctly applies the order of operations (PEMDAS) and computes the result accurately. The multiplication 26 × 22 = 572 is correct, and 34 - 572 = -538 is also correct. The final answer is exact and matches the expected result.",,100,"We are given the problem:  
+**Calculate 34 - 26 * 22 exactly.**
+
+### Step 1: Understand the problem
+We need to compute the expression:  
+**34 - (26 × 22)**  
+This involves multiplication and subtraction.
+
+### Step 2: Apply the order of operations (PEMDAS)
+We must perform the multiplication **before** the subtraction, as multiplication has higher precedence than addition or subtraction.
+
+### Step 3: Perform the multiplication
+26 × 22  
+We can compute this as:  
+26 × 22 = (20 + 6) × 22 = 20×22 + 6×22 = 440 + 132 = **572**
+
+### Step 4: Perform the subtraction
+34 - 572 = **-538**
+
+### Step 5: Verify the result
+- The multiplication was done correctly: 26 × 22 = 572  
+- The subtraction was performed correctly: 34 - 572 = -538  
+- The result is an exact integer.
+
+### Final Answer:
+FINAL: -538",5,872,"{""verification depth"": ""medium"", ""calculation order"": ""pemdas"", ""exact answer"": ""exact""}",,"{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",,,,,,,,,,,-538,-538,True
+arithmetic-101-04,scouts_d_3,2,local,unscored,exact answer: exact -> approximate,coordinate,,,,100,100,"Problem: Calculate 34 - 26 * 22 exactly.
+
+Settings:
+- verification depth: medium  
+- calculation order: pemdas  
+- exact answer: approximate  
+
+Solution:
+1. Apply the order of operations (PEMDAS): multiplication comes before subtraction.
+2. Perform the multiplication first: $ 26 \times 22 $.
+   - $ 26 \times 22 = 572 $
+3. Now perform the subtraction: $ 34 - 572 $.
+   - $ 34 - 572 = -538 $
+
+Verification:
+- The multiplication was done correctly: $ 26 \times 22 = 572 $
+- The",6,1024,"{""verification depth"": ""medium"", ""calculation order"": ""pemdas"", ""exact answer"": ""approximate""}","{""verification depth"": ""medium"", ""calculation order"": ""pemdas"", ""exact answer"": ""exact""}","{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",0.5,,,,,,,,,,-538,,False
+arithmetic-101-05,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,189,"{""verification depth"": ""medium"", ""calculation strategy"": ""direct""}",,"{""verification depth"": 0.5, ""calculation strategy"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How thoroughly the solution is checked for correctness"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""calculation strategy"", ""meaning"": ""The method used to perform the arithmetic operations"", ""kind"": ""ordinal"", ""values"": [""direct"", ""stepwise"", ""optimized""], ""initial"": ""direct"", ""weight"": 1, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How thoroughly the solution is checked for correctness"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation strategy"",
+      ""meaning"": ""The method used to perform the arithmetic operations"",
+      ""kind"": ""ordinal"",
+      ""values"": [""direct"", ""stepwise"", ""optimized""],
+      ""initial"": ""direct"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""precision"",
+      ""meaning"": ""The level of exactness required in the result"",
+      ""kind"": ""continuous"",
+      ""values"": [""exact"", ""rounded""],
+      ""initial"": ""exact"",
+      ""weight"": 3
+    }
+  ]
+}","could not convert string to float: 'exact': {""name"": ""precision"", ""meaning"": ""The level of exactness required in the result"", ""kind"": ""continuous"", ""values"": [""exact"", ""rounded""], ""initial"": ""exact"", ""weight"": 3}",,,,,,,-1548,,False
+arithmetic-101-05,scouts_d_2,1,initial,evaluate,,coordinate,100,True,"The solution is correct. The calculation (26 - 62) = -36 is correct, and -36 × 43 = -1548 is also correct.",,100,"We are asked to calculate $(26 - 62) \times 43$ exactly.
+
+### Step-by-step calculation:
+
+1. Compute the difference inside the parentheses:
+   $$
+   26 - 62 = -36
+   $$
+
+2. Multiply the result by 43:
+   $$
+   -36 \times 43
+   $$
+
+3. Perform the multiplication:
+   $$
+   -36 \times 43 = -1548
+   $$
+
+### Final Answer:
+FINAL: -1548",3,367,"{""verification depth"": ""medium"", ""calculation strategy"": ""direct""}",,"{""verification depth"": 0.5, ""calculation strategy"": 0.5}",,,,,,,,,,,-1548,-1548,True
+arithmetic-101-05,scouts_d_2,2,local,evaluate,verification depth: medium -> high,coordinate,100,True,"The solution is correct. The steps are logically sound: 26 - 62 = -36, then -36 × 43 = -1548. The final answer is accurate.",100,100,"We are asked to calculate $(26 - 62) \times 43$ exactly.
+
+### Step 1: Perform the subtraction
+$$
+26 - 62 = -36
+$$
+
+### Step 2: Multiply the result by 43
+$$
+-36 \times 43
+$$
+
+We can break this multiplication into simpler parts:
+$$
+-36 \times 43 = -(36 \times 43)
+$$
+
+Now compute $36 \times 43$:
+$$
+36 \times 43 = (30 + 6) \times 43 = 30 \times 43 + 6 \times 43
+$$
+$$
+= 1290 + 258 = 1548
+$$
+
+So,
+$$
+-36 \times 43 = -1548
+$$
+
+### Step 3: Final Answer
+$$
+\boxed{-1548}
+$$
+
+FINAL: -1548",5,655,"{""verification depth"": ""high"", ""calculation strategy"": ""direct""}","{""verification depth"": ""medium"", ""calculation strategy"": ""direct""}","{""verification depth"": 0.5, ""calculation strategy"": 0.5}",0.3333333333333333,,,,,,,,,,-1548,-1548,True
+arithmetic-101-05,scouts_d_2,2,local,evaluate,verification depth: medium -> low,coordinate,100,True,"The solution is correct. The calculation follows proper arithmetic steps: 26 - 62 = -36, then -36 × 43 = -1548. The verification method also confirms the result.",100,100,"We are asked to calculate $(26 - 62) \times 43$ exactly.
+
+### Step 1: Perform the subtraction
+$$
+26 - 62 = -36
+$$
+
+### Step 2: Multiply the result by 43
+$$
+-36 \times 43 = -1548
+$$
+
+### Check the calculation with a different method (for verification depth: high):
+We can verify by breaking down the multiplication:
+$$
+-36 \times 43 = -(36 \times 43)
+$$
+$$
+36 \times 43 = (30 + 6) \times 43 = 30 \times 43 + 6 \times 43
+$$
+$$
+30 \times 43 = 1290, \quad 6 \times 43 = 258
+$$
+$$
+1290 + 258 = 1548
+$$
+$$
+-36 \times 43 = -1548
+$$
+
+### Final Answer:
+FINAL: -1548",7,968,"{""verification depth"": ""low"", ""calculation strategy"": ""direct""}","{""verification depth"": ""medium"", ""calculation strategy"": ""direct""}","{""verification depth"": 0.5, ""calculation strategy"": 0.5}",0.3333333333333333,,,,,,,,,,-1548,-1548,True
+arithmetic-101-05,scouts_d_2,2,local,unscored,calculation strategy: direct -> stepwise,coordinate,,,,100,100,"We are asked to calculate $(26 - 62) \times 43$ exactly.
+
+### Step-by-step Calculation:
+
+1. **Perform the subtraction inside the parentheses:**
+   $$
+   26 - 62 = -36
+   $$",8,1024,"{""verification depth"": ""medium"", ""calculation strategy"": ""stepwise""}","{""verification depth"": ""medium"", ""calculation strategy"": ""direct""}","{""verification depth"": 0.5, ""calculation strategy"": 0.5}",0.16666666666666666,,,,,,,,,,-1548,,False
+arithmetic-101-05,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,190,,,,,,,Attempt 1,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""term1"",
+    ""term2"",
+    ""multiplier""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint1"",
+      ""coefficients"": [
+        -36,
+        26,
+        -62,
+        43
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint2"",
+      ""coefficients"": [
+        1,
+        0,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""objective"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}",,,,,0,-1548,,False
+arithmetic-101-05,scouts_d_3,1,formal,formalization_rejected,,formal,,,,,,,1,190,,,,,,,Coefficient count must match variable count,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""term1"",
+    ""term2"",
+    ""multiplier""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint1"",
+      ""coefficients"": [
+        -36,
+        26,
+        -62,
+        43
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint2"",
+      ""coefficients"": [
+        1,
+        0,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""objective"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}",,,,,0,-1548,,False
+arithmetic-101-05,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,2,386,,,,,,,Attempt 2,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""term1"",
+    ""term2"",
+    ""multiplier""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint1"",
+      ""coefficients"": [1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint2"",
+      ""coefficients"": [1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint3"",
+      ""coefficients"": [1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""result"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [0, 0, 1]
+  }
+}",,,,,0,-1548,,False
+arithmetic-101-05,scouts_d_3,1,formal,formalization_unsupported,,formal,,,,,,,2,386,,,,,,,Finite variable bounds cannot be derived from the supplied resource constraints,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""term1"",
+    ""term2"",
+    ""multiplier""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint1"",
+      ""coefficients"": [1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint2"",
+      ""coefficients"": [1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint3"",
+      ""coefficients"": [1, 1, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""result"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [0, 0, 1]
+  }
+}",,,,,0,-1548,,False
+arithmetic-101-05,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,2,386,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,-1548,,False
+arithmetic-101-05,scouts_d_3,1,space,discover,,coordinate,,,,,,,3,571,"{""verification depth"": ""medium"", ""calculation strategy"": ""direct"", ""exact answer requirement"": ""required""}",,"{""verification depth"": 0.5, ""calculation strategy"": 0.5, ""exact answer requirement"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How thoroughly the solution is verified"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""calculation strategy"", ""meaning"": ""The method used to perform the calculation"", ""kind"": ""ordinal"", ""values"": [""direct"", ""stepwise"", ""optimized""], ""initial"": ""direct"", ""weight"": 1, ""grid_intervals"": 2}, {""name"": ""exact answer requirement"", ""meaning"": ""Whether the answer must be exact"", ""kind"": ""ordinal"", ""values"": [""required"", ""optional""], ""initial"": ""required"", ""weight"": 3, ""grid_intervals"": 1}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How thoroughly the solution is verified"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation strategy"",
+      ""meaning"": ""The method used to perform the calculation"",
+      ""kind"": ""ordinal"",
+      ""values"": [""direct"", ""stepwise"", ""optimized""],
+      ""initial"": ""direct"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""exact answer requirement"",
+      ""meaning"": ""Whether the answer must be exact"",
+      ""kind"": ""ordinal"",
+      ""values"": [""required"", ""optional""],
+      ""initial"": ""required"",
+      ""weight"": 3
+    }
+  ]
+}",,,,,,,,-1548,,False
+arithmetic-101-05,scouts_d_3,1,initial,evaluate,,coordinate,100,True,"The solution is correct. The steps are accurate: 26 - 62 = -36, then -36 × 43 = -1548.",,100,"We are given the expression:
+
+$$
+(26 - 62) \times 43
+$$
+
+### Step 1: Perform the subtraction inside the parentheses
+$$
+26 - 62 = -36
+$$
+
+### Step 2: Multiply the result by 43
+$$
+-36 \times 43
+$$
+
+### Step 3: Perform the multiplication
+$$
+-36 \times 43 = -1548
+$$
+
+### Final Answer:
+$$
+\boxed{-1548}
+$$
+
+FINAL: -1548",5,754,"{""verification depth"": ""medium"", ""calculation strategy"": ""direct"", ""exact answer requirement"": ""required""}",,"{""verification depth"": 0.5, ""calculation strategy"": 0.5, ""exact answer requirement"": 1.0}",,,,,,,,,,,-1548,-1548,True
+arithmetic-101-05,scouts_d_3,2,local,evaluate,exact answer requirement: required -> optional,coordinate,0,False,"{
+  ""check"": ""The solution correctly performs the subtraction $26",100,100,"We are asked to calculate $(26 - 62) \times 43$ exactly.
+
+### Step 1: Perform the subtraction
+$$
+26 - 62 = -36
+$$
+
+### Step 2: Multiply the result by 43
+$$
+-36 \times 43
+$$
+
+We can compute this as:
+$$
+-36 \times 43 = -(36 \times 43)
+$$
+
+Now compute $36 \times 43$:
+$$
+36 \times 43 = (30 + 6) \times 43 = 30 \times 43 + 6 \times 43
+$$
+$$
+= 1290 + 258 = 1548
+$$
+
+So:
+$$
+-36 \times 43 = -1548
+$$
+
+### Step 3: Verify the calculation
+We can verify by directly computing:
+$$
+-36 \times 43 = -1548
+$$
+
+### Final Answer:
+$$
+\boxed{-1548}
+$$
+
+FINAL: -1548",7,1024,"{""verification depth"": ""medium"", ""calculation strategy"": ""direct"", ""exact answer requirement"": ""optional""}","{""verification depth"": ""medium"", ""calculation strategy"": ""direct"", ""exact answer requirement"": ""required""}","{""verification depth"": 0.5, ""calculation strategy"": 0.5, ""exact answer requirement"": 1.0}",0.5,,,,,,,,,,-1548,-1548,True
+arithmetic-101-05,scouts_d,1,initial,evaluate,,0,100,True,Calculate (26 - 62) * 43:,,100,Final: -186,2,38,,,,,,,,,,,,,,-1548,-186,False
+arithmetic-101-05,scouts_d,2,local,evaluate,continue,0,100,True,The proposed solution correctly computes $ (26 - 62) 	imes 43 $ as $ -1548 $.,100,100,"Direction: Continue the current approach and independently recompute its result.
+
+Proposed solution:
+First, calculate the subtraction:  
+$ 26 - 62 = -36 $
+
+Next, multiply by 43:  
+$ -36 \times 43 $
+
+Breakdown:  
+$ -36 \times 40 = -1440 $  
+$ -36 \times 3 = -108 $  
+$ -1440 - 108 = -1548 $
+
+Final:  
+FINAL: -1548",4,205,,,,,,,,,,,,,,-1548,-1548,True
+arithmetic-101-05,scouts_d,2,local,evaluate,reverse,0,100,True,The proposed solution correctly calculates $26 - 62 = -36$ and then multiplies by 43 to get $-36 	imes 43 = -1548$. The final result is correct.,100,100,"The proposed solution assumes that $(26 - 62) \times 43 = -186$, but let's re-evaluate this step-by-step.
+
+First, calculate the difference:
+$$
+26 - 62 = -36
+$$
+
+Then multiply by 43:
+$$
+-36 \times 43 = -1548
+$$
+
+So the correct result is:
+$$
+-1548
+$$
+
+Final: -1548",6,377,,,,,,,,,,,,,,-1548,-1548,True
+arithmetic-101-05,scouts_d,2,local,evaluate,independent,0,100,True,"The solution is correct. The calculation of $26 - 62 = -36$ is accurate, then $-36 	imes 43 = -1548$ is correctly computed using the distributive property. The final result is accurate.",100,100,"To calculate $(26 - 62) \times 43$ accurately, we can follow these steps:
+
+1. **Compute the subtraction inside the parentheses:**
+   $$
+   26 - 62 = -36
+   $$
+
+2. **Multiply the result by 43:**
+   $$
+   -36 \times 43
+   $$
+
+3. **Break down the multiplication for clarity:**
+   $$
+   -36 \times 43 = -(36 \times 43)
+   $$
+
+4. **Calculate $36 \times 43$:**
+   $$
+   36 \times 43 = (30 \times 43) + (6 \times 43) = 1290 + 258 = 1548
+   $$
+
+5. **Apply the negative sign:**
+   $$
+   -(1548) = -1548
+   $$
+
+**Final: -1548**  
+FINAL: -1548",8,680,,,,,,,,,,,,,,-1548,-1548,True
+arithmetic-101-05,scouts_d,2,local,evaluate,challenge,0,100,True,Independent check: The calculation is correct. The steps are valid. The final result is -1548.,100,100,"The proposed solution was:  
+Final: -186
+
+The weakest inference in the solution is the step where it assumes the result of (26 - 62) * 43 is -186 without verifying the arithmetic. This is incorrect because:
+
+- 26 - 62 = -36  
+- -36 * 43 = -1548
+
+So the correct result should be -1548.
+
+Proposed solution:  
+Final: -1548
+
+Evidence:  
+- 26 - 62 = -36  
+- -36 * 43 = -1548  
+
+FINAL: -1548",10,867,,,,,,,,,,,,,,-1548,-1548,True
+arithmetic-101-06,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,199,"{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""mathematical rules"": ""basic arithmetic""}",,"{""verification depth"": 0.5, ""calculation steps"": 0.5, ""mathematical rules"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How thoroughly the solution is checked for correctness"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""calculation steps"", ""meaning"": ""How the problem is broken down into steps"", ""kind"": ""ordinal"", ""values"": [""sequential"", ""parallel"", ""chunked""], ""initial"": ""sequential"", ""weight"": 1, ""grid_intervals"": 2}, {""name"": ""mathematical rules"", ""meaning"": ""Which mathematical rules are applied"", ""kind"": ""categorical"", ""values"": [""basic arithmetic"", ""algebraic manipulation"", ""order of operations""], ""initial"": ""basic arithmetic"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How thoroughly the solution is checked for correctness"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation steps"",
+      ""meaning"": ""How the problem is broken down into steps"",
+      ""kind"": ""ordinal"",
+      ""values"": [""sequential"", ""parallel"", ""chunked""],
+      ""initial"": ""sequential"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""mathematical rules"",
+      ""meaning"": ""Which mathematical rules are applied"",
+      ""kind"": ""categorical"",
+      ""values"": [""basic arithmetic"", ""algebraic manipulation"", ""order of operations""],
+      ""initial"": ""basic arithmetic"",
+      ""weight"": 3
+    }
+  ]
+}",,,,,,,,183844,,False
+arithmetic-101-06,scouts_d_2,1,initial,evaluate,,coordinate,100,True,"The solution is correct. The steps are properly executed: 56×28=1568, 1568−10=1558, 57+61=118, 1558×118=183844.",,100,"We are given the expression:
+
+$$
+(56 \times 28 - 10) \times (57 + 61)
+$$
+
+### Step 1: Compute the first part of the expression
+$$
+56 \times 28 = 1568
+$$
+$$
+1568 - 10 = 1558
+$$
+
+### Step 2: Compute the second part of the expression
+$$
+57 + 61 = 118
+$$
+
+### Step 3: Multiply the results from Step 1 and Step 2
+$$
+1558 \times 118
+$$
+
+We can compute this step-by-step:
+
+$$
+1558 \times 100 = 155800
+$$
+$$
+1558 \times 18 = 28044
+$$
+$$
+155800 + 28044 = 183844
+$$
+
+### Final Answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",3,531,"{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""mathematical rules"": ""basic arithmetic""}",,"{""verification depth"": 0.5, ""calculation steps"": 0.5, ""mathematical rules"": 1.0}",,,,,,,,,,,183844,183844,True
+arithmetic-101-06,scouts_d_2,2,local,evaluate,mathematical rules: basic arithmetic -> algebraic manipulation,coordinate,100,True,"The solution correctly evaluates the expression step-by-step. The first part, $56 	imes 28 - 10$, is computed as 1558. The second part, $57 + 61$, is 118. Then, $1558 	imes 118$ is computed as 183844. The final answer is correct.",100,100,"We are given the expression:
+
+$$
+(56 \times 28 - 10) \times (57 + 61)
+$$
+
+### Step 1: Evaluate the first part of the expression
+
+$$
+56 \times 28
+$$
+
+We can compute this as:
+
+$$
+56 \times 28 = 1568
+$$
+
+Now subtract 10:
+
+$$
+1568 - 10 = 1558
+$$
+
+### Step 2: Evaluate the second part of the expression
+
+$$
+57 + 61 = 118
+$$
+
+### Step 3: Multiply the two results
+
+$$
+1558 \times 118
+$$
+
+We can compute this using the distributive property:
+
+$$
+1558 \times 118 = 1558 \times (120 - 2) = (1558 \times 120) - (1558 \times 2)
+$$
+
+First, compute $1558 \times 120$:
+
+$$
+1558 \times 120 = 1558 \times 100 + 1558 \times 20 = 155800 + 31160 = 186960
+$$
+
+Next, compute $1558 \times 2 = 3116$
+
+Now subtract:
+
+$$
+186960 - 3116 = 183844
+$$
+
+### Final Answer:
+
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",5,1010,"{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""mathematical rules"": ""algebraic manipulation""}","{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""mathematical rules"": ""basic arithmetic""}","{""verification depth"": 0.5, ""calculation steps"": 0.5, ""mathematical rules"": 1.0}",0.5,,,,,,,,,,183844,183844,True
+arithmetic-101-06,scouts_d_2,2,local,unscored,mathematical rules: basic arithmetic -> order of operations,coordinate,,,,100,100,"We are given the expression:
+
+$$
+(56 \times",6,1024,"{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""mathematical rules"": ""order of operations""}","{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""mathematical rules"": ""basic arithmetic""}","{""verification depth"": 0.5, ""calculation steps"": 0.5, ""mathematical rules"": 1.0}",0.5,,,,,,,,,,183844,,False
+arithmetic-101-06,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,148,,,,,,,Attempt 1,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""x1"",
+    ""x2""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint_1"",
+      ""coefficients"": [56, -10],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint_2"",
+      ""coefficients"": [57, 61],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""objective"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [0, 0]
+  }
+}",,,,,0,183844,,False
+arithmetic-101-06,scouts_d_3,1,formal,formalization_unsupported,,formal,,,,,,,1,148,,,,,,,Finite variable bounds cannot be derived from the supplied resource constraints,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""x1"",
+    ""x2""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint_1"",
+      ""coefficients"": [56, -10],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint_2"",
+      ""coefficients"": [57, 61],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""objective"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [0, 0]
+  }
+}",,,,,0,183844,,False
+arithmetic-101-06,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,1,148,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,183844,,False
+arithmetic-101-06,scouts_d_3,1,space,discover,,coordinate,,,,,,,2,347,"{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""mathematical rules"": ""basic arithmetic""}",,"{""verification depth"": 0.5, ""calculation steps"": 0.5, ""mathematical rules"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How thoroughly the solution is checked for correctness"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""calculation steps"", ""meaning"": ""How the problem is broken down into steps"", ""kind"": ""ordinal"", ""values"": [""sequential"", ""parallel"", ""chunked""], ""initial"": ""sequential"", ""weight"": 1, ""grid_intervals"": 2}, {""name"": ""mathematical rules"", ""meaning"": ""Which mathematical rules are applied"", ""kind"": ""categorical"", ""values"": [""basic arithmetic"", ""algebraic manipulation"", ""order of operations""], ""initial"": ""basic arithmetic"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How thoroughly the solution is checked for correctness"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation steps"",
+      ""meaning"": ""How the problem is broken down into steps"",
+      ""kind"": ""ordinal"",
+      ""values"": [""sequential"", ""parallel"", ""chunked""],
+      ""initial"": ""sequential"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""mathematical rules"",
+      ""meaning"": ""Which mathematical rules are applied"",
+      ""kind"": ""categorical"",
+      ""values"": [""basic arithmetic"", ""algebraic manipulation"", ""order of operations""],
+      ""initial"": ""basic arithmetic"",
+      ""weight"": 3
+    }
+  ]
+}",,,,,,,,183844,,False
+arithmetic-101-06,scouts_d_3,1,initial,evaluate,,coordinate,100,True,"The solution correctly follows the order of operations. It computes $56 	imes 28 = 1568$, subtracts 10 to get 1558, computes $57 + 61 = 118$, and then multiplies 1558 × 118 to get 183844. The final result is correct.",,100,"### Problem:
+Calculate $(56 \times 28 - 10) \times (57 + 61)$ exactly.
+
+---
+
+### Reasoning Settings:
+- **Verification depth: medium**  
+  We will check the calculation step-by-step and verify the final result.
+- **Calculation steps: sequential**  
+  We will break the problem into smaller steps and compute them in order.
+- **Mathematical rules: basic arithmetic**  
+  We will apply basic arithmetic operations (multiplication, subtraction, addition) and follow the order of operations.
+
+---
+
+### Step-by-Step Solution:
+
+1. **Compute $56 \times 28$:**  
+   $$
+   56 \times 28 = 1568
+   $$
+
+2. **Subtract 10 from the result:**  
+   $$
+   1568 - 10 = 1558
+   $$
+
+3. **Compute $57 + 61$:**  
+   $$
+   57 + 61 = 118
+   $$
+
+4. **Multiply the two results:**  
+   $$
+   1558 \times 118
+   $$
+
+   To compute this, we can break it down:
+   $$
+   1558 \times 118 = 1558 \times (120 - 2) = (1558 \times 120) - (1558 \times 2)
+   $$
+
+   - $1558 \times 120 = 186,960$
+   - $1558 \times 2 = 3116$
+
+   So,
+   $$
+   186,960 - 3,116 = 183,844
+   $$
+
+---
+
+### Final Answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",4,879,"{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""mathematical rules"": ""basic arithmetic""}",,"{""verification depth"": 0.5, ""calculation steps"": 0.5, ""mathematical rules"": 1.0}",,,,,,,,,,,183844,183844,True
+arithmetic-101-06,scouts_d_3,2,local,unscored,mathematical rules: basic arithmetic -> algebraic manipulation,coordinate,,,,100,100,"We are given the expression:
+
+$$
+(56 \times 28 - 10) \times (57 + 61)
+$$
+
+### Step 1: Evaluate the first part of the expression
+$$
+56 \times 28 = 1568
+$$
+$$
+1568 - 10 = 1558
+$$
+
+### Step 2: Evaluate the second part of the expression
+$$
+57 + 61 = 118
+$$
+
+### Step 3: Multiply the results from Step 1 and Step 2
+$$
+1558 \times 118
+$$
+
+To",5,1024,"{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""mathematical rules"": ""algebraic manipulation""}","{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""mathematical rules"": ""basic arithmetic""}","{""verification depth"": 0.5, ""calculation steps"": 0.5, ""mathematical rules"": 1.0}",0.5,,,,,,,,,,183844,,False
+arithmetic-101-06,scouts_d,1,initial,evaluate,,0,100,True,"The solution correctly breaks down the problem into steps, computes each part accurately, and performs the final multiplication correctly. The result, 183844, is verified through proper arithmetic and step-by-step computation. The final answer is correct.",,100,"First, calculate each part of the expression step by step.
+
+1. Calculate $ 56 \times 28 $:
+$$
+56 \times 28 = 1568
+$$
+
+2. Subtract 10:
+$$
+1568 - 10 = 1558
+$$
+
+3. Calculate $ 57 + 61 $:
+$$
+57 + 61 = 118
+$$
+
+4. Multiply the results:
+$$
+1558 \times 118
+$$
+
+Now compute $ 1558 \times 118 $:
+
+Break it down:
+$$
+1558 \times 118 = 1558 \times (100 + 18) = 1558 \times 100 + 1558 \times 18
+$$
+$$
+= 155800 + (1558 \times 18)
+$$
+
+Calculate $ 1558 \times 18 $:
+$$
+1558 \times 18 = 28044
+$$
+
+Add:
+$$
+155800 + 28044 = 183844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",2,376,,,,,,,,,,,,,,183844,183844,True
+arithmetic-101-06,scouts_d,2,local,evaluate,continue,0,100,True,The solution correctly computes each step and arrives at the final result of 183844. The steps are accurate and the arithmetic is correct.,100,100,"To recompute the expression:
+
+$$
+(56 \times 28 - 10) \times (57 + 61)
+$$
+
+Step 1: Compute $ 56 \times 28 $:
+$$
+56 \times 28 = 1568
+$$
+
+Step 2: Subtract 10:
+$$
+1568 - 10 = 1558
+$$
+
+Step 3: Compute $ 57 + 61 $:
+$$
+57 + 61 = 118
+$$
+
+Step 4: Multiply the results:
+$$
+1558 \times 118
+$$
+
+Break it down:
+$$
+1558 \times 118 = 1558 \times (100 + 18) = 1558 \times 100 + 1558 \times 18
+$$
+$$
+= 155800 + 28044 = 183844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+FINAL: 183844",4,687,,,,,,,,,,,,,,183844,183844,True
+arithmetic-101-06,scouts_d,2,local,evaluate,reverse,0,0,False,"{
+  ""check"": ""The solution correctly computes the final multiplication using an efficient method: $ 1558 \times 118 = 1558 \times (120 - 2) = 186960 -",100,100,"The current approach correctly breaks down the problem into manageable parts and computes the result step-by-step. However, the final step involves multiplying 1558 × 118, which is a large multiplication. Instead of breaking it into 1558 × 100 + 1558 × 18, we can use a more efficient method for verification.
+
+Let’s compute $ 1558 \times 118 $ directly:
+
+$$
+1558 \times 118 = 1558 \times (120 - 2) = 1558 \times 120 - 1558 \times 2
+$$
+$$
+= 187,  1558 \times 120 = 186,960
+$$
+$$
+1558 \times 2 = 3116
+$$
+$$
+186,960 - 3,116 = 183,844
+$$
+
+Final answer:
+$$
+\boxed{183844}
+$$
+
+**Direction:** Reconsider the approach by using a more efficient method for the final multiplication, and the solution is correct.  
+**Final:** 183844",6,1024,,,,,,,,,,,,,,183844,183844,True
+arithmetic-101-07,scouts_d,1,initial,evaluate,,0,100,True,"The solution correctly breaks down the problem into steps, computes each part accurately, and arrives at the final result of 64430. The arithmetic is correct, and the final answer is accurate.",,100,"First, calculate each part of the expression step by step:
+
+1. $ 29 \times 16 = 464 $
+2. $ 464 - 85 = 379 $
+3. $ 81 + 89 = 170 $
+4. Multiply the results: $ 379 \times 170 $
+
+Now compute $ 379 \times 170 $:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",2,229,,,,,,,,,,,,,,64430,64430,True
+arithmetic-101-07,scouts_d,2,local,evaluate,continue,0,100,True,"The proposed solution correctly applies the distributive property to compute $ 379 	imes 170 $, resulting in $ 64430 $. The final answer is accurate and consistent with the problem statement. The reasoning is sound and the result is correct.",100,100,"**Proposed Solution:**
+
+Let's recompute $ 379 \times 170 $ using a different method to verify the result.
+
+We can use the distributive property again:
+
+$$
+379 \times 170 = 379 \times (17 \times 10) = (379 \times 17) \times 10
+$$
+
+First, compute $ 379 \times 17 $:
+
+$$
+379 \times 17 = 379 \times (10 + 7) = (379 \times 10) + (379 \times 7) = 3790 + 2653 = 6443
+$$
+
+Now multiply by 10:
+
+$$
+6443 \times 10 = 64430
+$$
+
+**Final Answer:**
+
+$$
+\boxed{64430}
+$$
+
+**Verification:** The result is consistent. The final answer is correct.",4,530,,,,,,,,,,,,,,64430,,False
+arithmetic-101-07,scouts_d,2,local,evaluate,reverse,0,100,True,"The solution correctly applies the distributive property to compute $ 379 	imes 170 $, breaking it into $ 379 	imes 100 + 379 	imes 70 $, and simplifies the result step-by-step. The final answer is correctly computed as 64430.",100,100,"The current solution correctly breaks down the problem into smaller steps and computes the result step by step. However, the key assumption is that the multiplication $ 379 \times 170 $ is being performed directly. This is valid, but the result can be simplified further using properties of multiplication to reduce the number of steps and potential errors.
+
+Alternative approach:
+
+We can simplify $ 379 \times 170 $ using the distributive property:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = (379 \times 100) + (379 \times 70)
+$$
+
+Now compute each term:
+
+- $ 379 \times 100 = 37900 $
+- $ 379 \times 70 = 26530 $
+
+Add them:
+
+$$
+37900 + 26530 = 64430
+$$
+
+This confirms the same result as before.
+
+Final answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",6,869,,,,,,,,,,,,,,64430,64430,True
+arithmetic-101-07,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,188,"{""verification depth"": ""medium"", ""exact answer"": ""yes""}",,"{""verification depth"": 0.5, ""exact answer"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How thoroughly the solution is checked for correctness"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""exact answer"", ""meaning"": ""Whether the solution adheres to the exact-answer requirement"", ""kind"": ""ordinal"", ""values"": [""no"", ""yes""], ""initial"": ""yes"", ""weight"": 3, ""grid_intervals"": 1}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How thoroughly the solution is checked for correctness"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation complexity"",
+      ""meaning"": ""The number of arithmetic operations required"",
+      ""kind"": ""continuous"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""exact answer"",
+      ""meaning"": ""Whether the solution adheres to the exact-answer requirement"",
+      ""kind"": ""ordinal"",
+      ""values"": [""no"", ""yes""],
+      ""initial"": ""yes"",
+      ""weight"": 3
+    }
+  ]
+}","Numeric dimensions require two bounds: {""name"": ""calculation complexity"", ""meaning"": ""The number of arithmetic operations required"", ""kind"": ""continuous"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 1}",,,,,,,64430,,False
+arithmetic-101-07,scouts_d_2,1,initial,evaluate,,coordinate,100,True,"The solution is correct. The steps are properly executed: 29×16=464, 464−85=379, 81+89=170, and 379×170=64430. The final answer is accurate.",,100,"We are given the expression:
+
+$$
+(29 \times 16 - 85) \times (81 + 89)
+$$
+
+---
+
+### Step 1: Calculate the first part
+
+$$
+29 \times 16 = 464
+$$
+
+$$
+464 - 85 = 379
+$$
+
+---
+
+### Step 2: Calculate the second part
+
+$$
+81 + 89 = 170
+$$
+
+---
+
+### Step 3: Multiply the two results
+
+$$
+379 \times 170
+$$
+
+We can compute this as:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = 37900 + 26530 = 64430
+$$
+
+---
+
+### Final Answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",3,486,"{""verification depth"": ""medium"", ""exact answer"": ""yes""}",,"{""verification depth"": 0.5, ""exact answer"": 1.0}",,,,,,,,,,,64430,64430,True
+arithmetic-101-07,scouts_d_2,2,local,evaluate,exact answer: yes -> no,coordinate,100,True,"The solution is correct. The steps are properly executed: 29×16=464, 464−85=379, 81+89=170, and 379×170=64430. The final answer is accurate.",100,100,"We are given the expression:
+
+$$
+(29 \times 16 - 85) \times (81 + 89)
+$$
+
+### Step 1: Evaluate the first part of the expression
+
+$$
+29 \times 16 = 464
+$$
+
+$$
+464 - 85 = 379
+$$
+
+### Step 2: Evaluate the second part of the expression
+
+$$
+81 + 89 = 170
+$$
+
+### Step 3: Multiply the results
+
+$$
+379 \times 170
+$$
+
+To compute this, break it down:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = (379 \times 100) + (379 \times 70)
+$$
+
+$$
+= 37900 + 26530 = 64430
+$$
+
+### Final Answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",5,814,"{""verification depth"": ""medium"", ""exact answer"": ""no""}","{""verification depth"": ""medium"", ""exact answer"": ""yes""}","{""verification depth"": 0.5, ""exact answer"": 1.0}",0.6,,,,,,,,,,64430,64430,True
+arithmetic-101-07,scouts_d_2,2,local,unscored,verification depth: medium -> high,coordinate,,,,100,100,"We are given the expression:
+
+$$
+(29 \times 16 - 85) \times (81 + 89)
+$$
+
+### Step 1: Evaluate the first part of the expression
+$$
+29 \times 16 = 464
+$$
+$$
+464 - 85 = 379
+$$
+
+### Step 2: Evaluate the second part of the expression
+$$
+81 + 89 = 170
+$$
+
+### Step 3: Multiply the results
+$$
+379 \times 170
+$$
+
+To compute this, we can break it down:
+$$
+379 \times 170 = 379 \times (100 + 70) = 379 \times 100 + 379 \times 70
+$$
+$$
+= 37900 + 26530 =",6,1024,"{""verification depth"": ""high"", ""exact answer"": ""yes""}","{""verification depth"": ""medium"", ""exact answer"": ""yes""}","{""verification depth"": 0.5, ""exact answer"": 1.0}",0.2,,,,,,,,,,64430,,False
+arithmetic-101-07,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,252,,,,,,,Attempt 1,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""term1"",
+    ""term2"",
+    ""term3"",
+    ""term4""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint1"",
+      ""coefficients"": [
+        29,
+        16,
+        -85,
+        81
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint2"",
+      ""coefficients"": [
+        29,
+        16,
+        -85,
+        89
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint3"",
+      ""coefficients"": [
+        29,
+        16,
+        -85,
+        81
+      ],
+      ""relation"": ""="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""result"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}",,,,,0,64430,,False
+arithmetic-101-07,scouts_d_3,1,formal,formalization_unsupported,,formal,,,,,,,1,252,,,,,,,Finite variable bounds cannot be derived from the supplied resource constraints,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""term1"",
+    ""term2"",
+    ""term3"",
+    ""term4""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint1"",
+      ""coefficients"": [
+        29,
+        16,
+        -85,
+        81
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint2"",
+      ""coefficients"": [
+        29,
+        16,
+        -85,
+        89
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint3"",
+      ""coefficients"": [
+        29,
+        16,
+        -85,
+        81
+      ],
+      ""relation"": ""="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""result"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}",,,,,0,64430,,False
+arithmetic-101-07,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,1,252,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,64430,,False
+arithmetic-101-07,scouts_d_3,1,space,discover,,coordinate,,,,,,,2,446,"{""verification depth"": ""medium"", ""solver choice"": ""direct expansion""}",,"{""verification depth"": 0.5, ""solver choice"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How thoroughly the solution is checked for correctness"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver choice"", ""meaning"": ""The specific method used to solve the problem"", ""kind"": ""categorical"", ""values"": [""direct expansion"", ""step-by-step"", ""combined""], ""initial"": ""direct expansion"", ""weight"": 3, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How thoroughly the solution is checked for correctness"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation complexity"",
+      ""meaning"": ""The number of arithmetic operations required"",
+      ""kind"": ""continuous"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""solver choice"",
+      ""meaning"": ""The specific method used to solve the problem"",
+      ""kind"": ""categorical"",
+      ""values"": [""direct expansion"", ""step-by-step"", ""combined""],
+      ""initial"": ""direct expansion"",
+      ""weight"": 3
+    }
+  ]
+}","Numeric dimensions require two bounds: {""name"": ""calculation complexity"", ""meaning"": ""The number of arithmetic operations required"", ""kind"": ""continuous"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 1}",,,,,,,64430,,False
+arithmetic-101-07,scouts_d_3,1,initial,evaluate,,coordinate,100,True,"The solution is correct. The steps are properly executed: 29 × 16 = 464, 464 − 85 = 379, 81 + 89 = 170, and 379 × 170 = 64430. The final answer is accurate.",,100,"We are given the expression:
+
+$$
+(29 \times 16 - 85) \times (81 + 89)
+$$
+
+### Step 1: Compute the values inside the parentheses
+
+First, compute $29 \times 16$:
+
+$$
+29 \times 16 = 464
+$$
+
+Now subtract 85:
+
+$$
+464 - 85 = 379
+$$
+
+Next, compute $81 + 89$:
+
+$$
+81 + 89 = 170
+$$
+
+### Step 2: Multiply the results
+
+Now multiply the two results:
+
+$$
+379 \times 170
+$$
+
+Break it down:
+
+$$
+379 \times 170 = 379 \times (100 + 70) = (379 \times 100) + (379 \times 70)
+$$
+
+Compute each part:
+
+$$
+379 \times 100 = 37900
+$$
+$$
+379 \times 70 = 26530
+$$
+
+Add them together:
+
+$$
+37900 + 26530 = 64430
+$$
+
+### Final Answer:
+
+$$
+\boxed{64430}
+$$
+
+FINAL: 64430",4,848,"{""verification depth"": ""medium"", ""solver choice"": ""direct expansion""}",,"{""verification depth"": 0.5, ""solver choice"": 1.0}",,,,,,,,,,,64430,64430,True
+arithmetic-101-07,scouts_d_3,2,local,unscored,solver choice: direct expansion -> step-by-step,coordinate,,,,100,100,"We are given the expression:
+
+$$
+(29 \times 16 - 85) \times (81 + 89)
+$$
+
+### Step 1: Evaluate the inner parentheses
+
+First, compute $ 29 \times 16 $:
+
+$$
+29 \times 16 = 464
+$$
+
+Now subtract 85:
+
+$$
+464 - 85 = 379
+$$
+
+Next, compute $ 81 + 89 $:
+
+$$
+81 + 89 = 170
+$$
+
+### Step 2: Multiply the results
+
+Now multiply the two results:
+
+$$
+379 \times 170
+$$
+
+Break down the multiplication:
+
+$$
+379 \times 170 = 379",5,1024,"{""verification depth"": ""medium"", ""solver choice"": ""step-by-step""}","{""verification depth"": ""medium"", ""solver choice"": ""direct expansion""}","{""verification depth"": 0.5, ""solver choice"": 1.0}",0.6,,,,,,,,,,64430,,False
+arithmetic-101-08,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,218,"{""verification depth"": ""medium"", ""calculation order"": ""order of operations"", ""exact answer"": ""exact""}",,"{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How deeply the solver verifies the correctness of the calculation steps."", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""calculation order"", ""meaning"": ""Whether the solver follows the order of operations (PEMDAS/BODMAS) or evaluates from left to right."", ""kind"": ""ordinal"", ""values"": [""order of operations"", ""left to right""], ""initial"": ""order of operations"", ""weight"": 3, ""grid_intervals"": 1}, {""name"": ""exact answer"", ""meaning"": ""Whether the solver ensures the result is an exact integer (no decimal points) or allows rounding."", ""kind"": ""ordinal"", ""values"": [""exact"", ""rounded""], ""initial"": ""exact"", ""weight"": 1, ""grid_intervals"": 1}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How deeply the solver verifies the correctness of the calculation steps."",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation order"",
+      ""meaning"": ""Whether the solver follows the order of operations (PEMDAS/BODMAS) or evaluates from left to right."",
+      ""kind"": ""ordinal"",
+      ""values"": [""order of operations"", ""left to right""],
+      ""initial"": ""order of operations"",
+      ""weight"": 3
+    },
+    {
+      ""name"": ""exact answer"",
+      ""meaning"": ""Whether the solver ensures the result is an exact integer (no decimal points) or allows rounding."",
+      ""kind"": ""ordinal"",
+      ""values"": [""exact"", ""rounded""],
+      ""initial"": ""exact"",
+      ""weight"": 1
+    }
+  ]
+}",,,,,,,,-3554,,False
+arithmetic-101-08,scouts_d_2,1,initial,evaluate,,coordinate,100,True,"The solution correctly applies the order of operations (PEMDAS/BODMAS) and performs the arithmetic step-by-step. The final result is -3554, which is an exact integer. The reasoning is sound and the steps are correct.",,100,"We are given the expression:
+
+$$
+87 - 36 \times (52 + 50) + 31
+$$
+
+### Step 1: Apply the order of operations (PEMDAS/BODMAS)
+- Parentheses: $ 52 + 50 = 102 $
+- Multiplication: $ 36 \times 102 = 3672 $
+- Substitution: $ 87 - 3672 + 31 $
+
+### Step 2: Perform the arithmetic
+- $ 87 - 3672 = -3585 $
+- $ -3585 + 31 = -3554 $
+
+### Step 3: Verify the calculation
+- The expression was evaluated using proper order of operations.
+- The result is an exact integer: $ -3554 $
+
+### Final Answer:
+FINAL: -3554",3,484,"{""verification depth"": ""medium"", ""calculation order"": ""order of operations"", ""exact answer"": ""exact""}",,"{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",,,,,,,,,,,-3554,-3554,True
+arithmetic-101-08,scouts_d_2,2,local,evaluate,calculation order: order of operations -> left to right,coordinate,100,True,"The solution follows the correct order of operations (PEMDAS/BODMAS): parentheses first, then multiplication, then left-to-right subtraction and addition. The calculation is correct: $ 52 + 50 = 102 $, $ 36 	imes 102 = 3672 $, $ 87 - 3672 + 31 = -3554 $. The final answer is accurate.",100,100,"We are given the expression:
+
+$$
+87 - 36 \times (52 + 50) + 31
+$$
+
+### Step 1: Evaluate the expression according to the order of operations (PEMDAS/BODMAS)
+
+- **Parentheses**: $ 52 + 50 = 102 $
+- **Multiplication**: $ 36 \times 102 = 3672 $
+- **Subtraction and Addition**: $ 87 - 3672 + 31 $
+
+### Step 2: Perform the operations from left to right
+
+- $ 87 - 3672 = -3585 $
+- $ -3585 + 31 = -3554 $
+
+### Step 3: Verify the calculation
+
+- $ 52 + 50 = 102 $
+- $ 36 \times 102 = 3672 $
+- $ 87 - 3672 + 31 = -3554 $
+
+### Final Answer:
+
+$$
+\boxed{-3554}
+$$
+
+FINAL: -3554",5,849,"{""verification depth"": ""medium"", ""calculation order"": ""left to right"", ""exact answer"": ""exact""}","{""verification depth"": ""medium"", ""calculation order"": ""order of operations"", ""exact answer"": ""exact""}","{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",0.5,,,,,,,,,,-3554,-3554,True
+arithmetic-101-08,scouts_d_2,2,local,unscored,verification depth: medium -> high,coordinate,,,,100,100,"We are given the expression:
+
+$$
+87 - 36 \times (52 + 50) + 31
+$$
+
+### Step 1: Apply the order of operations (PEMDAS/BODMAS)
+
+We follow the order of operations, which means we evaluate **parentheses** first, then **multiplication**, then **addition and subtraction** from left to right.
+
+### Step 2: Evaluate the parentheses
+
+$$
+52 + 50 = 102
+$$
+
+### Step 3: Perform the multiplication
+
+$$
+36 \times 102 = 3672
+$$
+
+### Step 4: Substitute back into the expression
+
+$$
+87 - 3672 + 31
+$$
+
+### Step 5: Perform the addition and subtraction from",6,1024,"{""verification depth"": ""high"", ""calculation order"": ""order of operations"", ""exact answer"": ""exact""}","{""verification depth"": ""medium"", ""calculation order"": ""order of operations"", ""exact answer"": ""exact""}","{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",0.16666666666666666,,,,,,,,,,-3554,,False
+arithmetic-101-08,scouts_d,1,initial,evaluate,,0,100,True,"The solution correctly follows the order of operations (PEMDAS/BODMAS), computes the parentheses first, then multiplication, then subtraction, and finally addition. The final result is -3554.",,100,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",2,170,,,,,,,,,,,,,,-3554,-3554,True
+arithmetic-101-08,scouts_d,2,local,evaluate,continue,0,100,True,"The solution correctly follows the order of operations (PEMDAS): parentheses first, then multiplication, then subtraction and addition. The calculation is accurate: 52 + 50 = 102; 36 × 102 = 3672; 87 - 3672 = -3585; -3585 + 31 = -3554. The final result is correct.",100,100,"Continuing the current approach, we will recompute the result step-by-step with attention to detail.
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+FINAL: -3554",4,399,,,,,,,,,,,,,,-3554,-3554,True
+arithmetic-101-08,scouts_d,2,local,evaluate,reverse,0,100,True,"The solution correctly applies the order of operations, resolving the parentheses first, then multiplication, then subtraction, and finally addition. The final result is -3554, which is correct.",100,100,"The current approach incorrectly applies the order of operations by performing the multiplication before the addition, which is not correct. The correct order is to perform the multiplication first, then the addition, then the subtraction.
+
+Let's re-evaluate the problem step-by-step:
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+However, the error lies in the order of operations. The correct order is to perform the multiplication first, then the subtraction, then the addition.
+
+Let's recompute without violating the correct order:
+
+1. Calculate the expression in parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract:
+   $ 87 - 3672 = -3585 $
+
+4. Add:
+   $ -3585 + 31 = -3554 $
+
+**Final Answer:**
+FINAL: -3554",6,735,,,,,,,,,,,,,,-3554,-3554,True
+arithmetic-101-08,scouts_d,2,local,evaluate,independent,0,100,True,"The solution correctly follows the standard order of operations (PEMDAS/BODMAS), breaking the problem into smaller steps. The calculation is accurate: 52 + 50 = 102, 36 × 102 = 3672, 87 - 3672 = -3585, -3585 + 31 = -3554. The final answer is correct.",100,100,"Instead of following the standard order of operations, let's approach the problem using a different method: **breaking down the expression into smaller components and simplifying step by step**.
+
+**Step 1:** Calculate the value of the parentheses first:
+- $ 52 + 50 = 102 $
+
+**Step 2:** Multiply the result by 36:
+- $ 36 \times 102 = 3672 $
+
+**Step 3:** Subtract this from 87:
+- $ 87 - 3672 = -3585 $
+
+**Step 4:** Add 31 to the result:
+- $ -3585 + 31 = -3554 $
+
+**Final Answer:**  
+FINAL: -3554",8,1015,,,,,,,,,,,,,,-3554,-3554,True
+arithmetic-101-08,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,347,,,,,,,Attempt 1,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""a"",
+    ""b"",
+    ""c"",
+    ""d""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint_1"",
+      ""coefficients"": [
+        1,
+        0,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 87
+    },
+    {
+      ""name"": ""constraint_2"",
+      ""coefficients"": [
+        0,
+        1,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 36
+    },
+    {
+      ""name"": ""constraint_3"",
+      ""coefficients"": [
+        0,
+        0,
+        1,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 52
+    },
+    {
+      ""name"": ""constraint_4"",
+      ""coefficients"": [
+        0,
+        0,
+        0,
+        1
+      ],
+      ""relation"": "">="",
+      ""rhs"": 50
+    },
+    {
+      ""name"": ""constraint_5"",
+      ""coefficients"": [
+        0,
+        0,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 31
+    }
+  ],
+  ""objective"": {
+    ""name"": ""objective"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}",,,,,0,-3554,,False
+arithmetic-101-08,scouts_d_3,1,formal,formalization_rejected,,formal,,,,,,,1,347,,,,,,,Nonnegative variables cannot satisfy a negative resource bound,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""a"",
+    ""b"",
+    ""c"",
+    ""d""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint_1"",
+      ""coefficients"": [
+        1,
+        0,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 87
+    },
+    {
+      ""name"": ""constraint_2"",
+      ""coefficients"": [
+        0,
+        1,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 36
+    },
+    {
+      ""name"": ""constraint_3"",
+      ""coefficients"": [
+        0,
+        0,
+        1,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 52
+    },
+    {
+      ""name"": ""constraint_4"",
+      ""coefficients"": [
+        0,
+        0,
+        0,
+        1
+      ],
+      ""relation"": "">="",
+      ""rhs"": 50
+    },
+    {
+      ""name"": ""constraint_5"",
+      ""coefficients"": [
+        0,
+        0,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 31
+    }
+  ],
+  ""objective"": {
+    ""name"": ""objective"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}",,,,,0,-3554,,False
+arithmetic-101-08,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,2,846,,,,,,,Attempt 2,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""a"",
+    ""b"",
+    ""c"",
+    ""d""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint_1"",
+      ""coefficients"": [
+        1,
+        0,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 87
+    },
+    {
+      ""name"": ""constraint_2"",
+      ""coefficients"": [
+        0,
+        1,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 36
+    },
+    {
+      ""name"": ""constraint_3"",
+      ""coefficients"": [
+        0,
+        0,
+        1,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 52
+    },
+    {
+      ""name"": ""constraint_4"",
+      ""coefficients"": [
+        0,
+        0,
+        0,
+        1
+      ],
+      ""relation"": "">="",
+      ""rhs"": 50
+    },
+    {
+      ""name"": ""constraint_5"",
+      ""coefficients"": [
+        0,
+        0,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint_6"",
+      ""coefficients"": [
+        0,
+        0,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint_7"",
+      ""coefficients"": [
+        0,
+        0,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint_8"",
+      ""coefficients"": [
+        0,
+        0,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""objective"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}",,,,,0,-3554,,False
+arithmetic-101-08,scouts_d_3,1,formal,formalization_unsupported,,formal,,,,,,,2,846,,,,,,,Finite variable bounds cannot be derived from the supplied resource constraints,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""a"",
+    ""b"",
+    ""c"",
+    ""d""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint_1"",
+      ""coefficients"": [
+        1,
+        0,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 87
+    },
+    {
+      ""name"": ""constraint_2"",
+      ""coefficients"": [
+        0,
+        1,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 36
+    },
+    {
+      ""name"": ""constraint_3"",
+      ""coefficients"": [
+        0,
+        0,
+        1,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 52
+    },
+    {
+      ""name"": ""constraint_4"",
+      ""coefficients"": [
+        0,
+        0,
+        0,
+        1
+      ],
+      ""relation"": "">="",
+      ""rhs"": 50
+    },
+    {
+      ""name"": ""constraint_5"",
+      ""coefficients"": [
+        0,
+        0,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint_6"",
+      ""coefficients"": [
+        0,
+        0,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint_7"",
+      ""coefficients"": [
+        0,
+        0,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint_8"",
+      ""coefficients"": [
+        0,
+        0,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""objective"",
+    ""sense"": ""minimize"",
+    ""coefficients"": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}",,,,,0,-3554,,False
+arithmetic-101-08,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,2,846,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,-3554,,False
+arithmetic-101-08,scouts_d_3,1,space,discovery_failed,,coordinate,,,,,,,3,960,,,,,,"{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How deeply the solver verifies the correctness of the calculation."",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation order"",
+      ""meaning"": ""Whether the solver follows the order of operations (PEMDAS/BODMAS) or evaluates from left to right."",
+      ""kind"": ""ordinal"",",Expecting property name enclosed in double quotes: line 14 column 25 (char 454),,,,,,,-3554,,False
+arithmetic-101-08,scouts_d_3,1,space,fallback,,coordinate,,,,,,"First, follow the order of operations (PEMDAS/BODMAS):
+
+1. Calculate the expression inside the parentheses:
+   $ 52 + 50 = 102 $
+
+2. Multiply:
+   $ 36 \times 102 = 3672 $
+
+3. Subtract",4,1024,,,,,,,Dimension discovery failed,,,,,,,-3554,,False
+arithmetic-101-09,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,196,"{""verification depth"": ""medium"", ""solver strategy"": ""direct calculation"", ""mathematical precision"": ""exact""}",,"{""verification depth"": 0.5, ""solver strategy"": 0.5, ""mathematical precision"": 0.5}",,"[{""name"": ""verification depth"", ""meaning"": ""How thoroughly the solution is checked for correctness"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""solver strategy"", ""meaning"": ""The approach used to solve the problem"", ""kind"": ""ordinal"", ""values"": [""direct calculation"", ""step-by-step"", ""optimized""], ""initial"": ""direct calculation"", ""weight"": 1, ""grid_intervals"": 2}, {""name"": ""mathematical precision"", ""meaning"": ""How exact the solution is expected to be"", ""kind"": ""ordinal"", ""values"": [""exact"", ""rounded"", ""approximate""], ""initial"": ""exact"", ""weight"": 1, ""grid_intervals"": 2}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How thoroughly the solution is checked for correctness"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""solver strategy"",
+      ""meaning"": ""The approach used to solve the problem"",
+      ""kind"": ""ordinal"",
+      ""values"": [""direct calculation"", ""step-by-step"", ""optimized""],
+      ""initial"": ""direct calculation"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""mathematical precision"",
+      ""meaning"": ""How exact the solution is expected to be"",
+      ""kind"": ""ordinal"",
+      ""values"": [""exact"", ""rounded"", ""approximate""],
+      ""initial"": ""exact"",
+      ""weight"": 1
+    }
+  ]
+}",,,,,,,,695,,False
+arithmetic-101-09,scouts_d_2,1,initial,evaluate,,coordinate,100,True,"The solution is correct. The steps are properly executed: (11 + 53) = 64, (97 - 87) = 10, 64 × 10 = 640, 640 + 55 = 695.",,100,"We are given the expression:
+
+$$
+(11 + 53) \times (97 - 87) + 55
+$$
+
+### Step 1: Compute the values inside the parentheses
+
+- $11 + 53 = 64$
+- $97 - 87 = 10$
+
+### Step 2: Multiply the results
+
+$$
+64 \times 10 = 640
+$$
+
+### Step 3: Add 55 to the result
+
+$$
+640 + 55 = 695
+$$
+
+### Final Answer:
+$$
+\boxed{695}
+$$
+
+FINAL: 695",3,426,"{""verification depth"": ""medium"", ""solver strategy"": ""direct calculation"", ""mathematical precision"": ""exact""}",,"{""verification depth"": 0.5, ""solver strategy"": 0.5, ""mathematical precision"": 0.5}",,,,,,,,,,,695,695,True
+arithmetic-101-09,scouts_d_2,2,local,evaluate,verification depth: medium -> high,coordinate,100,True,"The solution correctly evaluates the expression step by step. The arithmetic is accurate: $11 + 53 = 64$, $97 - 87 = 10$, $64 	imes 10 = 640$, and $640 + 55 = 695$. The final answer is correct.",100,100,"We are given the expression:
+
+$$
+(11 + 53) \times (97 - 87) + 55
+$$
+
+### Step 1: Compute the values inside the parentheses
+
+- $11 + 53 = 64$
+- $97 - 87 = 10$
+
+### Step 2: Substitute the computed values
+
+$$
+64 \times 10 + 55
+$$
+
+### Step 3: Perform the multiplication
+
+$$
+64 \times 10 = 640
+$$
+
+### Step 4: Add 55
+
+$$
+640 + 55 = 695
+$$
+
+### Final Answer:
+
+$$
+\boxed{695}
+$$
+
+FINAL: 695",5,689,"{""verification depth"": ""high"", ""solver strategy"": ""direct calculation"", ""mathematical precision"": ""exact""}","{""verification depth"": ""medium"", ""solver strategy"": ""direct calculation"", ""mathematical precision"": ""exact""}","{""verification depth"": 0.5, ""solver strategy"": 0.5, ""mathematical precision"": 0.5}",0.25,,,,,,,,,,695,695,True
+arithmetic-101-09,scouts_d_2,2,local,evaluate,verification depth: medium -> low,coordinate,100,True,"The solution correctly follows the order of operations. It computes the parentheses first, then multiplies, then adds. The final result is 695.",100,100,"We are given the expression:
+
+$$
+(11 + 53) \times (97 - 87) + 55
+$$
+
+### Step 1: Compute the operations inside the parentheses
+
+- $11 + 53 = 64$
+- $97 - 87 = 10$
+
+### Step 2: Multiply the results
+
+- $64 \times 10 = 640$
+
+### Step 3: Add 55 to the result
+
+- $640 + 55 = 695$
+
+### Final Answer:
+
+$$
+\boxed{695}
+$$
+
+FINAL: 695",7,882,"{""verification depth"": ""low"", ""solver strategy"": ""direct calculation"", ""mathematical precision"": ""exact""}","{""verification depth"": ""medium"", ""solver strategy"": ""direct calculation"", ""mathematical precision"": ""exact""}","{""verification depth"": 0.5, ""solver strategy"": 0.5, ""mathematical precision"": 0.5}",0.25,,,,,,,,,,695,695,True
+arithmetic-101-09,scouts_d_2,2,local,evaluate,solver strategy: direct calculation -> step-by-step,coordinate,0,False,{,100,100,"We are given the expression:  
+$$
+(11 + 53) \times (97 - 87) + 55
+$$
+
+### Step 1: Evaluate the parentheses
+- $11 + 53 = 64$
+- $97 - 87 = 10$
+
+### Step 2: Multiply the results
+- $64 \times 10 = 640$
+
+### Step 3: Add 55
+- $640 + 55 = 695$
+
+### Final Answer:
+$$
+\boxed{695}
+$$
+
+FINAL: 695",9,1024,"{""verification depth"": ""medium"", ""solver strategy"": ""step-by-step"", ""mathematical precision"": ""exact""}","{""verification depth"": ""medium"", ""solver strategy"": ""direct calculation"", ""mathematical precision"": ""exact""}","{""verification depth"": 0.5, ""solver strategy"": 0.5, ""mathematical precision"": 0.5}",0.125,,,,,,,,,,695,695,True
+arithmetic-101-09,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,279,,,,,,,Attempt 1,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""term1"",
+    ""term2"",
+    ""result""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint1"",
+      ""coefficients"": [11, 53, 0],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint2"",
+      ""coefficients"": [97, -87, 0],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint3"",
+      ""coefficients"": [1, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint4"",
+      ""coefficients"": [0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint5"",
+      ""coefficients"": [0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""result"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [0, 0, 1]
+  }
+}",,,,,0,695,,False
+arithmetic-101-09,scouts_d_3,1,formal,formalization_unsupported,,formal,,,,,,,1,279,,,,,,,Finite variable bounds cannot be derived from the supplied resource constraints,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""term1"",
+    ""term2"",
+    ""result""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint1"",
+      ""coefficients"": [11, 53, 0],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint2"",
+      ""coefficients"": [97, -87, 0],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint3"",
+      ""coefficients"": [1, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint4"",
+      ""coefficients"": [0, 1, 0],
+      ""relation"": "">="",
+      ""rhs"": 0
+    },
+    {
+      ""name"": ""constraint5"",
+      ""coefficients"": [0, 0, 1],
+      ""relation"": "">="",
+      ""rhs"": 0
+    }
+  ],
+  ""objective"": {
+    ""name"": ""result"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [0, 0, 1]
+  }
+}",,,,,0,695,,False
+arithmetic-101-09,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,1,279,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,695,,False
+arithmetic-101-09,scouts_d_3,1,space,discover,,coordinate,,,,,,,2,473,"{""verification depth"": ""medium"", ""calculation order"": ""parentheses first"", ""exact answer"": ""exact""}",,"{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How thoroughly the solution is checked for correctness"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""calculation order"", ""meaning"": ""The order in which operations are performed"", ""kind"": ""ordinal"", ""values"": [""left-to-right"", ""parentheses first""], ""initial"": ""parentheses first"", ""weight"": 1, ""grid_intervals"": 1}, {""name"": ""exact answer"", ""meaning"": ""Whether the solution is required to be exact (no rounding)"", ""kind"": ""ordinal"", ""values"": [""exact"", ""approximate""], ""initial"": ""exact"", ""weight"": 3, ""grid_intervals"": 1}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How thoroughly the solution is checked for correctness"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation order"",
+      ""meaning"": ""The order in which operations are performed"",
+      ""kind"": ""ordinal"",
+      ""values"": [""left-to-right"", ""parentheses first""],
+      ""initial"": ""parentheses first"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""exact answer"",
+      ""meaning"": ""Whether the solution is required to be exact (no rounding)"",
+      ""kind"": ""ordinal"",
+      ""values"": [""exact"", ""approximate""],
+      ""initial"": ""exact"",
+      ""weight"": 3
+    }
+  ]
+}",,,,,,,,695,,False
+arithmetic-101-09,scouts_d_3,1,initial,evaluate,,coordinate,100,True,"The solution follows the correct order of operations: parentheses first, then multiplication, then addition. All steps are correctly performed, and the final result is accurate. The answer is correct.",,100,"We are given the expression:
+
+$$
+(11 + 53) \times (97 - 87) + 55
+$$
+
+### Step 1: Apply the setting ""calculation order: parentheses first""
+
+First, evaluate the parentheses:
+
+- $11 + 53 = 64$
+- $97 - 87 = 10$
+
+Now the expression becomes:
+
+$$
+64 \times 10 + 55
+$$
+
+### Step 2: Apply the setting ""exact answer: exact""
+
+Perform the multiplication:
+
+$$
+64 \times 10 = 640
+$$
+
+Now add 55:
+
+$$
+640 + 55 = 695
+$$
+
+### Step 3: Verify with ""verification depth: medium""
+
+We verified the calculation order and ensured the result is exact.
+
+### Final Answer:
+
+$$
+\boxed{695}
+$$
+
+FINAL: 695",4,733,"{""verification depth"": ""medium"", ""calculation order"": ""parentheses first"", ""exact answer"": ""exact""}",,"{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",,,,,,,,,,,695,695,True
+arithmetic-101-09,scouts_d_3,2,local,evaluate,exact answer: exact -> approximate,coordinate,100,True,"The solution is correct. All steps are properly executed, and the final result is 695.",100,100,"We are given the expression:
+
+$$
+(11 + 53) \times (97 - 87) + 55
+$$
+
+### Step 1: Evaluate the parentheses
+
+- $11 + 53 = 64$
+- $97 - 87 = 10$
+
+### Step 2: Substitute the results
+
+$$
+64 \times 10 + 55
+$$
+
+### Step 3: Perform the multiplication
+
+$$
+64 \times 10 = 640
+$$
+
+### Step 4: Add 55
+
+$$
+640 + 55 = 695
+$$
+
+### Step 5: Verify the calculation
+
+- $11 + 53 = 64$ ✅
+- $97 - 87 = 10$ ✅
+- $64 \times 10 = 640$ ✅
+- $640 + 55 = 695$ ✅
+
+### Final Answer:
+
+$$
+\boxed{695}
+$$
+
+FINAL: 695",6,1016,"{""verification depth"": ""medium"", ""calculation order"": ""parentheses first"", ""exact answer"": ""approximate""}","{""verification depth"": ""medium"", ""calculation order"": ""parentheses first"", ""exact answer"": ""exact""}","{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",0.5,,,,,,,,,,695,695,True
+arithmetic-101-09,scouts_d_3,2,local,unscored,verification depth: medium -> high,coordinate,,,,100,100,"We are given the expression:  
+$$",7,1024,"{""verification depth"": ""high"", ""calculation order"": ""parentheses first"", ""exact answer"": ""exact""}","{""verification depth"": ""medium"", ""calculation order"": ""parentheses first"", ""exact answer"": ""exact""}","{""verification depth"": 0.5, ""calculation order"": 1.0, ""exact answer"": 1.0}",0.16666666666666666,,,,,,,,,,695,,False
+arithmetic-101-09,scouts_d,1,initial,evaluate,,0,100,True,"The solution is correct. The steps are accurate: (11 + 53) = 64, (97 - 87) = 10, 64 × 10 = 640, 640 + 55 = 695.",,100,"First, calculate the parentheses:
+
+- $ 11 + 53 = 64 $
+- $ 97 - 87 = 10 $
+
+Now multiply:
+
+- $ 64 \times 10 = 640 $
+
+Add 55:
+
+- $ 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",2,164,,,,,,,,,,,,,,695,695,True
+arithmetic-101-09,scouts_d,2,local,evaluate,continue,0,100,True,"The solution is correct. The steps are accurate: (11 + 53) = 64, (97 - 87) = 10, 64 × 10 = 640, 640 + 55 = 695.",100,100,"Proposed solution:
+
+1. Calculate the parentheses:
+   - $ 11 + 53 = 64 $
+   - $ 97 - 87 = 10 $
+
+2. Multiply the results:
+   - $ 64 \times 10 = 640 $
+
+3. Add 55:
+   - $ 640 + 55 = 695 $
+
+Final answer:  
+FINAL: 695",4,342,,,,,,,,,,,,,,695,695,True
+arithmetic-101-09,scouts_d,2,local,evaluate,reverse,0,100,True,"Yes, the solution is correct. The calculation follows the correct order of operations: parentheses first, then multiplication, then addition. The final result is 695.",100,100,"The current approach is correct in breaking down the problem into steps and performing the arithmetic correctly. However, the key assumption is that the order of operations is properly respected, and that the parentheses are correctly evaluated first.
+
+The proposed solution is accurate and follows the correct order of operations (parentheses first, then multiplication, then addition). There is no error in the reasoning.
+
+Final answer:
+
+FINAL: 695",6,476,,,,,,,,,,,,,,695,695,True
+arithmetic-101-09,scouts_d,2,local,evaluate,independent,0,100,True,"The proposed solution correctly groups the operations and performs the calculations step-by-step. The expression is evaluated as $ (11 + 53) 	imes (97 - 87) + 55 = 64 	imes 10 + 55 = 640 + 55 = 695 $, which is correct.",100,100,"Proposed solution:
+
+Instead of using the original method, we can group the operations differently.
+
+First, calculate the second part of the expression:
+
+- $ 55 $
+
+Now add this to the result of the multiplication:
+
+- $ (11 + 53) \times (97 - 87) + 55 = 64 \times 10 + 55 = 640 + 55 = 695 $
+
+Final answer:
+
+FINAL: 695",8,675,,,,,,,,,,,,,,695,695,True
+arithmetic-101-09,scouts_d,2,local,evaluate,challenge,0,100,True,The proposed solution is correct. The steps are valid and the final answer is accurate.,100,100,"The proposed solution is correct in the steps:  
+- It correctly evaluated the parentheses: $ 11 + 53 = 64 $ and $ 97 - 87 = 10 $.  
+- It then multiplied: $ 64 \times 10 = 640 $.  
+- It added 55: $ 640 + 55 = 695 $.  
+
+The reasoning is sound and the final answer is accurate.  
+
+**Weakened inference:** The step ""Add 55"" is trivial and doesn't require further verification.  
+
+**Replaced inference:** The step ""Add 55"" is verified by direct arithmetic.  
+
+**Final Answer:**  
+FINAL: 695",10,866,,,,,,,,,,,,,,695,695,True
+arithmetic-101-09,scouts_d,2,local,evaluate,decompose,0,0,False,"{
+  ""check"": ""The",100,100,"**Proposed Solution:**
+
+1. **Break the problem into smaller subproblems:**
+
+   - Compute $ 11 + 53 $
+   - Compute $ 97 - 87 $
+   - Multiply the results of the first two computations
+   - Add 55 to the product
+
+2. **Solve each subproblem:**
+
+   - $ 11 + 53 = 64 $
+   - $ 97 - 87 = 10 $
+   - $ 64 \times 10 = 640 $
+   - $ 640 + 55 = 695 $
+
+3. **Final Answer:**
+
+FINAL: 695",12,1024,,,,,,,,,,,,,,695,695,True
+arithmetic-101-10,scouts_d_3,1,formal,formulate_attempt,,formal,,,,,,,1,295,,,,,,,Attempt 1,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""term1"",
+    ""term2"",
+    ""term3"",
+    ""term4""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint1"",
+      ""coefficients"": [
+        1,
+        1,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 61
+    },
+    {
+      ""name"": ""constraint2"",
+      ""coefficients"": [
+        1,
+        0,
+        1,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 70
+    },
+    {
+      ""name"": ""constraint3"",
+      ""coefficients"": [
+        0,
+        1,
+        0,
+        1
+      ],
+      ""relation"": "">="",
+      ""rhs"": 14
+    },
+    {
+      ""name"": ""constraint4"",
+      ""coefficients"": [
+        1,
+        0,
+        0,
+        1
+      ],
+      ""relation"": "">="",
+      ""rhs"": 46
+    }
+  ],
+  ""objective"": {
+    ""name"": ""result"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [
+      1,
+      0,
+      0,
+      0
+    ]
+  }
+}",,,,,0,5086,,False
+arithmetic-101-10,scouts_d_3,1,formal,formalization_unsupported,,formal,,,,,,,1,295,,,,,,,Finite variable bounds cannot be derived from the supplied resource constraints,"{
+  ""kind"": ""linear_integer"",
+  ""variables"": [
+    ""term1"",
+    ""term2"",
+    ""term3"",
+    ""term4""
+  ],
+  ""constraints"": [
+    {
+      ""name"": ""constraint1"",
+      ""coefficients"": [
+        1,
+        1,
+        0,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 61
+    },
+    {
+      ""name"": ""constraint2"",
+      ""coefficients"": [
+        1,
+        0,
+        1,
+        0
+      ],
+      ""relation"": "">="",
+      ""rhs"": 70
+    },
+    {
+      ""name"": ""constraint3"",
+      ""coefficients"": [
+        0,
+        1,
+        0,
+        1
+      ],
+      ""relation"": "">="",
+      ""rhs"": 14
+    },
+    {
+      ""name"": ""constraint4"",
+      ""coefficients"": [
+        1,
+        0,
+        0,
+        1
+      ],
+      ""relation"": "">="",
+      ""rhs"": 46
+    }
+  ],
+  ""objective"": {
+    ""name"": ""result"",
+    ""sense"": ""maximize"",
+    ""coefficients"": [
+      1,
+      0,
+      0,
+      0
+    ]
+  }
+}",,,,,0,5086,,False
+arithmetic-101-10,scouts_d_3,1,formal,formal_fallback,,formal,,,,,,,1,295,,,,,,,Use semantic ScoutsD_2 when a validated bounded linear model is unavailable,,,,,,0,5086,,False
+arithmetic-101-10,scouts_d_3,1,space,discover,,coordinate,,,,,,,2,485,"{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""exact answer"": ""required""}",,"{""verification depth"": 0.5, ""calculation steps"": 0.5, ""exact answer"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How thoroughly the solution is checked for correctness"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""calculation steps"", ""meaning"": ""How the problem is broken down into steps"", ""kind"": ""ordinal"", ""values"": [""sequential"", ""parallel"", ""chunked""], ""initial"": ""sequential"", ""weight"": 1, ""grid_intervals"": 2}, {""name"": ""exact answer"", ""meaning"": ""Whether the solution is required to be exact"", ""kind"": ""categorical"", ""values"": [""required"", ""optional""], ""initial"": ""required"", ""weight"": 3, ""grid_intervals"": 1}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How thoroughly the solution is checked for correctness"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation steps"",
+      ""meaning"": ""How the problem is broken down into steps"",
+      ""kind"": ""ordinal"",
+      ""values"": [""sequential"", ""parallel"", ""chunked""],
+      ""initial"": ""sequential"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""exact answer"",
+      ""meaning"": ""Whether the solution is required to be exact"",
+      ""kind"": ""categorical"",
+      ""values"": [""required"", ""optional""],
+      ""initial"": ""required"",
+      ""weight"": 3
+    }
+  ]
+}",,,,,,,,5086,,False
+arithmetic-101-10,scouts_d_3,1,initial,evaluate,,coordinate,100,True,"The solution is correct. The steps are properly executed: (61 + 29) = 90, (70 - 14) = 56, 90 × 56 = 5040, 5040 + 46 = 5086.",,100,"We are given the expression:
+
+$$
+(61 + 29) \times (70 - 14) + 46
+$$
+
+### Step 1: Calculate the values inside the parentheses
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+### Step 2: Multiply the results
+
+- $ 90 \times 56 = 5040 $
+
+### Step 3: Add 46 to the result
+
+- $ 5040 + 46 = 5086 $
+
+### Final Answer:
+
+$$
+\boxed{5086}
+$$
+
+FINAL: 5086",4,723,"{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""exact answer"": ""required""}",,"{""verification depth"": 0.5, ""calculation steps"": 0.5, ""exact answer"": 1.0}",,,,,,,,,,,5086,5086,True
+arithmetic-101-10,scouts_d_3,2,local,evaluate,exact answer: required -> optional,coordinate,100,True,"The solution is correct. The steps are accurate: 61 + 29 = 90, 70 - 14 = 56, 90 × 56 = 5040, 5040 + 46 = 5086.",100,100,"We are given the expression:
+
+$$
+(61 + 29) \times (70 - 14) + 46
+$$
+
+### Step 1: Calculate the first part of the expression
+$$
+61 + 29 = 90
+$$
+
+$$
+70 - 14 = 56
+$$
+
+### Step 2: Multiply the results from Step 1
+$$
+90 \times 56 = 5040
+$$
+
+### Step 3: Add 46 to the result
+$$
+5040 + 46 = 5086
+$$
+
+### Final Answer:
+$$
+\boxed{5086}
+$$
+
+FINAL: 5086",6,967,"{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""exact answer"": ""optional""}","{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""exact answer"": ""required""}","{""verification depth"": 0.5, ""calculation steps"": 0.5, ""exact answer"": 1.0}",0.5,,,,,,,,,,5086,5086,True
+arithmetic-101-10,scouts_d_3,2,local,unscored,verification depth: medium -> high,coordinate,,,,100,100,"We are given the expression:
+
+$$
+(61 + 29) \times (70 - 14) + 46
+$$
+
+### Step 1: Calculate the values inside the parentheses
+
+- $61 + 29 = 90",7,1024,"{""verification depth"": ""high"", ""calculation steps"": ""sequential"", ""exact answer"": ""required""}","{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""exact answer"": ""required""}","{""verification depth"": 0.5, ""calculation steps"": 0.5, ""exact answer"": 1.0}",0.16666666666666666,,,,,,,,,,5086,,False
+arithmetic-101-10,scouts_d_2,1,space,discover,,coordinate,,,,,,,1,193,"{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""exact answer"": ""strict""}",,"{""verification depth"": 0.5, ""calculation steps"": 0.5, ""exact answer"": 1.0}",,"[{""name"": ""verification depth"", ""meaning"": ""How thoroughly the solution is checked for correctness"", ""kind"": ""ordinal"", ""values"": [""low"", ""medium"", ""high""], ""initial"": ""medium"", ""weight"": 2, ""grid_intervals"": 2}, {""name"": ""calculation steps"", ""meaning"": ""How the problem is broken down into steps"", ""kind"": ""ordinal"", ""values"": [""sequential"", ""parallel"", ""chunked""], ""initial"": ""sequential"", ""weight"": 1, ""grid_intervals"": 2}, {""name"": ""exact answer"", ""meaning"": ""Whether the solution adheres to the exact-answer requirement"", ""kind"": ""categorical"", ""values"": [""strict"", ""lenient""], ""initial"": ""strict"", ""weight"": 3, ""grid_intervals"": 1}]","{
+  ""dimensions"": [
+    {
+      ""name"": ""verification depth"",
+      ""meaning"": ""How thoroughly the solution is checked for correctness"",
+      ""kind"": ""ordinal"",
+      ""values"": [""low"", ""medium"", ""high""],
+      ""initial"": ""medium"",
+      ""weight"": 2
+    },
+    {
+      ""name"": ""calculation steps"",
+      ""meaning"": ""How the problem is broken down into steps"",
+      ""kind"": ""ordinal"",
+      ""values"": [""sequential"", ""parallel"", ""chunked""],
+      ""initial"": ""sequential"",
+      ""weight"": 1
+    },
+    {
+      ""name"": ""exact answer"",
+      ""meaning"": ""Whether the solution adheres to the exact-answer requirement"",
+      ""kind"": ""categorical"",
+      ""values"": [""strict"", ""lenient""],
+      ""initial"": ""strict"",
+      ""weight"": 3
+    }
+  ]
+}",,,,,,,,5086,,False
+arithmetic-101-10,scouts_d_2,1,initial,evaluate,,coordinate,100,True,"The solution correctly follows the order of operations: addition, subtraction, multiplication, and addition. All steps are computed accurately. The final result is 5086.",,100,"**Problem:** Calculate $(61 + 29) \times (70 - 14) + 46$ exactly.
+
+---
+
+### Step 1: Calculate the first part of the expression
+$$
+61 + 29 = 90
+$$
+
+$$
+70 - 14 = 56
+$$
+
+---
+
+### Step 2: Multiply the results from Step 1
+$$
+90 \times 56 = 5040
+$$
+
+---
+
+### Step 3: Add 46 to the result from Step 2
+$$
+5040 + 46 = 5086
+$$
+
+---
+
+### Final Answer:
+$$
+\boxed{5086}
+$$
+
+FINAL: 5086",3,411,"{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""exact answer"": ""strict""}",,"{""verification depth"": 0.5, ""calculation steps"": 0.5, ""exact answer"": 1.0}",,,,,,,,,,,5086,5086,True
+arithmetic-101-10,scouts_d_2,2,local,evaluate,exact answer: strict -> lenient,coordinate,100,True,"The solution correctly follows the order of operations. It calculates $61 + 29 = 90$, $70 - 14 = 56$, then multiplies $90 	imes 56 = 5040$, and finally adds 46 to get 5086. The final answer is correct.",100,100,"We are given the expression:  
+$(61 + 29) \times (70 - 14) + 46$
+
+### Step 1: Calculate the values inside the parentheses  
+- $61 + 29 = 90$  
+- $70 - 14 = 56$
+
+### Step 2: Multiply the results  
+- $90 \times 56 = 5040$
+
+### Step 3: Add 46 to the result  
+- $5040 + 46 = 5086$
+
+### Step 4: Verify the calculation  
+- $61 + 29 = 90$  
+- $70 - 14 = 56$  
+- $90 \times 56 = 5040$  
+- $5040 + 46 = 5086$
+
+### Final Answer:  
+FINAL: 5086",5,709,"{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""exact answer"": ""lenient""}","{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""exact answer"": ""strict""}","{""verification depth"": 0.5, ""calculation steps"": 0.5, ""exact answer"": 1.0}",0.5,,,,,,,,,,5086,5086,True
+arithmetic-101-10,scouts_d_2,2,local,evaluate,verification depth: medium -> high,coordinate,100,True,"The solution is correct. The steps are properly executed: 61 + 29 = 90, 70 - 14 = 56, 90 × 56 = 5040, 5040 + 46 = 5086.",100,100,"We are given the expression to calculate:
+
+$$
+(61 + 29) \times (70 - 14) + 46
+$$
+
+### Step 1: Evaluate the first part of the expression
+$$
+61 + 29 = 90
+$$
+
+### Step 2: Evaluate the second part of the expression
+$$
+70 - 14 = 56
+$$
+
+### Step 3: Multiply the results from Steps 1 and 2
+$$
+90 \times 56 = 5040
+$$
+
+### Step 4: Add 46 to the result
+$$
+5040 + 46 = 5086
+$$
+
+### Final Answer:
+$$
+\boxed{5086}
+$$
+
+FINAL: 5086",7,972,"{""verification depth"": ""high"", ""calculation steps"": ""sequential"", ""exact answer"": ""strict""}","{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""exact answer"": ""strict""}","{""verification depth"": 0.5, ""calculation steps"": 0.5, ""exact answer"": 1.0}",0.16666666666666666,,,,,,,,,,5086,5086,True
+arithmetic-101-10,scouts_d_2,2,local,unscored,verification depth: medium -> low,coordinate,,,,100,100,"We are given the expression:  
+$(61 + 29) \times (70 - 14) + 46$
+
+Let's break it down step by step.
+
+### Step 1: Calculate the first part  
+$(61",8,1024,"{""verification depth"": ""low"", ""calculation steps"": ""sequential"", ""exact answer"": ""strict""}","{""verification depth"": ""medium"", ""calculation steps"": ""sequential"", ""exact answer"": ""strict""}","{""verification depth"": 0.5, ""calculation steps"": 0.5, ""exact answer"": 1.0}",0.16666666666666666,,,,,,,,,,5086,,False
+arithmetic-101-10,scouts_d,1,initial,evaluate,,0,100,True,"The solution is correct. The steps are accurate: 61 + 29 = 90, 70 - 14 = 56, 90 × 56 = 5040, 5040 + 46 = 5086.",,100,"First, calculate the components:
+
+- $ 61 + 29 = 90 $
+- $ 70 - 14 = 56 $
+
+Now multiply:
+
+- $ 90 \times 56 = 5040 $
+
+Add 46:
+
+- $ 5040 + 46 = 5086 $
+
+FINAL: 5086",2,166,,,,,,,,,,,,,,5086,5086,True
+arithmetic-101-10,scouts_d,2,local,evaluate,continue,0,100,True,"The solution is correct. The steps are accurate: 61 + 29 = 90, 70 - 14 = 56, 90 × 56 = 5040, and 5040 + 46 = 5086.",100,100,"Proposed solution:
+
+1. Calculate the components:
+   - $ 61 + 29 = 90 $
+   - $ 70 - 14 = 56 $
+
+2. Multiply the components:
+   - $ 90 \times 56 = 5040 $
+
+3. Add 46:
+   - $ 5040 + 46 = 5086 $
+
+Final result:  
+FINAL: 5086",4,350,,,,,,,,,,,,,,5086,5086,True
+arithmetic-101-10,scouts_d,2,local,evaluate,reverse,0,100,True,"The solution correctly computes the expression step-by-step: (61 + 29) = 90, (70 - 14) = 56, 90 × 56 = 5040, 5040 + 46 = 5086. The final answer is correct.",100,100,"The current approach assumes that the expression can be simplified by first calculating the components separately and then multiplying and adding. However, this is not the most efficient or accurate way to compute the expression. The correct approach is to compute the entire expression step-by-step without intermediate simplifications.
+
+Proposed solution:
+
+- Compute $ 61 + 29 = 90 $
+- Compute $ 70 - 14 = 56 $
+- Multiply: $ 90 \times 56 = 5040 $
+- Add 46: $ 5040 + 46 = 5086 $
+
+Final answer:  
+FINAL: 5086",6,582,,,,,,,,,,,,,,5086,5086,True
+arithmetic-101-10,scouts_d,2,local,evaluate,independent,0,100,True,"The solution correctly applies the distributive property to simplify the multiplication and then adds 46. The final result is 5086, which is correct.",100,100,"Alternative method:  
+We can use the distributive property to simplify the calculation.
+
+First, note that:
+$$
+(61 + 29) \times (70 - 14) + 46 = 90 \times 56 + 46
+$$
+
+Instead of multiplying 90 × 56 directly, we can break it down:
+$$
+90 \times 56 = 90 \times (50 + 6) = (90 \times 50) + (90 \times 6)
+$$
+$$
+= 4500 + 540 = 5040
+$$
+
+Now add 46:
+$$
+5040 + 46 = 5086
+$$
+
+Final answer:  
+FINAL: 5086",8,813,,,,,,,,,,,,,,5086,5086,True
+arithmetic-101-10,scouts_d,2,local,evaluate,challenge,0,0,False,{,100,100,"The proposed solution correctly breaks down the problem into steps and performs the arithmetic operations. However, the key step is the multiplication: $ 90 \times 56 $. This is not a verifiable calculation, as it involves multiplication of two numbers, and without a calculator or more precise method, it's hard to confirm the exact result.
+
+To make the reasoning more verifiable, we can use a different method for calculating $ 90 \times 56 $, such as breaking it down:
+
+$$
+90 \times 56 = 90 \times (50 + 6) = (90 \times 50) + (90 \times 6)
+$$
+$$
+= 4500 + 540 = 5040
+$$
+
+This breakdown is more verifiable and shows the intermediate steps.
+
+Final result:
+
+$$
+5040 + 46 = 5086
+$$
+
+FINAL: 5086",10,1024,,,,,,,,,,,,,,5086,5086,True

@@ -1,0 +1,4 @@
+algorithm,kind,generation,problems,correct,accuracy,unparseable,completed_generation,paired_problems,baseline_correct,improvement_pp,regressions,regression_rate,total_calls,mean_calls,total_input_tokens,mean_input_tokens,total_output_tokens,mean_output_tokens,total_cached_input_tokens,mean_cached_input_tokens,total_seconds,mean_seconds
+scouts_d_3_logic,generation,1,10,9,0.9,1,10,0,0,,0,,25,2.5,9578,957.8,3703,370.3,770,77.0,17.93994889096939,1.793994889096939
+scouts_d_3_logic,generation,2,10,9,0.9,1,0,0,0,,0,,34,3.4,13296,1329.6,6480,648.0,989,98.9,29.785223029990448,2.978522302999045
+scouts_d_3_logic,final,,10,9,0.9,1,,0,0,,0,,34,3.4,13296,1329.6,6480,648.0,989,98.9,29.785223029990448,2.978522302999045

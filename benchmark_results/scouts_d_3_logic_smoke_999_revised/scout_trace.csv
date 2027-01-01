@@ -1,0 +1,159 @@
+problem_id,algorithm,generation,phase,action,scope,direction,score,judge_valid,check,detail,current_score,best_score,answer,calls,output_tokens,position,origin_position,step_sizes,distance,dimensions,dimensions_raw,formulation,validation,feasible,objective_value,constraint_values,point_evaluations,expected,parsed,correct
+logic-999-01,scouts_d_3_logic,1,logic,logic_formulate_attempt,logic,,,,,Attempt 1,,,,1,164,,,,,,,"{
+  ""kind"": ""finite_domain"",
+  ""variables"": [
+    ""Ada"",
+    ""Ben"",
+    ""Cora"",
+    ""Dan""
+  ],
+  ""lower"": 1,
+  ""upper"": 4,
+  ""all_different"": true,
+  ""constraints"": [
+    {
+      ""left"": ""Cora"",
+      ""op"": ""="",
+      ""right"": """",
+      ""offset"": 2
+    },
+    {
+      ""left"": ""Cora"",
+      ""op"": ""="",
+      ""right"": ""Ben"",
+      ""offset"": 1
+    },
+    {
+      ""left"": ""Cora"",
+      ""op"": ""<"",
+      ""right"": ""Dan"",
+      ""offset"": 0
+    }
+  ],
+  ""target"": ""Ben""
+}",,,,,0,3,,False
+logic-999-01,scouts_d_3_logic,1,logic,logic_validate,logic,,,,,accepted,,,,2,248,,,,,,,,"{
+  ""valid"": true,
+  ""reason"": ""The model is consistent with the original question. The constraints are: Cora = 2, Cora = Ben + 1, and Cora < Dan. These are all valid within the finite domain 1 to 4, and all variables are distinct. The target is to determine Ben's position, which is correctly encoded in the model.""
+}",,,,0,3,,False
+logic-999-01,scouts_d_3_logic,1,logic,logic_formulate,logic,,,,,,,,,2,248,,,,,,,"{""kind"": ""finite_domain"", ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""lower"": 1, ""upper"": 4, ""all_different"": true, ""constraints"": [{""left"": ""Cora"", ""op"": ""="", ""right"": """", ""offset"": 2}, {""left"": ""Cora"", ""op"": ""="", ""right"": ""Ben"", ""offset"": 1}, {""left"": ""Cora"", ""op"": ""<"", ""right"": ""Dan"", ""offset"": 0}], ""target"": ""Ben""}",,,,,0,3,,False
+logic-999-01,scouts_d_3_logic,1,logic,logic_solve,logic,,,,,"{""status"": ""unique"", ""target"": ""Ben"", ""target_values"": [1], ""solutions"": 2, ""complete"": true}",,,,2,248,"{""Cora"": 2, ""Ben"": 1, ""Dan"": 3, ""Ada"": 4}",,,,,,,,True,1,"[{""constraint"": ""Cora = 2"", ""satisfied"": true}, {""constraint"": ""Cora = Ben +1"", ""satisfied"": true}, {""constraint"": ""Cora < Dan"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 4]"", ""satisfied"": true}]",11,3,,False
+logic-999-01,scouts_d_3_logic,1,logic,logic_result,logic,,,,,"{""status"": ""unique"", ""target"": ""Ben"", ""target_values"": [1], ""solutions"": 2, ""complete"": true}",,,"Exhaustive constraint search establishes that Ben = 1 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 4, Ben = 1, Cora = 2, Dan = 3.
+Constraint checks:
+- Cora = 2 (satisfied)
+- Cora = Ben +1 (satisfied)
+- Cora < Dan (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 1",2,248,"{""Cora"": 2, ""Ben"": 1, ""Dan"": 3, ""Ada"": 4}",,,,,,,,True,1,"[{""constraint"": ""Cora = 2"", ""satisfied"": true}, {""constraint"": ""Cora = Ben +1"", ""satisfied"": true}, {""constraint"": ""Cora < Dan"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 4]"", ""satisfied"": true}]",11,3,1,False
+logic-999-02,scouts_d_3_logic,1,logic,logic_formulate_attempt,logic,,,,,Attempt 1,,,,1,189,,,,,,,"{
+  ""kind"": ""finite_domain"",
+  ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan""],
+  ""lower"": 1,
+  ""upper"": 4,
+  ""all_different"": true,
+  ""constraints"": [
+    {
+      ""left"": ""Ada"",
+      ""op"": ""<"",
+      ""right"": ""Cora"",
+      ""offset"": 0
+    },
+    {
+      ""left"": ""Ada"",
+      ""op"": ""<"",
+      ""right"": ""Ben"",
+      ""offset"": 0
+    },
+    {
+      ""left"": ""Dan"",
+      ""op"": ""<"",
+      ""right"": ""Ada"",
+      ""offset"": 0
+    },
+    {
+      ""left"": ""Ben"",
+      ""op"": ""<"",
+      ""right"": ""Cora"",
+      ""offset"": 0
+    }
+  ],
+  ""target"": ""Ben""
+}",,,,,0,3,,False
+logic-999-02,scouts_d_3_logic,1,logic,logic_validate,logic,,,,,accepted,,,,2,272,,,,,,,,"{
+  ""valid"": true,
+  ""reason"": ""The model correctly represents the constraints. The target is 'Ben', and all constraints are consistent with the finite domain 1 to 4 with all variables being distinct. The constraints are: Ada < Cora, Ada < Ben, Dan < Ada, Ben < Cora. These are all valid and do not include any missing or changed clues.""
+}",,,,0,3,,False
+logic-999-02,scouts_d_3_logic,1,logic,logic_formulate,logic,,,,,,,,,2,272,,,,,,,"{""kind"": ""finite_domain"", ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""lower"": 1, ""upper"": 4, ""all_different"": true, ""constraints"": [{""left"": ""Ada"", ""op"": ""<"", ""right"": ""Cora"", ""offset"": 0}, {""left"": ""Ada"", ""op"": ""<"", ""right"": ""Ben"", ""offset"": 0}, {""left"": ""Dan"", ""op"": ""<"", ""right"": ""Ada"", ""offset"": 0}, {""left"": ""Ben"", ""op"": ""<"", ""right"": ""Cora"", ""offset"": 0}], ""target"": ""Ben""}",,,,,0,3,,False
+logic-999-02,scouts_d_3_logic,1,logic,logic_solve,logic,,,,,"{""status"": ""unique"", ""target"": ""Ben"", ""target_values"": [3], ""solutions"": 1, ""complete"": true}",,,,2,272,"{""Ada"": 2, ""Ben"": 3, ""Cora"": 4, ""Dan"": 1}",,,,,,,,True,3,"[{""constraint"": ""Ada < Cora"", ""satisfied"": true}, {""constraint"": ""Ada < Ben"", ""satisfied"": true}, {""constraint"": ""Dan < Ada"", ""satisfied"": true}, {""constraint"": ""Ben < Cora"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 4]"", ""satisfied"": true}]",32,3,,False
+logic-999-02,scouts_d_3_logic,1,logic,logic_result,logic,,,,,"{""status"": ""unique"", ""target"": ""Ben"", ""target_values"": [3], ""solutions"": 1, ""complete"": true}",,,"Exhaustive constraint search establishes that Ben = 3 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 2, Ben = 3, Cora = 4, Dan = 1.
+Constraint checks:
+- Ada < Cora (satisfied)
+- Ada < Ben (satisfied)
+- Dan < Ada (satisfied)
+- Ben < Cora (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 4] (satisfied)
+
+FINAL: 3",2,272,"{""Ada"": 2, ""Ben"": 3, ""Cora"": 4, ""Dan"": 1}",,,,,,,,True,3,"[{""constraint"": ""Ada < Cora"", ""satisfied"": true}, {""constraint"": ""Ada < Ben"", ""satisfied"": true}, {""constraint"": ""Dan < Ada"", ""satisfied"": true}, {""constraint"": ""Ben < Cora"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 4]"", ""satisfied"": true}]",32,3,3,True
+logic-999-03,scouts_d_3_logic,1,logic,logic_formulate_attempt,logic,,,,,Attempt 1,,,,1,222,,,,,,,"{
+  ""kind"": ""finite_domain"",
+  ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""],
+  ""lower"": 1,
+  ""upper"": 5,
+  ""all_different"": true,
+  ""constraints"": [
+    {
+      ""left"": ""Ada"",
+      ""op"": ""<"",
+      ""right"": ""Cora"",
+      ""offset"": 1
+    },
+    {
+      ""left"": ""Ben"",
+      ""op"": ""="",
+      ""right"": ""Ada"",
+      ""offset"": 3
+    },
+    {
+      ""left"": ""Dan"",
+      ""op"": ""<"",
+      ""right"": ""Eva"",
+      ""offset"": 1
+    },
+    {
+      ""left"": ""Dan"",
+      ""op"": ""<"",
+      ""right"": ""Ada"",
+      ""offset"": 1
+    },
+    {
+      ""left"": ""Ada"",
+      ""op"": ""="",
+      ""right"": """",
+      ""offset"": 2
+    }
+  ],
+  ""target"": ""Ada""
+}",,,,,0,2,,False
+logic-999-03,scouts_d_3_logic,1,logic,logic_validate,logic,,,,,accepted,,,,2,287,,,,,,,,"{
+  ""valid"": true,
+  ""reason"": ""The model correctly captures all constraints. The target is Ada's position, and the constraints ensure Ada is immediately before Cora, Ben is 3 positions after Ada, Dan is before Eva, Dan is before Ada, and Ada is at position 2.""
+}",,,,0,2,,False
+logic-999-03,scouts_d_3_logic,1,logic,logic_formulate,logic,,,,,,,,,2,287,,,,,,,"{""kind"": ""finite_domain"", ""variables"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""lower"": 1, ""upper"": 5, ""all_different"": true, ""constraints"": [{""left"": ""Ada"", ""op"": ""<"", ""right"": ""Cora"", ""offset"": 1}, {""left"": ""Ben"", ""op"": ""="", ""right"": ""Ada"", ""offset"": 3}, {""left"": ""Dan"", ""op"": ""<"", ""right"": ""Eva"", ""offset"": 1}, {""left"": ""Dan"", ""op"": ""<"", ""right"": ""Ada"", ""offset"": 1}, {""left"": ""Ada"", ""op"": ""="", ""right"": """", ""offset"": 2}], ""target"": ""Ada""}",,,,,0,2,,False
+logic-999-03,scouts_d_3_logic,1,logic,logic_solve,logic,,,,,"{""status"": ""unique"", ""target"": ""Ada"", ""target_values"": [2], ""solutions"": 2, ""complete"": true}",,,,2,287,"{""Ada"": 2, ""Dan"": 1, ""Ben"": 5, ""Cora"": 3, ""Eva"": 4}",,,,,,,,True,2,"[{""constraint"": ""Ada < Cora +1"", ""satisfied"": true}, {""constraint"": ""Ben = Ada +3"", ""satisfied"": true}, {""constraint"": ""Dan < Eva +1"", ""satisfied"": true}, {""constraint"": ""Dan < Ada +1"", ""satisfied"": true}, {""constraint"": ""Ada = 2"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 5]"", ""satisfied"": true}]",16,2,,False
+logic-999-03,scouts_d_3_logic,1,logic,logic_result,logic,,,,,"{""status"": ""unique"", ""target"": ""Ada"", ""target_values"": [2], ""solutions"": 2, ""complete"": true}",,,"Exhaustive constraint search establishes that Ada = 2 in every satisfying assignment of the formulated model.
+One satisfying assignment: Ada = 2, Ben = 5, Cora = 3, Dan = 1, Eva = 4.
+Constraint checks:
+- Ada < Cora +1 (satisfied)
+- Ben = Ada +3 (satisfied)
+- Dan < Eva +1 (satisfied)
+- Dan < Ada +1 (satisfied)
+- Ada = 2 (satisfied)
+- All variables are distinct (satisfied)
+- All variables in [1, 5] (satisfied)
+
+FINAL: 2",2,287,"{""Ada"": 2, ""Dan"": 1, ""Ben"": 5, ""Cora"": 3, ""Eva"": 4}",,,,,,,,True,2,"[{""constraint"": ""Ada < Cora +1"", ""satisfied"": true}, {""constraint"": ""Ben = Ada +3"", ""satisfied"": true}, {""constraint"": ""Dan < Eva +1"", ""satisfied"": true}, {""constraint"": ""Dan < Ada +1"", ""satisfied"": true}, {""constraint"": ""Ada = 2"", ""satisfied"": true}, {""constraint"": ""All variables are distinct"", ""satisfied"": true}, {""constraint"": ""All variables in [1, 5]"", ""satisfied"": true}]",16,2,2,True

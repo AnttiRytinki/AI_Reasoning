@@ -1,0 +1,100 @@
+{
+  "problems": 10,
+  "generator": "challenge_logic",
+  "seed": 102,
+  "generations": 48,
+  "population": 3,
+  "max_calls": 48,
+  "max_output_tokens": 4096,
+  "num_predict": 512,
+  "num_ctx": 8192,
+  "temperature": 0.7,
+  "url": "http://192.168.1.32:11434/api/generate",
+  "model": "qwen3:1.7b",
+  "models": null,
+  "algorithms": [
+    "scouts_d_3_logic"
+  ],
+  "timeout": 120,
+  "output": "benchmark_results/scouts_d_3_logic_comparison/large-challenge_logic-102",
+  "verbose": false,
+  "reuse_model": false,
+  "headless": false,
+  "no_plot": true,
+  "ollama_version": "0.40.2",
+  "model_digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+  "model_size_bytes": 1359293444,
+  "model_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen3",
+    "families": [
+      "qwen3"
+    ],
+    "parameter_size": "2.0B",
+    "quantization_level": "Q4_K_M",
+    "context_length": 40960,
+    "embedding_length": 2048,
+    "runner": "ggml"
+  },
+  "python_version": "3.12.3",
+  "started_utc": "2026-12-29T14:44:25.466139+00:00",
+  "think": false,
+  "thinking_modes": {
+    "scouts_d_3_logic": false
+  },
+  "grading_mode": "tolerant_integer",
+  "algorithm_names": [
+    "scouts_d_3_logic"
+  ],
+  "answer_format": "\nFor the final line, write FINAL: <signed integer> with no other text on that line.",
+  "judge_format": {
+    "type": "object",
+    "properties": {
+      "check": {
+        "type": "string"
+      },
+      "score": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 100
+      }
+    },
+    "required": [
+      "check",
+      "score"
+    ],
+    "additionalProperties": false
+  },
+  "judge_num_predict": 128,
+  "source_sha256": {
+    "reasoning.py": "3c1f8b4d442f3bf4be64ee5f5029e788ab6d2bd10bc46f85f6a9984d14054c82",
+    "benchmark.py": "16f58184678f5c3ba8a67c774eefcb87d07e622069e3028c06e2e91add7af431",
+    "scouts_d_2.py": "2f79fd22e1237238baff6c684dfd19c90cdbf18a8c83592c27200d4d229b9f0b",
+    "scouts_d_3.py": "abbd289ec5fcc10668a36cfbb8601157915777be1086d17ee2b8efc0a05455fd",
+    "scouts_d_3_logic.py": "ba4d2c7261d31d714aaf631a46cc176ea87026bda67c7f44e87ac8643291fd90",
+    "answer_parsing.py": "0f870fc770929484dec12eb0e087e639ea811d9ff41132ac8e734dc2090a8125",
+    "challenge_problems.py": "0fb787a13a5d4e2f79b11d4e22891c32b6233d393eea60e527e6947b2b5b5b1c"
+  },
+  "loaded_model": {
+    "name": "qwen3:1.7b",
+    "model": "qwen3:1.7b",
+    "size": 2235280915,
+    "digest": "8f68893c685c3ddff2aa3fffce2aa60a30bb2da65ca488b61fff134a4d1730e7",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "2.0B",
+      "quantization_level": "Q4_K_M"
+    },
+    "expires_at": "2026-12-29T15:49:27.456116422+01:00",
+    "size_vram": 2235280915,
+    "context_length": 8192,
+    "runner": "llamacpp"
+  },
+  "completed_utc": "2026-12-29T14:44:57.426640+00:00"
+}

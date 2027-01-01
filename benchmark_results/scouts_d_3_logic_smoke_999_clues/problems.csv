@@ -1,0 +1,18 @@
+id,question,expected,family,difficulty,metadata,llm_seed,algorithm_order
+logic-999-01,"There are 4 people, Ada, Ben, Cora, Dan, in a line. Each person occupies a different position from 1 to 4, numbered from left to right.
+- Cora is immediately before Ben.
+- Cora occupies position 2.
+- Cora is somewhere before Dan.
+Exactly which numbered position does Ben occupy?",3,logic,standard,"{""clues"": [[""gap"", ""Cora"", ""Ben"", 1], [""position"", ""Cora"", """", 2], [""before"", ""Cora"", ""Dan"", 0]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""solutions"": 1, ""target"": ""Ben""}",484805173,scouts_d_3_logic
+logic-999-02,"There are 4 people, Ada, Ben, Cora, Dan, in a line. Each person occupies a different position from 1 to 4, numbered from left to right.
+- Ada is somewhere before Cora.
+- Ada is somewhere before Ben.
+- Dan is somewhere before Ada.
+- Ben is somewhere before Cora.
+Exactly which numbered position does Ben occupy?",3,logic,standard,"{""clues"": [[""before"", ""Ada"", ""Cora"", 0], [""before"", ""Ada"", ""Ben"", 0], [""before"", ""Dan"", ""Ada"", 0], [""before"", ""Ben"", ""Cora"", 0]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan""], ""solutions"": 1, ""target"": ""Ben""}",935306931,scouts_d_3_logic
+logic-999-03,"There are 5 people, Ada, Ben, Cora, Dan, Eva, in a line. Each person occupies a different position from 1 to 5, numbered from left to right.
+- Ada is immediately before Cora.
+- Ben is exactly 3 positions after Ada.
+- Dan is somewhere before Eva.
+- Dan is somewhere before Ada.
+Exactly which numbered position does Ada occupy?",2,logic,hard,"{""clues"": [[""gap"", ""Ada"", ""Cora"", 1], [""gap"", ""Ada"", ""Ben"", 3], [""before"", ""Dan"", ""Eva"", 0], [""before"", ""Dan"", ""Ada"", 0]], ""people"": [""Ada"", ""Ben"", ""Cora"", ""Dan"", ""Eva""], ""solutions"": 1, ""target"": ""Ada""}",1398470514,scouts_d_3_logic
